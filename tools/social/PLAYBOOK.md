@@ -33,7 +33,7 @@ Every day: **one carousel** (7 slides, 1080×1350) and **one reel** (1080×1920,
 8. **Log**: save `captions.md` (captions + keyword DM replies with resource links) in `tools/social/YYYY-MM-DD/` and commit.
 
 ## Comment → DM automation (Meta Business Suite)
-Set up by a separate daily task that runs on the owner's computer in Chrome (it needs their Meta sign-in). For each new keyword of the day:
+Set up through the Claude in Chrome extension (owner's Chrome, signed in to Meta), from the cloud. The daily content task does this right after publishing the resources and BEFORE scheduling the posts, so the automation is live before anyone can comment. An hourly safety-net task (14:07–23:07 Dubai) re-checks and fills any gaps; when Chrome can't be reached it retries every 10 minutes. For each new keyword of the day:
 1. Open business.facebook.com → switch account to **Skilleaze** (search "skilleaze" in the switcher) → Inbox → Automations → Create Automation → **Comment to message**.
 2. Name `Free resource – KEYWORD (title)`, keep Messenger + Instagram on, keyword chip = KEYWORD only.
 3. Private message: `Here's your free <title> 👇 https://www.skilleaze.com/resources/<slug>/ — Want us to write your CV for you? ATS-friendly CV for AED 20 / ₹490 / $6 (50% off). Just reply here or WhatsApp +971 56 705 3289.` Click inside the message box before typing (typing while the keyword box has focus turns the text into keyword chips).
