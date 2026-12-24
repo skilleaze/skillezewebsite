@@ -1,0 +1,176 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:CG;src:url(fonts/CormorantGaramond-600.ttf);font-weight:600}
+@font-face{font-family:Lato;src:url(fonts/Lato-Regular.ttf);font-weight:400}
+@font-face{font-family:Lato;src:url(fonts/Lato-Bold.ttf);font-weight:700}
+@font-face{font-family:Lato;src:url(fonts/Lato-Black.ttf);font-weight:900}
+@font-face{font-family:Bebas;src:url(fonts/BebasNeue-Regular.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#042D7C}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Lato;color:#fff;background:radial-gradient(110% 70% at 100% 0,#0A4BC2 0,#042D7C 60%)}
+.sc{position:absolute;inset:0;opacity:0;overflow:hidden}
+.ph{position:absolute;inset:-40px;background-size:cover;background-position:center}
+.shade{position:absolute;inset:0}
+.lbl{font-size:30px;font-weight:900;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+h1{font-family:CG;font-weight:600;line-height:1;letter-spacing:-.01em}
+.bb{font-family:Bebas;line-height:.85}
+.card{background:#fff;color:#2C3E50;border-radius:36px;box-shadow:0 50px 90px -40px rgba(0,0,0,.6)}
+.w{display:inline-block;opacity:0}
+.cap{position:absolute;left:80px;right:80px;bottom:230px;text-align:center;z-index:20}
+.cap span{display:inline;font:900 46px/1.5 Lato;color:#fff;background:rgba(4,30,85,.82);padding:6px 18px;border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.logo{position:absolute;left:70px;top:90px;width:118px;z-index:20}
+.handle{position:absolute;right:70px;top:122px;font-size:30px;font-weight:700;color:rgba(255,255,255,.8);z-index:20}
+.prog{position:absolute;left:70px;right:70px;top:240px;height:6px;border-radius:3px;background:rgba(255,255,255,.22);z-index:20}
+.prog i{display:block;height:100%;border-radius:3px;background:#fff;width:0}
+.tag{position:absolute;left:90px;right:90px;border-radius:30px;padding:34px 40px;font:900 52px/1.15 Lato;display:flex;align-items:center;gap:26px}
+.chip{position:absolute;left:50%;width:640px;margin-left:-320px;background:#fff;color:#042D7C;border-radius:28px;padding:30px 40px;font:900 58px Lato;display:flex;align-items:center;gap:26px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.chip i{font-style:normal;width:84px;height:84px;border-radius:22px;background:#EEF3FF;display:flex;align-items:center;justify-content:center;font-size:46px}
+</style></head><body>
+<div id="stage">
+  <img class="logo" id="lg" src="logo-white.png"><div class="handle">skilleaze.com</div>
+  <div class="prog"><i id="pb"></i></div>
+
+  <!-- S1 hook: interview photo + kinetic question -->
+  <div class="sc" id="s1">
+    <div class="ph" id="p1" style="background-image:url(ph/interview.jpg);background-position:62% 50%"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(3,31,88,.25) 0,rgba(3,31,88,.35) 35%,rgba(3,31,88,.92) 70%)"></div>
+    <div style="position:absolute;left:80px;right:80px;top:820px">
+      <div class="lbl" id="h1l" style="color:#9FB6EE">The recruiter asks:</div>
+      <h1 style="font-size:150px;margin-top:26px" id="q1"><span class="w">“What</span> <span class="w">are</span> <span class="w">your</span> <span class="w" style="color:#9FB6EE">salary</span> <span class="w" style="color:#9FB6EE">expectations?”</span></h1>
+    </div>
+  </div>
+
+  <!-- S2 wrong number: stress photo + two slams -->
+  <div class="sc" id="s2">
+    <div class="ph" id="p2" style="background-image:url(ph/stress.jpg);background-position:50% 20%"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(3,31,88,.1) 0,rgba(3,31,88,.5) 40%,rgba(3,31,88,.95) 72%)"></div>
+    <div style="position:absolute;left:80px;right:80px;top:640px"><h1 style="font-size:120px" id="t2">Say the wrong number…</h1></div>
+    <div class="tag" id="g1" style="top:960px;background:#fff;color:#042D7C"><span class="bb" style="font-size:90px;color:#C8312C">↓</span>Too low: you lose money</div>
+    <div class="tag" id="g2" style="top:1150px;background:#C8312C;color:#fff"><span class="bb" style="font-size:90px">↑</span>Too high: you lose the job</div>
+  </div>
+
+  <!-- S3 how to answer: big kinetic -->
+  <div class="sc" id="s3" style="background:#fff">
+    <div style="position:absolute;left:80px;right:80px;top:560px;color:#042D7C">
+      <div class="bb" id="n3" style="font-size:420px;color:#053BA0">4</div>
+      <h1 style="font-size:150px;color:#042D7C;margin-top:10px" id="t3">ways to<br>answer it</h1>
+    </div>
+  </div>
+
+  <!-- S4 research: search bar + 3 cards -->
+  <div class="sc" id="s4">
+    <div style="position:absolute;left:80px;right:80px;top:380px">
+      <div class="bb" style="font-size:200px;color:#9FB6EE">01</div>
+      <h1 style="font-size:120px">Research first</h1>
+    </div>
+    <div class="card" id="sb" style="position:absolute;left:80px;right:80px;top:820px;padding:34px 40px;display:flex;align-items:center;gap:24px;font:700 48px Lato;color:#042D7C">
+      <span style="font-size:52px">🔍</span><span id="typed"></span><span id="cur" style="width:4px;height:56px;background:#053BA0;display:inline-block"></span>
+    </div>
+    <div id="r4" style="position:absolute;left:80px;right:80px;top:1010px;display:flex;flex-direction:column;gap:24px">
+      <div class="card c4" style="padding:28px 36px;font:900 46px Lato;color:#042D7C">📊 Salary guides</div>
+      <div class="card c4" style="padding:28px 36px;font:900 46px Lato;color:#042D7C">💼 Live job posts</div>
+      <div class="card c4" style="padding:28px 36px;font:900 46px Lato;color:#042D7C">📍 Your role, your city</div>
+    </div>
+  </div>
+
+  <!-- S5 range: slider -->
+  <div class="sc" id="s5" style="background:#EEF3FF;color:#042D7C">
+    <div style="position:absolute;left:80px;right:80px;top:380px">
+      <div class="bb" style="font-size:200px;color:#053BA0">02</div>
+      <h1 style="font-size:116px;color:#042D7C">A range,<br>not one number</h1>
+    </div>
+    <div style="position:absolute;left:110px;right:110px;top:1000px">
+      <div style="height:34px;border-radius:17px;background:#D3DCF2;position:relative">
+        <div id="rng" style="position:absolute;top:0;bottom:0;left:30%;width:0;border-radius:17px;background:linear-gradient(90deg,#053BA0,#0A4BC2)"></div>
+        <div id="k1" style="position:absolute;top:-23px;left:30%;width:80px;height:80px;margin-left:-40px;border-radius:50%;background:#fff;border:10px solid #053BA0"></div>
+        <div id="k2" style="position:absolute;top:-23px;left:30%;width:80px;height:80px;margin-left:-40px;border-radius:50%;background:#fff;border:10px solid #053BA0"></div>
+      </div>
+      <div style="position:relative;height:200px;margin-top:60px">
+        <div id="l1" style="position:absolute;left:30%;transform:translateX(-50%);text-align:center;font:900 44px Lato">Your target<div style="font:700 30px Lato;color:#5B6B7F;margin-top:6px">at the bottom</div></div>
+        <div id="l2" style="position:absolute;left:80%;transform:translateX(-50%);text-align:center;font:900 44px Lato">Stretch</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- S6 package: photo + chips -->
+  <div class="sc" id="s6">
+    <div class="ph" id="p6" style="background-image:url(ph/talk.jpg);background-position:50% 25%"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(3,31,88,.3) 0,rgba(3,31,88,.75) 40%,rgba(3,31,88,.95) 100%)"></div>
+    <div style="position:absolute;left:80px;right:80px;top:380px">
+      <div class="bb" style="font-size:200px;color:#9FB6EE">03</div>
+      <h1 style="font-size:116px">Talk total package</h1>
+    </div>
+    <div class="chip c6" style="top:820px"><i>🏠</i>Housing</div>
+    <div class="chip c6" style="top:990px"><i>🚗</i>Transport</div>
+    <div class="chip c6" style="top:1160px"><i>✈️</i>Flights</div>
+    <div class="chip c6" style="top:1330px"><i>🛂</i>Visa</div>
+  </div>
+
+  <!-- S7 too early: chat bubble -->
+  <div class="sc" id="s7" style="background:#fff;color:#042D7C">
+    <div style="position:absolute;left:80px;right:80px;top:380px">
+      <div class="bb" style="font-size:200px;color:#053BA0">04</div>
+      <h1 style="font-size:116px;color:#042D7C">Too early?<br>Buy time.</h1>
+    </div>
+    <div id="b1" style="position:absolute;left:80px;width:760px;top:960px;background:#EEF3FF;border-radius:44px 44px 44px 10px;padding:34px 42px;font:700 44px/1.35 Lato;color:#2C3E50">So, what salary are you expecting?</div>
+    <div id="b2" style="position:absolute;right:80px;width:800px;top:1180px;background:#042D7C;color:#fff;border-radius:44px 44px 10px 44px;padding:34px 42px;font:700 44px/1.35 Lato">I'd like to understand the role first. What's the budgeted range?</div>
+  </div>
+
+  <!-- S8 CTA: photo + keyword -->
+  <div class="sc" id="s8">
+    <div class="ph" id="p8" style="background-image:url(ph/confident.jpg);background-position:50% 10%"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(3,31,88,0) 0,rgba(3,31,88,.1) 25%,rgba(3,31,88,.9) 48%,#031F58 70%)"></div>
+    <div style="position:absolute;left:80px;right:80px;top:880px;text-align:center">
+      <div class="lbl">Free: 3 answer scripts</div>
+      <h1 style="font-size:110px;margin-top:20px">Comment</h1>
+      <div id="kw" style="display:inline-block;margin:34px 0;background:#fff;color:#042D7C;font:900 150px/1 Lato;letter-spacing:.04em;padding:40px 70px;border-radius:40px;box-shadow:0 50px 90px -40px rgba(0,0,0,.6)">SALARY</div>
+      <div style="font-size:42px;color:rgba(255,255,255,.88)">and we'll send them to you</div>
+      <div id="off" style="margin-top:70px;font:900 36px Lato;color:#fff;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.25);display:inline-block;padding:20px 34px;border-radius:999px">ATS CV: AED 20 · ₹490 · $6 (50% off)</div>
+    </div>
+  </div>
+
+  <div class="cap" id="cap"></div>
+</div>
+<script>
+window.SEG=[];window.DUR=30;
+const $=id=>document.getElementById(id);
+const cl=x=>Math.min(Math.max(x,0),1);
+const ease=x=>1-Math.pow(1-cl(x),3);
+const back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
+function pop(el,k,dy=80){el.style.opacity=cl(k*1.4);el.style.transform=`translateY(${(1-ease(k))*dy}px) scale(${0.85+0.15*back(k)})`;}
+function render(t){
+  $('pb').style.width=(100*cl(t/DUR))+'%';
+  for(const s of SEG){
+    const el=$(s.id); const L=t-s.from; const p=(t-s.from)/(s.to-s.from);
+    let o=0; if(t>=s.from-0.001 && t<s.to){o=(s.id==='s1')?1:cl(L/0.18); if(s.id!=='s8') o=Math.min(o,cl((s.to-t)/0.15));}
+    el.style.opacity=o;
+    el.style.transform=(s.id==='s1')?'none':`scale(${1.06-0.06*ease(L/0.35)})`;
+    const ph=el.querySelector('.ph'); if(ph) ph.style.transform=`scale(${1.04+0.10*cl(p)}) translateX(${-20*cl(p)}px)`;
+    if(o<=0) continue;
+    if(s.id==='s1'){ document.querySelectorAll('#q1 .w').forEach((w,i)=>pop(w,(L+0.3-i*0.32)/0.3,60)); }
+    if(s.id==='s2'){ pop($('t2'),L/0.35,50); pop($('g1'),(L-2.2)/0.3,120); pop($('g2'),(L-3.6)/0.3,120);
+      const sh=L>3.6&&L<3.9?Math.sin(L*90)*10:0; $('g2').style.marginLeft=sh+'px'; }
+    if(s.id==='s3'){ const k=back(L/0.4); $('n3').style.transform=`scale(${0.4+0.6*k}) rotate(${(1-ease(L/0.4))*-12}deg)`; $('n3').style.transformOrigin='left bottom'; pop($('t3'),(L-0.3)/0.3,60); }
+    if(s.id==='s4'){ const txt='Marketing manager salary Dubai'; const n=Math.floor(cl((L-0.4)/1.6)*txt.length); $('typed').textContent=txt.slice(0,n);
+      $('cur').style.opacity=(Math.floor(L*3)%2)?1:0; pop($('sb'),L/0.3,60);
+      document.querySelectorAll('.c4').forEach((c,i)=>pop(c,(L-3.1-i*0.55)/0.3,90)); }
+    if(s.id==='s5'){ const a=ease((L-0.6)/1.0), b=ease((L-1.6)/1.4); const left=30, right=30+50*b;
+      $('rng').style.width=(50*b)+'%'; $('k2').style.left=right+'%'; $('k1').style.transform=`scale(${0.6+0.4*back(L/0.4)})`;
+      $('l1').style.opacity=ease((L-3.8)/0.3); $('l2').style.opacity=ease((L-2.6)/0.3);
+      $('k1').style.boxShadow=L>3.4?`0 0 0 ${12+8*Math.sin(L*6)}px rgba(5,59,160,.18)`:'none'; }
+    if(s.id==='s6'){ const ts=[3.5,4.4,5.3,6.1]; document.querySelectorAll('.c6').forEach((c,i)=>{const k=(L-ts[i]-(i?0:0))/0.3; c.style.opacity=cl(k*1.4); c.style.transform=`translateX(${(1-ease(k))*(i%2?600:-600)}px) rotate(${(1-ease(k))*(i%2?8:-8)}deg)`;}); }
+    if(s.id==='s7'){ pop($('b1'),(L-0.3)/0.3,60); pop($('b2'),(L-1.6)/0.3,60); }
+    if(s.id==='s8'){ const k=back((L-3.5)/0.5); $('kw').style.transform=`scale(${(0.6+0.4*k)*(1+0.025*Math.sin(L*5))})`; $('kw').style.opacity=cl((L-3.5)/0.2);
+      $('off').style.opacity=ease((L-4.6)/0.4); }
+  }
+  let cur=null; for(const s of SEG){ if(t>=s.from && t<s.to) cur=s.id; } if(!cur && SEG.length) cur=SEG[SEG.length-1].id;
+  const light=['s3','s5','s7'].includes(cur);
+  $('lg').src=light?'logo-blue.png':'logo-white.png';
+  document.querySelector('.handle').style.color=light?'#053BA0':'rgba(255,255,255,.8)';
+  document.querySelector('.prog').style.background=light?'rgba(4,45,124,.15)':'rgba(255,255,255,.22)';
+  $('pb').style.background=light?'#053BA0':'#fff';
+  let cap=''; if(cur!=='s8') for(const c of (window.CAPS||[])){ if(t>=c.from && t<c.to+0.15) cap=c.text; }
+  $('cap').innerHTML=cap?'<span>'+cap+'</span>':'';
+}
+</script>
+</body></html>
