@@ -1,6 +1,6 @@
 # Skilleaze — posts for 24 December 2026
 
-**Comment → DM automation status:** NOT set up yet for RAISE and SALARY. Claude in Chrome was unreachable from the daily run (checked 10:18–10:48 Dubai). The hourly safety-net task should create both from 14:07, before the 16:00 carousel. Metricool posts: carousel id 483756705 (16:00), reel id 483756897 (18:00).
+**Comment → DM automation status:** NOT set up yet for RAISE and SALARY. Claude in Chrome was unreachable from the daily run (checked 10:18–10:48 Dubai). The hourly safety-net task should create both from 14:07, before the 16:00 carousel. Metricool posts: carousel id 483756705 (16:00), carousel story 483758288 (16:15, IG+FB, story-carousel.png), reel id 483756897 (18:00), reel story 483758313 (18:15, IG+FB).
 
 Photos: Freepik/Magnific licensed stock (no AI images). Cover "Indian businesswoman reviews financial plans using online tools" (#417798537); "Handsome boss talking about productivity…" (#27507294); "Member of human resource team talking with a candidate…" (#26346619); "Young Asian woman sitting in office chair…" (#5577275); reel also uses "Overwhelmed Indian businesswoman…" (#422792486) and "Businessman having conversation with his male partner" (#3105808). Unsplash search was blocked from the cloud workspace today.
 
