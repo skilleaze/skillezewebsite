@@ -32,6 +32,7 @@ Every day: **one carousel** (7 slides, 1080×1350) and **one reel** (1080×1920,
    - **Stories (owner's request, 24 Dec 2026)** — every carousel and reel also goes to Stories on instagram (type STORY) and facebook (type STORY), no text field:
      - Reel story: the same MP4, scheduled 15 minutes after the reel.
      - Carousel story: a 1080×1920 image made from the cover slide (cover centred on navy #042D7C, “New post 👆 swipe through” on top, “Comment KEYWORD for the free download” at the bottom, Lato, no watermark), saved as `social/YYYY-MM-DD/story-carousel.png`, scheduled 15 minutes after the carousel.
+   - TikTok photo carousels must be JPEG (quality ~92): TikTok rejects PNG photo posts. Upload JPEG copies of the slides for TikTok.
    - Captions: hook, 2–4 lines of value, “📥 Comment KEYWORD and we'll send you …”, offer with three currencies + WhatsApp +971 56 705 3289, sources (carousel), 6–9 hashtags.
 8. **Log**: save `captions.md` (captions + keyword DM replies with resource links) in `tools/social/YYYY-MM-DD/` and commit.
 

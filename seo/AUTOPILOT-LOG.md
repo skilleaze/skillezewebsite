@@ -40,6 +40,27 @@ Newest entries at the top. Each run adds three lines. Never write passwords, key
 
 | Site | Address | Status | Last checked |
 |---|---|---|---|
+| LinkedIn company page | https://ae.linkedin.com/company/skilleaze | exists | 2026-12-26 |
+| Facebook page | https://www.facebook.com/skilleazecom/ | exists | 2026-12-26 |
+| Instagram | https://www.instagram.com/skilleaze.global/ | exists | 2026-12-26 |
+| TikTok | https://www.tiktok.com/@skilleaze.global | exists | 2026-12-26 |
+| Google Business Profile | – | not found; waiting for Muneez to confirm in-person meetings + street address | 2026-12-26 |
+| Bing Places / Apple Business | – | only after Google profile is allowed | 2026-12-26 |
+| Crunchbase | – | not found; prepared, waiting for yes | 2026-12-26 |
+| Trustpilot | – | not found; prepared, waiting for yes | 2026-12-26 |
+| Justdial | – | not found; check free + fit before use | 2026-12-26 |
+| Sulekha | – | not found; check free + fit before use | 2026-12-26 |
+| IndiaMART | – | not found; mostly B2B, check fit before use | 2026-12-26 |
+
+### Listing text (waiting for Muneez's yes)
+
+- Name: Skilleaze
+- One sentence: Skilleaze is a career advisory that prepares people for their next step.
+- 50 words: Skilleaze is a career advisory that prepares people for their next career step. We help with career direction, CVs and cover letters, LinkedIn profiles, interview preparation, portfolio websites and applications for Europe. Skilleaze Global LLP is based in Puttur, Karnataka, and is part of The Eaze Group. We never promise jobs.
+- 150 words: Skilleaze is a career advisory that prepares people for their next step. Many people have the skills for a better role but struggle to show them clearly. Skilleaze helps them choose a direction and present themselves well: career documents such as CVs, Europass CVs and cover letters, LinkedIn and job portal profiles, interview preparation, personal portfolio websites and support with applications for Europe. Every document is written from the person's real experience; we never invent experience and never promise a job. Skilleaze Global LLP was founded by Muneez Ahmed and Mohammed Hashim and is run from Puttur, Karnataka, India, with clients in India, the UAE, the wider Gulf and beyond. Skilleaze is part of The Eaze Group. Website: www.skilleaze.com. Email: hello@skilleaze.com.
+- Category: Career counselling / career advisory services
+- Website: https://www.skilleaze.com/ · Email: hello@skilleaze.com · Logo: https://www.skilleaze.com/assets/logo-blue.webp
+- No phone or WhatsApp number in listings unless Muneez asks.
 
 ## Runs
 
