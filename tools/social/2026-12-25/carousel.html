@@ -1,0 +1,165 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:CG;src:url(../fonts/CormorantGaramond-600.ttf);font-weight:600}
+@font-face{font-family:CG;src:url(../fonts/CormorantGaramond-700.ttf);font-weight:700}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Regular.ttf);font-weight:400}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Bold.ttf);font-weight:700}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Black.ttf);font-weight:900}
+@font-face{font-family:Bebas;src:url(../fonts/BebasNeue-Regular.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#ccc;font-family:Lato;color:#2C3E50}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F8F9FA}
+.ph{position:absolute;background-size:cover;background-position:center}
+.seal{position:absolute;left:72px;top:64px;width:92px;z-index:5}
+.pg{position:absolute;right:72px;top:96px;font:900 22px Lato;letter-spacing:.16em;color:#8A96A8;z-index:5}
+.lbl{font-size:24px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:#053BA0}
+h1,h2{font-family:CG;font-weight:600;color:#042D7C;line-height:1;letter-spacing:-.01em}
+p{font-size:33px;line-height:1.42}
+.bb{font-family:Bebas;line-height:.82}
+.sw{position:absolute;right:72px;bottom:64px;font:900 24px Lato;letter-spacing:.14em;color:#053BA0;z-index:5}
+.url{position:absolute;left:72px;bottom:64px;font-size:21px;color:#8A96A8;z-index:5}
+.card{background:#fff;border-radius:32px;box-shadow:0 30px 70px -40px rgba(4,45,124,.45)}
+</style></head><body>
+
+<!-- 1 COVER: vertical split, navy column + photo -->
+<div class="s" id="s1" style="background:#042D7C">
+  <div class="ph" style="left:430px;top:0;right:0;bottom:0;background-image:url(ph/hijab.jpg);background-position:62% 30%"></div>
+  <div style="position:absolute;left:430px;top:0;bottom:0;width:260px;background:linear-gradient(90deg,#042D7C 0,rgba(4,45,124,.7) 45%,rgba(4,45,124,0))"></div>
+  <img class="seal" src="../logo-white.png">
+  <div style="position:absolute;right:56px;top:76px;background:#fff;color:#042D7C;border-radius:999px;padding:14px 24px;font:900 22px Lato;letter-spacing:.14em">WEF · FUTURE OF JOBS 2027</div>
+  <div style="position:absolute;left:72px;top:300px;width:560px;color:#fff">
+    <div class="bb" style="font-size:300px;color:#fff">93<span style="font-size:180px;color:#9FB6EE">%</span></div>
+    <h1 style="font-size:76px;color:#fff;margin-top:18px">of UAE employers say one skill is rising fastest.</h1>
+  </div>
+  <div style="position:absolute;left:72px;bottom:150px;width:600px;z-index:3">
+    <div style="display:inline-block;background:#fff;border-radius:22px;padding:24px 34px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)">
+      <div style="font:900 22px Lato;letter-spacing:.2em;color:#8A96A8">IT'S</div>
+      <div style="font:900 64px/1.05 Lato;color:#042D7C">AI literacy.</div>
+    </div>
+    <p style="color:rgba(255,255,255,.88);font-size:30px;margin-top:24px">Is it on your CV? Swipe →</p>
+  </div>
+  <div class="url" style="color:rgba(255,255,255,.6)">Source: WEF Future of Jobs Report 2027</div>
+</div>
+
+<!-- 2 BENTO DATA GRID -->
+<div class="s" id="s2" style="background:#EEF3FF">
+  <img class="seal" src="../logo-blue.png"><div class="pg">02 / 07</div>
+  <div style="position:absolute;left:72px;right:72px;top:220px">
+    <div class="lbl">UAE vs the world, by 2032</div>
+    <h2 style="font-size:84px;margin:20px 0 50px">UAE employers are betting bigger on growth and AI.</h2>
+    <div style="display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:330px 300px;gap:24px">
+      <div class="card" style="grid-row:span 2;background:#042D7C;color:#fff;padding:50px 46px;display:flex;flex-direction:column;justify-content:space-between">
+        <div style="font:900 22px Lato;letter-spacing:.18em;color:#9FB6EE">EXPECT THEIR WORKFORCE TO GROW</div>
+        <div><div class="bb" style="font-size:250px">59%</div>
+        <div style="margin-top:26px;height:22px;background:rgba(255,255,255,.15);border-radius:99px;position:relative"><div style="position:absolute;left:0;top:0;bottom:0;width:59%;background:#fff;border-radius:99px"></div></div>
+        <div style="margin-top:18px;height:22px;background:rgba(255,255,255,.15);border-radius:99px;position:relative"><div style="position:absolute;left:0;top:0;bottom:0;width:49%;background:#9FB6EE;border-radius:99px"></div></div>
+        <div style="display:flex;justify-content:space-between;margin-top:16px;font-size:24px;color:rgba(255,255,255,.8)"><span>■ UAE 59%</span><span style="color:#9FB6EE">■ Global 49%</span></div></div>
+      </div>
+      <div class="card" style="padding:40px 40px">
+        <div class="bb" style="font-size:150px;color:#053BA0">71%</div>
+        <div style="font:700 26px/1.3 Lato;color:#042D7C;margin-top:14px">see generative &amp; agentic AI as a growth trend <span style="color:#8A96A8">(global 60%)</span></div>
+      </div>
+      <div class="card" style="padding:40px 40px">
+        <div class="bb" style="font-size:150px;color:#053BA0">41%</div>
+        <div style="font:700 26px/1.3 Lato;color:#042D7C;margin-top:14px">of core skills expected to change <span style="color:#8A96A8">(global 40%)</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="url">Source: WEF Future of Jobs Report 2027, via Khaleej Times (6 Dec 2026)</div><div class="sw">SWIPE →</div>
+</div>
+
+<!-- 3 INDIA: photo circle + number -->
+<div class="s" id="s3" style="background:#fff">
+  <div style="position:absolute;right:-180px;top:-120px;width:900px;height:900px;border-radius:50%;background:#EEF3FF"></div>
+  <div class="ph" style="right:-60px;top:40px;width:720px;height:720px;border-radius:50%;background-image:url(ph/indian.jpg);background-position:40% 30%;border:14px solid #fff;box-shadow:0 40px 80px -40px rgba(4,45,124,.5)"></div>
+  <img class="seal" src="../logo-blue.png"><div class="pg" style="top:auto;bottom:130px">03 / 07</div>
+  <div style="position:absolute;left:72px;top:250px;background:#042D7C;color:#fff;border-radius:999px;padding:14px 26px;font:900 22px Lato;letter-spacing:.16em">MEANWHILE IN INDIA 🇮🇳</div>
+  <div style="position:absolute;left:72px;right:72px;top:770px">
+    <div style="display:flex;align-items:flex-end;gap:30px">
+      <div class="bb" style="font-size:280px;color:#042D7C">+20%</div>
+      <div style="font:900 38px/1.2 Lato;color:#042D7C;padding-bottom:34px">AI/ML job postings, year on year</div>
+    </div>
+    <p style="margin-top:26px;color:#5B6B7F;font-size:31px">…while overall white-collar hiring grew just 2% in Oct–Nov 2026. The jobs are moving toward people who can work with AI.</p>
+  </div>
+  <div class="url">Source: Naukri JobSpeak, Oct–Nov 2026</div><div class="sw">SWIPE →</div>
+</div>
+
+<!-- 4 BUT: team photo top, quote card overlapping -->
+<div class="s" id="s4" style="background:#042D7C">
+  <div class="ph" style="left:0;right:0;top:0;height:720px;background-image:url(ph/team.jpg);background-position:50% 40%"></div>
+  <div style="position:absolute;left:0;right:0;top:0;height:220px;background:linear-gradient(180deg,rgba(4,45,124,.75),rgba(4,45,124,0))"></div><div style="position:absolute;left:0;right:0;top:420px;height:300px;background:linear-gradient(180deg,rgba(4,45,124,0),#042D7C)"></div>
+  <img class="seal" src="../logo-white.png"><div class="pg" style="color:#fff">04 / 07</div>
+  <div style="position:absolute;left:72px;right:72px;top:600px;color:#fff">
+    <h2 style="font-size:96px;color:#fff">But AI alone won't get you hired.</h2>
+    <div class="card" style="margin-top:44px;padding:44px 48px;color:#2C3E50;position:relative">
+      <div style="position:absolute;right:40px;top:-70px;font-family:CG;font-size:220px;color:#9FB6EE;line-height:1">“</div>
+      <p style="font-size:34px;color:#042D7C;font-weight:700;line-height:1.35">Knowing how to use AI is one thing. Questioning its output is “another skill entirely.”</p>
+      <div style="margin-top:18px;font-size:24px;color:#8A96A8">Nicki Wilson, Genie Recruitment, Dubai</div>
+    </div>
+    <p style="font-size:28px;color:rgba(255,255,255,.85);margin-top:34px">HR leaders say judgement, curiosity and collaboration matter more than ever.</p>
+  </div>
+  <div class="url" style="color:rgba(255,255,255,.6)">Source: Khaleej Times, 17 Dec 2026</div><div class="sw" style="color:#fff">SWIPE →</div>
+</div>
+
+<!-- 5 BEFORE / AFTER CV bullet -->
+<div class="s" id="s5" style="background:#F8F9FA">
+  <img class="seal" src="../logo-blue.png"><div class="pg">05 / 07</div>
+  <div style="position:absolute;left:72px;right:72px;top:220px">
+    <div class="lbl">Fix your CV in one line</div>
+    <h2 style="font-size:84px;margin:20px 0 46px">Tool + task + result.</h2>
+    <div class="card" style="padding:38px 44px;border:3px dashed #E3B4B2;box-shadow:none;transform:rotate(-1.5deg)">
+      <div style="font:900 22px Lato;letter-spacing:.18em;color:#C8312C">✕ BEFORE</div>
+      <div style="font-size:40px;color:#8A96A8;margin-top:12px;text-decoration:line-through;text-decoration-color:#C8312C">Proficient in AI tools.</div>
+    </div>
+    <div style="text-align:center;font-size:60px;color:#053BA0;margin:12px 0">↓</div>
+    <div class="card" style="padding:40px 44px;border:3px solid #1E8F6A;transform:rotate(1deg)">
+      <div style="font:900 22px Lato;letter-spacing:.18em;color:#1E8F6A">✓ AFTER</div>
+      <div style="font-size:36px;line-height:1.4;color:#042D7C;margin-top:12px;font-weight:700"><span style="background:#EEF3FF;padding:0 8px;border-radius:8px">Used ChatGPT + Excel Copilot</span> to <span style="background:#EEF3FF;padding:0 8px;border-radius:8px">draft monthly sales reports</span>, <span style="background:#E5F5EE;padding:0 8px;border-radius:8px">cutting prep from 2 days to half a day.</span></div>
+    </div>
+    <p style="font-size:27px;color:#5B6B7F;margin-top:40px">Only use numbers you can explain in an interview. Then add one line that shows judgement: what you checked, fixed or decided.</p>
+  </div>
+  <div class="url">Example bullet for illustration</div><div class="sw">SWIPE →</div>
+</div>
+
+<!-- 6 COMMENT SKILLS: skyline photo, keyword as giant outline -->
+<div class="s" id="s6" style="background:#031F58">
+  <div class="ph" style="inset:0;background-image:url(ph/skyline.jpg);background-position:58% 50%"></div>
+  <div style="position:absolute;inset:0;background:linear-gradient(0deg,#031F58 0,rgba(3,31,88,.92) 42%,rgba(3,31,88,.25) 72%,rgba(3,31,88,.35) 100%)"></div>
+  <img class="seal" src="../logo-white.png"><div class="pg" style="color:#fff">06 / 07</div>
+  <div style="position:absolute;left:72px;right:72px;bottom:130px;color:#fff">
+    <div class="lbl" style="color:#9FB6EE">Free download</div>
+    <h2 style="font-size:78px;color:#fff;margin:16px 0 14px">AI Skills CV Plan 2027</h2>
+    <p style="font-size:30px;color:rgba(255,255,255,.88)">Audit your tools, rewrite your bullets, and pick one skill to learn in 30 days. One page.</p>
+    <div style="margin-top:40px;display:flex;align-items:center;gap:30px">
+      <div style="background:#fff;color:#042D7C;border-radius:28px;padding:22px 44px">
+        <div style="font:900 22px Lato;letter-spacing:.2em;color:#8A96A8">COMMENT</div>
+        <div style="font:900 128px/1 Lato;letter-spacing:.04em">SKILLS</div>
+      </div>
+      <div style="font:700 30px/1.35 Lato;color:#fff">and we'll send<br>it to your DMs 📩</div>
+    </div>
+  </div>
+  <div class="sw" style="color:#fff">SWIPE →</div>
+</div>
+
+<!-- 7 OFFER: light, price tags -->
+<div class="s" id="s7" style="background:#fff">
+  <div style="position:absolute;left:0;right:0;top:0;height:560px;background:#042D7C"></div>
+  <div class="ph" style="right:72px;top:150px;width:330px;height:420px;border-radius:30px;background-image:url(ph/couch.jpg);background-position:46% 30%;border:10px solid #fff;transform:rotate(3deg);box-shadow:0 30px 60px -30px rgba(0,0,0,.6)"></div>
+  <img class="seal" src="../logo-white.png"><div class="pg" style="color:rgba(255,255,255,.6);top:auto;bottom:130px;color:#8A96A8">07 / 07</div>
+  <div style="position:absolute;left:72px;width:560px;top:220px;color:#fff">
+    <div class="lbl" style="color:#9FB6EE">Want it done for you?</div>
+    <h2 style="font-size:82px;color:#fff;margin-top:18px">We'll write your ATS-friendly CV.</h2>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;top:640px">
+    <div style="display:flex;gap:22px">
+      <div class="card" style="flex:1;padding:34px 30px;border:2px solid #E3E4E8;text-align:center"><div style="font:900 60px/1.2 Lato;color:#042D7C;white-space:nowrap">AED 20</div><s style="font:700 26px Lato;color:#8A96A8">AED 40</s></div>
+      <div class="card" style="flex:1;padding:34px 30px;border:2px solid #E3E4E8;text-align:center"><div style="font:900 60px/1.2 Lato;color:#042D7C">₹490</div><s style="font:700 26px Lato;color:#8A96A8">₹980</s></div>
+      <div class="card" style="flex:1;padding:34px 30px;border:2px solid #E3E4E8;text-align:center"><div style="font:900 60px/1.2 Lato;color:#042D7C">$6</div><s style="font:700 26px Lato;color:#8A96A8">$12</s></div>
+    </div>
+    <div style="margin-top:28px;display:inline-block;background:#EEF3FF;color:#042D7C;border-radius:999px;padding:12px 24px;font:900 24px Lato;letter-spacing:.08em">50% OFF · LIMITED TIME</div>
+    <div style="margin-top:28px;font-size:30px;line-height:1.7;color:#2C3E50">✓ 99+ ATS-friendly templates &nbsp; ✓ Ready in 24 hours<br>✓ Lifetime free support</div>
+    <div style="margin-top:34px;display:inline-flex;background:#042D7C;color:#fff;border-radius:999px;padding:24px 40px;font:900 32px Lato">WhatsApp +971 56 705 3289</div>
+  </div>
+  <div class="url">skilleaze.com</div><div class="sw" style="font-family:CG;font-size:32px;letter-spacing:0;font-weight:600;color:#042D7C;bottom:130px;right:auto;left:72px;display:none">Career Simplified</div>
+</div>
+</body></html>

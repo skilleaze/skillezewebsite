@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:04,480
+Stop pasting your CV into ChatGPT and typing "make it better."
+
+2
+00:00:04,560 --> 00:00:08,320
+That's why so many CVs now sound exactly the same.
+
+3
+00:00:08,453 --> 00:00:10,200
+Do this instead.
+
+4
+00:00:10,350 --> 00:00:15,200
+One: paste the job ad and your CV, and ask which skills are missing.
+
+5
+00:00:15,420 --> 00:00:21,840
+Two: ask it to turn your duties into results, and to ask you for real numbers instead of guessing.
+
+6
+00:00:22,013 --> 00:00:24,400
+Three: practise your interview.
+
+7
+00:00:24,528 --> 00:00:28,720
+Tell it to act as a recruiter in Dubai and ask you five questions.
+
+8
+00:00:28,900 --> 00:00:32,560
+And always check every line before you send it.
+
+9
+00:00:32,672 --> 00:00:34,320
+Want all seven prompts?
+
+10
+00:00:34,400 --> 00:00:37,040
+Comment PROMPTS and we'll send them to you.
