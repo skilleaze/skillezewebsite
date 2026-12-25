@@ -1,6 +1,6 @@
 # Skilleaze
 
-> Skilleaze (Skilleaze Global LLP, Puttur, Karnataka, India) is a career services company. Tagline: Career Simplified. Experts write ATS-friendly CVs, Europass CVs, cover letters, LinkedIn and job portal profiles and build personal portfolio websites for job seekers in India, the UAE, the GCC and worldwide. Skilleaze never fabricates experience and does not guarantee jobs, interviews or ATS results.
+> Skilleaze (Skilleaze Global LLP, Puttur, Karnataka, India) is a career services company. Tagline: Career Simplified. Experts write ATS-friendly CVs, Europass CVs, cover letters, LinkedIn and job portal profiles and build personal portfolio websites for job seekers in India, the UAE, the GCC and worldwide. Skilleaze never fabricates experience and does not guarantee jobs, interviews or ATS results. Skilleaze is part of The Eaze Group.
 
 Orders are placed on WhatsApp (+971 56 705 3289) or by email (hello@skilleaze.com). Scope, timeline and price are confirmed before payment. Payments are non-refundable once work has started. Current prices include a 50% launch offer.
 
@@ -26,6 +26,14 @@ Orders are placed on WhatsApp (+971 56 705 3289) or by email (hello@skilleaze.co
 - [CV writing services in the UAE](https://www.skilleaze.com/cv-writing-services-uae/)
 - [CV writing services in India](https://www.skilleaze.com/cv-writing-services-india/)
 - [Example city page: Bangalore](https://www.skilleaze.com/bangalore/): each city has /{city}/{service}/ and /{city}/{keyword}/ pages
+
+## Guides
+
+- [All guides](https://www.skilleaze.com/guides/)
+- [Best free CV maker](https://www.skilleaze.com/guides/best-free-cv-maker/)
+- [Best job site for Gulf jobs](https://www.skilleaze.com/guides/best-job-site-for-gulf-jobs/)
+- [Best AI job search tools](https://www.skilleaze.com/guides/best-ai-job-search-tools/)
+- [Best AI consultancy in Dubai](https://www.skilleaze.com/guides/best-ai-consultancy-in-dubai/)
 
 ## CV guides
 
