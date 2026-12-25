@@ -5,6 +5,7 @@ Newest entries at the top. Each run adds three lines. Never write passwords, key
 ## Needs Muneez
 
 - Answer the two setup questions (below).
+- Founder name: the live site shows "Hashim Mohammed" (about page, city pages, llms.txt); the autopilot facts say "Mohammed Hashim". Which spelling is right? Page data now matches the visible text until you answer. (asked 26 Dec)
 - Business listings: approve the list and text in "Listings" (one yes covers the list). Confirm whether Skilleaze meets customers in person at the Puttur office and the real street address, before any Google Business Profile.
 
 ## Needs browser
@@ -63,6 +64,10 @@ Newest entries at the top. Each run adds three lines. Never write passwords, key
 - No phone or WhatsApp number in listings unless Muneez asks.
 
 ## Runs
+
+- 2026-12-26 Sat (AI search): checks passed (home, robots, sitemaps, guides, IndexNow key 200; last Vercel deploy success). Direct answer: llms.txt now opens with the "Skilleaze is a career advisory..." definition instead of "career services company".
+- 2026-12-26 Sat (facts): home page data got the same description and the TikTok profile in sameAs; about page founder in page data now matches the visible name. Footer address "Puttur, Mangalore" is the same on all pages, left as is. Founder name order asked under Needs Muneez.
+- 2026-12-26 Sat (listing follow-up): Trustpilot re-checked, still no Skilleaze profile (only an unrelated "skilloze"); stays prepared, waiting for yes. IndexNow sent for / , /about/ , /llms.txt.
 
 - 2026-12-26 setup: applied SEO + guides patches on top of main 26e21280d; added guides to sitemap index, Claude-User and Googlebot to robots.txt, /admin/ closed to crawlers, guides in llms.txt, Organization + Breadcrumb data on /about.
 - 2026-12-26 setup: published the 4 First guides; saved this autopilot in seo/ (not served, in .vercelignore).
