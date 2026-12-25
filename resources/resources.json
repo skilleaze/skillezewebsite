@@ -1,6 +1,56 @@
 [
- {"slug":"checklist","keyword":"CHECKLIST","title":"ATS CV Checklist 2027","subtitle":"25 checks before you hit “Apply”","description":"A one-page checklist covering format, keywords, experience, UAE and GCC essentials and a final check, so your CV is ready for recruiters and applicant tracking systems.","file":"Skilleaze-ATS-CV-Checklist-2027.pdf","date":"2026-12-23"},
- {"slug":"keywords","keyword":"KEYWORDS","title":"ATS Keyword Guide","subtitle":"Match your CV to any job post in 15 minutes","description":"A 5-step method to find the right keywords in a job post and place them in your CV honestly, plus common keywords UAE employers list by field.","file":"Skilleaze-ATS-Keyword-Guide.pdf","date":"2026-12-23"},
- {"slug":"pay-rise","keyword":"RAISE","title":"Pay Rise Request Kit 2027","subtitle":"How to ask for a raise, and make it hard to say no","description":"A one-page plan to build your case, check market rates, book the meeting and ask with confidence, with an email template and a word-for-word script.","file":"Skilleaze-Pay-Rise-Request-Kit-2027.pdf","date":"2026-12-24"},
- {"slug":"salary-scripts","keyword":"SALARY","title":"Salary Expectations Answer Scripts","subtitle":"3 answers to “What are your salary expectations?”","description":"How to prepare in 15 minutes, three ready-to-use answers for each stage of hiring in the UAE, GCC and India, and what not to say.","file":"Skilleaze-Salary-Expectations-Scripts.pdf","date":"2026-12-24"}
+ {
+  "slug": "checklist",
+  "keyword": "CHECKLIST",
+  "title": "ATS CV Checklist 2027",
+  "subtitle": "25 checks before you hit “Apply”",
+  "description": "A one-page checklist covering format, keywords, experience, UAE and GCC essentials and a final check, so your CV is ready for recruiters and applicant tracking systems.",
+  "file": "Skilleaze-ATS-CV-Checklist-2027.pdf",
+  "date": "2026-12-23"
+ },
+ {
+  "slug": "keywords",
+  "keyword": "KEYWORDS",
+  "title": "ATS Keyword Guide",
+  "subtitle": "Match your CV to any job post in 15 minutes",
+  "description": "A 5-step method to find the right keywords in a job post and place them in your CV honestly, plus common keywords UAE employers list by field.",
+  "file": "Skilleaze-ATS-Keyword-Guide.pdf",
+  "date": "2026-12-23"
+ },
+ {
+  "slug": "pay-rise",
+  "keyword": "RAISE",
+  "title": "Pay Rise Request Kit 2027",
+  "subtitle": "How to ask for a raise, and make it hard to say no",
+  "description": "A one-page plan to build your case, check market rates, book the meeting and ask with confidence, with an email template and a word-for-word script.",
+  "file": "Skilleaze-Pay-Rise-Request-Kit-2027.pdf",
+  "date": "2026-12-24"
+ },
+ {
+  "slug": "salary-scripts",
+  "keyword": "SALARY",
+  "title": "Salary Expectations Answer Scripts",
+  "subtitle": "3 answers to “What are your salary expectations?”",
+  "description": "How to prepare in 15 minutes, three ready-to-use answers for each stage of hiring in the UAE, GCC and India, and what not to say.",
+  "file": "Skilleaze-Salary-Expectations-Scripts.pdf",
+  "date": "2026-12-24"
+ },
+ {
+  "slug": "ai-skills",
+  "keyword": "SKILLS",
+  "title": "AI Skills CV Plan 2027",
+  "subtitle": "How to show AI literacy and human skills on your CV",
+  "description": "A one-page plan to audit the AI tools you already use, rewrite CV bullets as tool + task + result, place them in your summary, skills and experience, and pick one skill to learn in 30 days.",
+  "file": "Skilleaze-AI-Skills-CV-Plan-2027.pdf",
+  "date": "2026-12-25"
+ },
+ {
+  "slug": "ai-prompts",
+  "keyword": "PROMPTS",
+  "title": "7 AI Prompts for Job Seekers",
+  "subtitle": "Copy-paste prompts for your CV, cover letter and interviews",
+  "description": "Seven ready-to-use prompts for ChatGPT, Gemini, Copilot or Claude to match your CV to a job ad, write results-based bullets, draft a cover letter, practise interviews and message recruiters, without inventing anything.",
+  "file": "Skilleaze-AI-Prompts-for-Job-Seekers.pdf",
+  "date": "2026-12-25"
+ }
 ]
