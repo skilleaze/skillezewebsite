@@ -33,3 +33,4 @@ Sitemap: https://www.skilleaze.com/sitemap-keywords-2.xml
 Sitemap: https://www.skilleaze.com/sitemap-keywords-3.xml
 Sitemap: https://www.skilleaze.com/sitemap-keywords-4.xml
 Sitemap: https://www.skilleaze.com/sitemap-keywords-5.xml
+Sitemap: https://www.skilleaze.com/sitemap-guides.xml

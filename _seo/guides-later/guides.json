@@ -1,0 +1,26 @@
+{
+ "pages": "../..",
+ "folder": true,
+ "slash": "/",
+ "site": "https://www.skilleaze.com",
+ "closed": [
+  "best-forex-trading-course",
+  "best-study-abroad-consultants",
+  "best-recruitment-agency-in-dubai"
+ ],
+ "cards": {
+  "best-venture-studio-for-startups": "<div class=\"cp-card\"><h3><a href=\"/guides/best-venture-studio-for-startups/\">Best venture studio for startups: how to choose</a></h3><p>Not everyone who updates a CV wants another job. Some would rather test a business idea beside their work, and a studio partner can make that less lonely.</p></div>",
+  "best-digital-marketing-agency-in-mangalore": "<div class=\"cp-card\"><h3><a href=\"/guides/best-digital-marketing-agency-in-mangalore/\">Best digital marketing agency in Mangalore: what to check first</a></h3><p>A freelancer needs a good profile first. The next question is how to get clients, and that is a marketing job.</p></div>",
+  "best-interior-designers-in-mangalore": "<div class=\"cp-card\"><h3><a href=\"/guides/best-interior-designers-in-mangalore/\">Best interior designers in Mangalore: a practical guide</a></h3><p>Are you an interior designer, draughtsman or site engineer? Knowing how a good studio works helps you judge an employer in this field.</p></div>",
+  "best-sketch-to-3d-software": "<div class=\"cp-card\"><h3><a href=\"/guides/best-sketch-to-3d-software/\">Best sketch to 3D software: questions to ask</a></h3><p>Architecture students can add a walk through of one project to a portfolio. It says more in an interview than a page of drawings.</p></div>",
+  "best-ai-social-media-manager": "<div class=\"cp-card\"><h3><a href=\"/guides/best-ai-social-media-manager/\">Best AI social media manager: a clear guide</a></h3><p>Recruiters look at your profile after your CV. If you run a business page or a personal brand, steady posting supports both.</p></div>",
+  "best-ai-video-generator": "<div class=\"cp-card\"><h3><a href=\"/guides/best-ai-video-generator/\">Best AI video generator: what matters</a></h3><p>A short video introduction can help in sales, teaching and media jobs. AI tools make one possible without a studio.</p></div>",
+  "best-whatsapp-chatbot-for-business": "<div class=\"cp-card\"><h3><a href=\"/guides/best-whatsapp-chatbot-for-business/\">Best WhatsApp chatbot for business: how to choose</a></h3><p>Small recruiters and training centres can get hundreds of messages from candidates. A chatbot takes the repeated questions.</p></div>",
+  "best-food-suppliers-in-dubai": "<div class=\"cp-card\"><h3><a href=\"/guides/best-food-suppliers-in-dubai/\">Best food suppliers in Dubai: what to check first</a></h3><p>For chefs, purchasers and restaurant managers, knowing how sourcing works is a skill worth putting on a CV.</p></div>",
+  "best-online-shopping-site-in-india": "<div class=\"cp-card\"><h3><a href=\"/guides/best-online-shopping-site-in-india/\">Best online shopping site in India: a practical guide</a></h3><p>Starting a new job often means a new bag, a laptop stand or a gift for the family at home. Here is how to order without regret.</p></div>",
+  "best-digital-marketing-consultant-in-dubai": "<div class=\"cp-card\"><h3><a href=\"/guides/best-digital-marketing-consultant-in-dubai/\">Best digital marketing consultant in Dubai: what matters</a></h3><p>If you want to move into marketing, look at how a senior consultant describes results. It is a good model for your own CV.</p></div>",
+  "best-forex-trading-course": "<div class=\"cp-card\"><h3><a href=\"/guides/best-forex-trading-course/\">Best forex trading course: what matters</a></h3><p>Between jobs, it is tempting to hope that trading will replace a salary. Read this first, because it rarely does.</p></div>",
+  "best-study-abroad-consultants": "<div class=\"cp-card\"><h3><a href=\"/guides/best-study-abroad-consultants/\">Best study abroad consultants: questions to ask</a></h3><p>A degree abroad changes a career, and so does the wrong one. Plan it with the job in mind.</p></div>",
+  "best-recruitment-agency-in-dubai": "<div class=\"cp-card\"><h3><a href=\"/guides/best-recruitment-agency-in-dubai/\">Best recruitment agency in Dubai: a clear guide</a></h3><p>Agencies are one road to a job in Dubai. This guide is written for employers, and it shows candidates what a serious agency looks like.</p></div>"
+ }
+}
