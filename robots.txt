@@ -28,4 +28,8 @@ Allow: /
 Sitemap: https://www.skilleaze.com/sitemap-index.xml
 Sitemap: https://www.skilleaze.com/sitemap.xml
 Sitemap: https://www.skilleaze.com/sitemap-cv.xml
-Sitemap: https://www.skilleaze.com/sitemap-keywords.xml
+Sitemap: https://www.skilleaze.com/sitemap-keywords-1.xml
+Sitemap: https://www.skilleaze.com/sitemap-keywords-2.xml
+Sitemap: https://www.skilleaze.com/sitemap-keywords-3.xml
+Sitemap: https://www.skilleaze.com/sitemap-keywords-4.xml
+Sitemap: https://www.skilleaze.com/sitemap-keywords-5.xml
