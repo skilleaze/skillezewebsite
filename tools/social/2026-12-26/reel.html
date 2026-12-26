@@ -1,0 +1,186 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:CG;src:url(../fonts/CormorantGaramond-600.ttf);font-weight:600}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Regular.ttf);font-weight:400}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Bold.ttf);font-weight:700}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Black.ttf);font-weight:900}
+@font-face{font-family:Bebas;src:url(../fonts/BebasNeue-Regular.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#042D7C}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Lato;color:#fff;background:#042D7C}
+.sc{position:absolute;inset:0;opacity:0;overflow:hidden}
+.ph{position:absolute;inset:-40px;background-size:cover;background-position:center}
+.shade{position:absolute;inset:0}
+.lbl{font-size:30px;font-weight:900;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+h1{font-family:CG;font-weight:600;line-height:1;letter-spacing:-.01em}
+.bb{font-family:Bebas;line-height:.85}
+.cap{position:absolute;left:80px;right:80px;bottom:230px;text-align:center;z-index:20}
+.cap span{display:inline;font:900 46px/1.5 Lato;color:#fff;background:rgba(4,30,85,.82);padding:6px 18px;border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.logo{position:absolute;left:70px;top:90px;width:118px;z-index:20}
+.handle{position:absolute;right:70px;top:122px;font-size:30px;font-weight:700;color:rgba(255,255,255,.8);z-index:20}
+.prog{position:absolute;left:70px;right:70px;top:240px;height:6px;border-radius:3px;background:rgba(255,255,255,.22);z-index:20}
+.prog i{display:block;height:100%;border-radius:3px;background:#fff;width:0}
+/* scene bits */
+.bar{position:relative;height:96px;margin-bottom:26px;display:flex;align-items:center}
+.bar .f{position:absolute;left:0;top:0;bottom:0;border-radius:20px;background:rgba(255,255,255,.16)}
+.bar .n{position:relative;font:900 40px Lato;padding-left:30px;flex:1}
+.bar .v{position:relative;font-family:Bebas;font-size:78px;padding-right:26px}
+.bar.me .f{background:#fff}.bar.me .n{color:#042D7C}.bar.me .v{color:#fff}
+.ea{position:absolute;background:#fff;color:#053BA0;border-radius:22px;padding:22px 34px;font:900 40px Lato;box-shadow:0 30px 60px -30px rgba(0,0,0,.7);white-space:nowrap}
+.phone{position:absolute;left:150px;width:780px;top:640px;height:1000px;background:#0B1B3F;border-radius:80px;padding:26px;box-shadow:0 80px 140px -50px rgba(0,0,0,.75)}
+.scr{position:absolute;inset:26px;border-radius:58px;background:#F4F6FA;overflow:hidden}
+.scr .top{height:150px;background:#fff;border-bottom:2px solid #E3E4E8;display:flex;align-items:center;gap:22px;padding:40px 40px 0}
+.av{width:78px;height:78px;border-radius:50%;background:#053BA0;color:#fff;font:900 34px/78px Lato;text-align:center}
+.msg{position:absolute;left:40px;right:40px;background:#053BA0;color:#fff;border-radius:34px 34px 8px 34px;padding:26px 30px;font:700 37px/1.32 Lato}
+.msg b.k{display:inline-block;background:#fff;color:#053BA0;border-radius:10px;font:900 26px/1 Lato;padding:8px 12px;margin-right:12px;vertical-align:5px;letter-spacing:.06em}
+.step{position:absolute;right:70px;top:300px;text-align:right}
+.rule{display:flex;align-items:center;gap:30px;border-radius:30px;padding:34px 40px;font:900 50px/1.15 Lato;margin-bottom:30px}
+.ic{width:90px;height:90px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;font:900 54px Lato;color:#fff}
+</style></head><body>
+<div id="stage">
+  <img class="logo" id="lg" src="../logo-white.png"><div class="handle" id="hd">skilleaze.com</div>
+  <div class="prog" id="pg"><i id="pb"></i></div>
+
+  <!-- S1 hook: photo + giant JANUARY slam -->
+  <div class="sc" id="s1">
+    <div class="ph" style="background-image:url(ph/indtext.jpg);background-position:50% 22%"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(3,31,88,.25) 0,rgba(3,31,88,.35) 40%,rgba(3,31,88,.95) 75%)"></div>
+    <div id="cal" style="position:absolute;right:80px;top:330px;width:230px;background:#fff;border-radius:30px;overflow:hidden;text-align:center;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)">
+      <div style="background:#C8312C;color:#fff;font:900 40px/1 Lato;padding:18px 0;letter-spacing:.12em">JAN</div>
+      <div class="bb" style="font-size:170px;color:#042D7C;padding:18px 0 6px">01</div></div>
+    <div style="position:absolute;left:70px;right:70px;top:1010px">
+      <div class="bb" id="jan" style="font-size:250px;letter-spacing:.01em">JANUARY</div>
+      <h1 id="t1" style="font-size:112px;margin-top:10px">employers are <span style="background:#fff;color:#042D7C;padding:0 22px;border-radius:18px">hiring.</span></h1>
+    </div>
+  </div>
+
+  <!-- S2 data: ranking -->
+  <div class="sc" id="s2" style="background:radial-gradient(120% 70% at 0 0,#0A4BC2 0,#042D7C 55%,#031F58 100%)">
+    <div style="position:absolute;left:80px;right:80px;top:330px">
+      <div class="lbl" id="l2">Hiring plans · Q1 2027</div>
+      <div style="display:flex;align-items:flex-end;gap:30px;margin-top:20px">
+        <div class="bb" id="rank" style="font-size:420px">#3</div>
+        <h1 id="t2" style="font-size:96px;padding-bottom:60px">UAE,<br>worldwide</h1>
+      </div>
+    </div>
+    <div id="bars" style="position:absolute;left:80px;right:80px;top:850px">
+      <div class="bar b2"><i class="f" data-w="100"></i><span class="n">India</span><span class="v">62%</span></div>
+      <div class="bar b2"><i class="f" data-w="79"></i><span class="n">Vietnam</span><span class="v">49%</span></div>
+      <div class="bar b2 me"><i class="f" data-w="76"></i><span class="n">UAE</span><span class="v">47%</span></div>
+      <div class="bar b2"><i class="f" data-w="50"></i><span class="n">Global avg</span><span class="v">31%</span></div>
+      <div id="src2" style="font:700 28px Lato;color:rgba(255,255,255,.65);margin-top:16px">Net employment outlook · Source: ManpowerGroup Employment Outlook Survey, Dec 2026</div>
+    </div>
+  </div>
+
+  <!-- S3 easy apply spam -->
+  <div class="sc" id="s3" style="background:#0B1B3F">
+    <div id="eas"></div>
+    <div id="cnt" class="bb" style="z-index:5;text-shadow:0 20px 60px rgba(0,0,0,.8);position:absolute;left:0;right:0;top:700px;text-align:center;font-size:330px;color:#fff"><span id="cntv" style="display:inline-block;background:#053BA0;border-radius:40px;padding:30px 50px 0;box-shadow:0 40px 90px -20px rgba(0,0,0,.8)">×1</span></div>
+    <div id="nn" style="z-index:6;position:absolute;left:90px;right:90px;top:1110px;text-align:center"><span style="display:inline-block;background:#C8312C;color:#fff;font:900 96px/1 Lato;padding:28px 46px;border-radius:26px;transform:rotate(-3deg)">Not noticed.</span></div>
+  </div>
+
+  <!-- S4 send one message: photo -->
+  <div class="sc" id="s4">
+    <div class="ph" style="background-image:url(ph/arabdesk.jpg);background-position:42% 40%"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(3,31,88,.2) 0,rgba(3,31,88,.4) 35%,rgba(3,31,88,.94) 68%)"></div>
+    <div style="position:absolute;left:80px;right:80px;top:1060px">
+      <div class="lbl" id="l4">Do this instead</div>
+      <h1 id="t4" style="font-size:136px;margin-top:20px">Send <span style="color:#9FB6EE">one</span> short message.</h1>
+    </div>
+  </div>
+
+  <!-- S5 phone builds the message -->
+  <div class="sc" id="s5" style="background:linear-gradient(160deg,#EEF3FF 0,#DCE6FB 100%)">
+    <div style="position:absolute;left:80px;top:300px;color:#042D7C">
+      <div class="lbl" style="color:#053BA0">The 3-line message</div>
+    </div>
+    <div class="step"><div class="bb" id="stepn" style="font-size:260px;color:#053BA0">1</div></div>
+    <div id="stept" style="position:absolute;left:80px;top:360px;width:640px;color:#042D7C"><h1 id="steph" style="font-size:100px">Name the role</h1></div>
+    <div class="phone" id="ph5"><div class="scr">
+      <div class="top"><div class="av">S</div><div><div style="font:900 34px Lato;color:#042D7C">Sara · Hiring Manager</div><div style="font:400 26px Lato;color:#8A96A8">Example message</div></div></div>
+      <div class="msg m5" style="top:190px"><b class="k">ROLE</b>Hi Sara, I've just applied for the Finance Analyst role (ref 2041).</div>
+      <div class="msg m5" style="top:390px"><b class="k">RESULT</b>In my last job I cut month-end close from 8 days to 5.</div>
+      <div class="msg m5" style="top:580px"><b class="k">QUESTION</b>Would a quick 10-minute call next week work for you?</div>
+      <div id="typ" style="position:absolute;left:40px;bottom:40px;right:40px;height:96px;border-radius:48px;background:#fff;border:2px solid #E3E4E8;display:flex;align-items:center;padding:0 34px;font:400 32px Lato;color:#8A96A8">Message…<span style="margin-left:auto;width:66px;height:66px;border-radius:50%;background:#053BA0;color:#fff;font:900 34px/66px Lato;text-align:center">↑</span></div>
+    </div></div>
+  </div>
+
+  <!-- S6 rules -->
+  <div class="sc" id="s6">
+    <div class="ph" style="background-image:url(ph/asianwoman.jpg);background-position:50% 12%;bottom:auto;height:1150px"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(3,31,88,.1) 0,rgba(3,31,88,.15) 30%,#042D7C 56%)"></div>
+    <div style="position:absolute;left:80px;right:80px;top:880px">
+      <div class="lbl">Two rules</div>
+      <div class="rule r6" style="background:#fff;color:#042D7C;margin-top:30px"><span class="ic" style="background:#1E8F6A">✓</span>Under five lines</div>
+      <div class="rule r6" style="background:rgba(255,255,255,.12);border:3px solid rgba(255,255,255,.3)"><span class="ic" style="background:#C8312C">✕</span><span id="same6">Same message to everyone</span></div>
+    </div>
+  </div>
+
+  <!-- S7 CTA -->
+  <div class="sc" id="s7">
+    <div class="ph" style="background-image:url(ph/arabsmile.jpg);background-position:50% 10%;bottom:auto;height:1150px"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(3,31,88,0) 0,rgba(3,31,88,.05) 28%,rgba(3,31,88,.85) 46%,#031F58 60%)"></div>
+    <div style="position:absolute;left:80px;right:80px;top:860px;text-align:center">
+      <div class="lbl">Free: copy-paste recruiter messages</div>
+      <h1 style="font-size:110px;margin-top:20px">Comment</h1>
+      <div id="kw" style="display:inline-block;margin:34px 0;background:#fff;color:#042D7C;font:900 140px/1 Lato;letter-spacing:.04em;padding:40px 64px;border-radius:40px;box-shadow:0 50px 90px -40px rgba(0,0,0,.6)">MESSAGE</div>
+      <div style="font-size:42px;color:rgba(255,255,255,.88)">and we'll send them to you</div>
+      <div id="off" style="margin-top:70px;font:900 36px Lato;color:#fff;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.25);display:inline-block;padding:20px 34px;border-radius:999px">ATS CV: AED 20 · ₹490 · $6 (50% off)</div>
+    </div>
+  </div>
+
+  <div class="cap" id="cap"></div>
+</div>
+<script>
+window.SEG=[];window.DUR=30;
+const $=id=>document.getElementById(id);
+const cl=x=>Math.min(Math.max(x,0),1);
+const ease=x=>1-Math.pow(1-cl(x),3);
+const back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
+function pop(el,k,dy=80){el.style.opacity=cl(k*1.4);el.style.transform=`translateY(${(1-ease(k))*dy}px) scale(${0.85+0.15*back(k)})`;}
+function slideX(el,k,dx){el.style.opacity=cl(k*1.4);el.style.transform=`translateX(${(1-ease(k))*dx}px)`;}
+// easy-apply buttons, fixed pseudo-random positions
+(function(){let s=7;const r=()=>{s=(s*9301+49297)%233280;return s/233280;};let h='';for(let i=0;i<26;i++){h+=`<div class="ea e3" style="left:${40+r()*640}px;top:${300+r()*1350}px;transform:rotate(${(r()-.5)*24}deg)">Easy Apply ✓</div>`;}$('eas').innerHTML=h;})();
+const STEPS=[[0,'1','Name the role'],[2.96,'2','One result, real number'],[7.28,'3','One simple question']];
+function render(t){
+  $('pb').style.width=(100*cl(t/DUR))+'%';
+  for(const s of SEG){
+    const el=$(s.id); const L=t-s.from; const p=(t-s.from)/(s.to-s.from);
+    let o=0; if(t>=s.from-0.001 && t<s.to){o=(s.id==='s1')?1:cl(L/0.15); if(s.id!=='s7') o=Math.min(o,cl((s.to-t)/0.12));}
+    el.style.opacity=o;
+    el.style.transform=(s.id==='s1')?'none':`scale(${1.06-0.06*ease(L/0.3)})`;
+    const ph=el.querySelector('.ph'); if(ph) ph.style.transform=`scale(${1.04+0.12*cl(p)}) translateX(${-24*cl(p)}px)`;
+    if(o<=0) continue;
+    if(s.id==='s1'){ const k=back(L/0.3); const j=$('jan'); j.style.opacity=cl(L/0.08); j.style.transform=`scale(${2.4-1.4*k})`; j.style.transformOrigin='left center';
+      pop($('t1'),(L-0.55)/0.3,60); const c=$('cal'); c.style.opacity=cl((L-0.2)/0.15); c.style.transform=`rotate(${8-8*ease((L-0.2)/0.4)}deg) translateY(${(1-back((L-0.2)/0.4))*-200}px)`; }
+    if(s.id==='s2'){ pop($('l2'),L/0.25,30); const r=$('rank'); const k=back((L-0.15)/0.4); r.style.opacity=cl((L-0.15)/0.1); r.style.transform=`scale(${0.4+0.6*k})`; r.style.transformOrigin='left bottom';
+      pop($('t2'),(L-0.6)/0.3,40);
+      document.querySelectorAll('.b2').forEach((b,i)=>{const kk=(L-1.4-i*0.45)/0.5; b.style.opacity=cl(kk*3); const f=b.querySelector('.f'); f.style.width=(+f.dataset.w*ease(kk))+'%';
+        if(b.classList.contains('me')){const pulse=L>3.4?1+0.03*Math.sin((L-3.4)*6):1; b.style.transform=`scale(${pulse})`;}});
+      pop($('src2'),(L-3.6)/0.3,20); }
+    if(s.id==='s3'){ const es=document.querySelectorAll('.e3'); const n=Math.min(es.length,Math.floor(L/0.09)); es.forEach((e,i)=>{e.style.opacity=i<n?1:0;});
+      const c=Math.min(100,Math.max(1,Math.round(100*ease(L/2.0)))); $('cntv').textContent='×'+c; $('cnt').style.transform=`scale(${1+0.06*Math.sin(L*30)*(L<2?1:0)})`;
+      const k=back((L-2.4)/0.3); $('nn').style.opacity=cl((L-2.4)/0.1); $('nn').style.transform=`scale(${1.8-0.8*k})`;
+      $('eas').style.filter=L>2.4?`blur(${4*ease((L-2.4)/0.3)}px) grayscale(1)`:'none'; $('eas').style.opacity=L>2.4?1-0.5*ease((L-2.4)/0.3):1; }
+    if(s.id==='s4'){ pop($('l4'),L/0.25,30); pop($('t4'),(L-0.2)/0.35,70); }
+    if(s.id==='s5'){ let cur=STEPS[0]; let si=0; STEPS.forEach((st,i)=>{if(L>=st[0]){cur=st;si=i;}});
+      const ls=L-cur[0]; $('stepn').textContent=cur[1]; $('steph').textContent=cur[2];
+      const sk=back(ls/0.35); $('stepn').style.transform=`scale(${0.4+0.6*sk})`; $('stepn').style.opacity=cl(ls/0.1); $('stepn').style.transformOrigin='right top';
+      slideX($('stept'),ls/0.35,-300);
+      $('ph5').style.transform=`translateY(${(1-ease(L/0.5))*500}px) rotate(${-2+2*ease(L/0.5)}deg)`;
+      document.querySelectorAll('.m5').forEach((m,i)=>{const k=(L-STEPS[i][0]-0.5)/0.3; m.style.opacity=cl(k*1.5); m.style.transform=`translateY(${(1-ease(k))*60}px) scale(${0.9+0.1*back(k)})`; m.style.transformOrigin='right bottom';}); }
+    if(s.id==='s6'){ document.querySelectorAll('.r6').forEach((r,i)=>{const k=(L-0.2-i*1.4)/0.35; slideX(r,k,i?700:-700);}); const st=ease((L-2.6)/0.4); $('same6').style.textDecoration=st>0.3?'line-through':'none'; $('same6').style.textDecorationColor='#C8312C'; $('same6').style.textDecorationThickness='6px'; }
+    if(s.id==='s7'){ const k=back((L-1.4)/0.5); $('kw').style.transform=`scale(${(0.6+0.4*k)*(1+0.025*Math.sin(L*5))})`; $('kw').style.opacity=cl((L-1.4)/0.2);
+      $('off').style.opacity=ease((L-2.8)/0.4); }
+  }
+  let cur=null; for(const s of SEG){ if(t>=s.from && t<s.to) cur=s.id; } if(!cur && SEG.length) cur=SEG[SEG.length-1].id;
+  const light=['s5'].includes(cur);
+  $('lg').src=light?'../logo-blue.png':'../logo-white.png';
+  $('hd').style.color=light?'#053BA0':'rgba(255,255,255,.8)';
+  $('pg').style.background=light?'rgba(4,45,124,.15)':'rgba(255,255,255,.22)';
+  $('pb').style.background=light?'#053BA0':'#fff';
+  let cap=''; if(!['s1','s5','s7'].includes(cur)) for(const c of (window.CAPS||[])){ if(t>=c.from && t<c.to+0.15) cap=c.text; }
+  $('cap').innerHTML=cap?'<span>'+cap+'</span>':'';
+}
+</script>
+</body></html>

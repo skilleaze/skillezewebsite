@@ -52,5 +52,23 @@
   "description": "Seven ready-to-use prompts for ChatGPT, Gemini, Copilot or Claude to match your CV to a job ad, write results-based bullets, draft a cover letter, practise interviews and message recruiters, without inventing anything.",
   "file": "Skilleaze-AI-Prompts-for-Job-Seekers.pdf",
   "date": "2026-12-25"
+ },
+ {
+  "slug": "q1-job-plan",
+  "keyword": "PLAN",
+  "title": "Q1 2027 Job Search Plan",
+  "subtitle": "A 4-week plan for January's hiring season",
+  "description": "A one-page, week-by-week plan to get your CV and LinkedIn ready, build a target list of 20 companies, apply smart, message hiring managers and follow up, with a weekly tracker. Includes the latest Q1 2027 hiring outlook for the UAE and India.",
+  "file": "Skilleaze-Q1-2027-Job-Search-Plan.pdf",
+  "date": "2026-12-26"
+ },
+ {
+  "slug": "recruiter-messages",
+  "keyword": "MESSAGE",
+  "title": "Recruiter Message Templates",
+  "subtitle": "6 copy-paste messages for recruiters and hiring managers",
+  "description": "The 3-line message formula (role, result, question) plus six ready-to-edit templates: after applying, LinkedIn connection note, referral request, 7-day follow-up, interview thank-you and a final follow-up.",
+  "file": "Skilleaze-Recruiter-Message-Templates.pdf",
+  "date": "2026-12-26"
  }
 ]
