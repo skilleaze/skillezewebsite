@@ -47,7 +47,7 @@ Newest entries at the top. Each run adds three lines. Never write passwords, key
 | TikTok | https://www.tiktok.com/@skilleaze.global | exists | 2026-12-26 |
 | Google Business Profile | – | not found; waiting for Muneez to confirm in-person meetings + street address | 2026-12-26 |
 | Bing Places / Apple Business | – | only after Google profile is allowed | 2026-12-26 |
-| Crunchbase | – | not found; prepared, waiting for yes | 2026-12-26 |
+| Crunchbase | – | not found (re-checked); prepared, waiting for yes | 2026-12-26 |
 | Trustpilot | – | not found; prepared, waiting for yes | 2026-12-26 |
 | Justdial | – | not found; check free + fit before use | 2026-12-26 |
 | Sulekha | – | not found; check free + fit before use | 2026-12-26 |
@@ -64,6 +64,10 @@ Newest entries at the top. Each run adds three lines. Never write passwords, key
 - No phone or WhatsApp number in listings unless Muneez asks.
 
 ## Runs
+
+- 2026-12-26 Sat 05:09 Dubai (scheduled run, checks): site, robots.txt, sitemap index (8 sitemaps), guides, llms.txt, /about/, IndexNow key all 200; seo/ not served (404); last Vercel deploy success.
+- 2026-12-26 Sat (direct answer): /ats-cv/ now opens with a 57-word direct answer ("An ATS-friendly CV is...") in the server HTML and as the first visible line of Service details; only facts already on the page. Deployed and live; IndexNow sent (200). Other service pages still lack a 40-60 word answer: next Saturdays, one at a time.
+- 2026-12-26 Sat (facts + listing): no new fact differences found beyond the founder name question already under Needs Muneez. Crunchbase re-checked: still no Skilleaze profile (only unrelated Skillmaze/Skillwaze); stays prepared, waiting for yes.
 
 - 2026-12-26 Sat (AI search): checks passed (home, robots, sitemaps, guides, IndexNow key 200; last Vercel deploy success). Direct answer: llms.txt now opens with the "Skilleaze is a career advisory..." definition instead of "career services company".
 - 2026-12-26 Sat (facts): home page data got the same description and the TikTok profile in sameAs; about page founder in page data now matches the visible name. Footer address "Puttur, Mangalore" is the same on all pages, left as is. Founder name order asked under Needs Muneez.
