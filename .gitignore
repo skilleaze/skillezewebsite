@@ -1,1 +1,7 @@
 .DS_Store
+
+# daily social working files (licensed stock photos, render copies, raw voiceover)
+tools/social/*/ph/
+tools/social/*/out/
+tools/social/*/reel.mp4
+tools/social/*/vo.mp3
