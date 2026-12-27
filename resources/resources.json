@@ -70,5 +70,23 @@
   "description": "The 3-line message formula (role, result, question) plus six ready-to-edit templates: after applying, LinkedIn connection note, referral request, 7-day follow-up, interview thank-you and a final follow-up.",
   "file": "Skilleaze-Recruiter-Message-Templates.pdf",
   "date": "2026-12-26"
+ },
+ {
+  "slug": "uae-resignation",
+  "keyword": "RESIGN",
+  "title": "UAE Resignation Kit",
+  "subtitle": "Notice period, gratuity, resignation letter and exit checklist",
+  "description": "The UAE labour-law basics people get wrong when they resign: 30–90 day notice, how to work out your gratuity (21/30 days per year on basic salary), the 14-day final pay rule, a copy-paste resignation letter and a 10-point exit checklist.",
+  "file": "Skilleaze-UAE-Resignation-Kit.pdf",
+  "date": "2026-12-27"
+ },
+ {
+  "slug": "interview-questions",
+  "keyword": "ASK",
+  "title": "Questions to Ask at the End of an Interview",
+  "subtitle": "15 smart questions for when they ask “Any questions for us?”",
+  "description": "The 3 questions to ask if you only ask 3, plus 12 more on the role, growth and learning, team and ways of working, and what to avoid in a first interview.",
+  "file": "Skilleaze-Interview-Questions-to-Ask.pdf",
+  "date": "2026-12-27"
  }
 ]
