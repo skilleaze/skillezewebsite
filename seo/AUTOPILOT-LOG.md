@@ -7,6 +7,7 @@ Newest entries at the top. Each run adds three lines. Never write passwords, key
 - Answer the two setup questions (below).
 - Founder name: the live site shows "Hashim Mohammed" (about page, city pages, llms.txt); the autopilot facts say "Mohammed Hashim". Which spelling is right? Page data now matches the visible text until you answer. (asked 26 Dec)
 - Business listings: approve the list and text in "Listings" (one yes covers the list). Confirm whether Skilleaze meets customers in person at the Puttur office and the real street address, before any Google Business Profile.
+- Social: next week's 5-post plan is in seo/SOCIAL-WEEK.md. Say yes to let the daily carousel + reel task use it (and to let Sunday runs plan each week by themselves). Nothing was scheduled by the SEO autopilot. (asked 27 Dec)
 
 ## Needs browser
 
@@ -63,7 +64,20 @@ Newest entries at the top. Each run adds three lines. Never write passwords, key
 - Website: https://www.skilleaze.com/ · Email: hello@skilleaze.com · Logo: https://www.skilleaze.com/assets/logo-blue.webp
 - No phone or WhatsApp number in listings unless Muneez asks.
 
+## Weekly summaries
+
+### Week to Sun 27 Dec 2026
+1. Setup done 26 Dec: sitemaps, robots.txt (AI bots in, /admin/ closed), llms.txt, page data on home and /about, 4 First guides live.
+2. First direct answer live on /ats-cv/; other service pages get one each Saturday.
+3. No new city pages; growth test counts from 26 Dec (first check Mon 11 Jan 2027).
+4. Search Console and Bing still need your signed-in browser; listings wait for your yes.
+5. No click or index numbers yet: Search Console data was not read this week.
+
 ## Runs
+
+- 2026-12-27 Sun 05:10 Dubai (scheduled run, checks): home, robots.txt (9 sitemaps listed), sitemap index, llms.txt, /about/, guides, service pages, IndexNow key all 200; seo/ not served (404); last Vercel deploy success.
+- 2026-12-27 Sun (social plan): 5 posts for 28 Dec to 3 Jan written in seo/SOCIAL-WEEK.md (2 teach, 1 product, 1 guide with link, 1 question), each linked to a live page. Not scheduled: waiting for Muneez's yes (under Needs Muneez).
+- 2026-12-27 Sun (summary): weekly summary added above. No live pages changed, so no IndexNow send and no deploy needed today.
 
 - 2026-12-26 Sat 05:09 Dubai (scheduled run, checks): site, robots.txt, sitemap index (8 sitemaps), guides, llms.txt, /about/, IndexNow key all 200; seo/ not served (404); last Vercel deploy success.
 - 2026-12-26 Sat (direct answer): /ats-cv/ now opens with a 57-word direct answer ("An ATS-friendly CV is...") in the server HTML and as the first visible line of Service details; only facts already on the page. Deployed and live; IndexNow sent (200). Other service pages still lack a 40-60 word answer: next Saturdays, one at a time.
