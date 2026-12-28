@@ -1,0 +1,165 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:CG;src:url(../fonts/CormorantGaramond-600.ttf);font-weight:600}
+@font-face{font-family:CG;src:url(../fonts/CormorantGaramond-700.ttf);font-weight:700}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Regular.ttf);font-weight:400}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Bold.ttf);font-weight:700}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Black.ttf);font-weight:900}
+@font-face{font-family:Bebas;src:url(../fonts/BebasNeue-Regular.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#ccc;font-family:Lato;color:#2C3E50}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F8F9FA}
+.ph{position:absolute;background-size:cover;background-position:center}
+.seal{position:absolute;left:72px;top:64px;width:92px;z-index:5}
+.pg{position:absolute;right:72px;top:96px;font:900 22px Lato;letter-spacing:.16em;color:#8A96A8;z-index:5}
+.lbl{font-size:24px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:#053BA0}
+h1,h2{font-family:CG;font-weight:600;color:#042D7C;line-height:1;letter-spacing:-.01em}
+p{font-size:33px;line-height:1.42}
+.bb{font-family:Bebas;line-height:.82}
+.sw{position:absolute;right:72px;bottom:64px;font:900 24px Lato;letter-spacing:.14em;color:#053BA0;z-index:5}
+.url{position:absolute;left:72px;bottom:64px;font-size:21px;color:#8A96A8;z-index:5;max-width:760px}
+.chip{display:inline-flex;align-items:center;gap:14px;border-radius:999px;padding:14px 24px;font:900 26px Lato}
+.bar{display:flex;align-items:center;gap:22px;margin-top:22px}
+.bar .nm{width:250px;font:900 27px/1.15 Lato}
+.bar .tr{flex:1;height:66px;background:rgba(255,255,255,.08);border-radius:14px;position:relative}
+.bar .fl{position:absolute;left:0;top:0;bottom:0;border-radius:14px;display:flex;align-items:center;justify-content:flex-end;padding-right:20px;font:52px/1 Bebas}
+</style></head><body>
+
+<!-- 1 COVER: full-bleed photo, podium overlay -->
+<div class="s" id="s1" style="background:#042D7C">
+  <div class="ph" style="inset:0;background-image:url(ph/cover.jpg);background-position:50% 18%"></div>
+  <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,31,88,.55) 0,rgba(3,31,88,0) 22%,rgba(3,31,88,0) 38%,rgba(4,45,124,.92) 62%,#031F58 100%)"></div>
+  <img class="seal" src="../logo-white.png">
+  <div class="chip" style="position:absolute;right:72px;top:80px;background:#fff;color:#042D7C;font-size:21px;letter-spacing:.14em">JAN–MAR 2027 HIRING</div>
+  <div style="position:absolute;left:72px;right:72px;top:600px;color:#fff">
+    <h1 style="color:#fff;font-size:104px">Who's hiring the most in 2027?</h1>
+    <p style="color:rgba(255,255,255,.85);font-size:31px;margin-top:20px">The new ManpowerGroup survey of employers just ranked the world. Two of the top three are ours.</p>
+  </div>
+  <div style="position:absolute;left:72px;bottom:120px;display:flex;align-items:flex-end;gap:14px">
+    <div style="width:200px;height:150px;background:#C9D6F5;color:#042D7C;border-radius:22px 22px 0 0;text-align:center;padding-top:16px"><div class="bb" style="font-size:66px">#2</div><div style="font:900 18px Lato;letter-spacing:.1em;margin-top:8px">VIETNAM 49%</div></div>
+    <div style="width:220px;height:210px;background:#fff;color:#042D7C;border-radius:22px 22px 0 0;text-align:center;padding-top:20px"><div class="bb" style="font-size:96px">#1</div><div style="font:900 21px Lato;letter-spacing:.1em;margin-top:10px">INDIA 62%</div></div>
+    <div style="width:200px;height:120px;background:#053BA0;color:#fff;border:3px solid #9FB6EE;border-bottom:0;border-radius:22px 22px 0 0;text-align:center;padding-top:12px"><div class="bb" style="font-size:60px">#3</div><div style="font:900 18px Lato;letter-spacing:.1em;margin-top:6px">UAE 47%</div></div>
+  </div>
+  <div class="sw" style="color:#fff">SWIPE →</div>
+</div>
+
+<!-- 2 RANKING: navy, horizontal bars -->
+<div class="s" id="s2" style="background:radial-gradient(120% 80% at 0 0,#0A4BC2 0,#042D7C 50%,#031F58 100%);color:#fff">
+  <img class="seal" src="../logo-white.png"><div class="pg" style="color:rgba(255,255,255,.7)">02 / 07</div>
+  <div style="position:absolute;left:72px;right:72px;top:230px">
+    <div class="lbl" style="color:#9FB6EE">Net employment outlook · Q1 2027</div>
+    <h2 style="color:#fff;font-size:84px;margin-top:16px">India leads the world. The UAE is 3rd.</h2>
+    <p style="font-size:28px;color:rgba(255,255,255,.75);margin-top:18px">% of employers planning to hire minus % planning to cut staff.</p>
+    <div style="margin-top:34px">
+      <div class="bar"><div class="nm">🇮🇳 India</div><div class="tr"><div class="fl" style="width:100%;background:#fff;color:#042D7C">62%</div></div></div>
+      <div class="bar"><div class="nm">🇻🇳 Vietnam</div><div class="tr"><div class="fl" style="width:79%;background:#C9D6F5;color:#042D7C">49%</div></div></div>
+      <div class="bar"><div class="nm">🇦🇪 UAE</div><div class="tr"><div class="fl" style="width:76%;background:#5B86E5;color:#fff">47%</div></div></div>
+      <div class="bar"><div class="nm" style="font-weight:700;color:rgba(255,255,255,.75)">Asia Pacific &amp; Middle East</div><div class="tr"><div class="fl" style="width:61%;background:rgba(255,255,255,.28)">38%</div></div></div>
+      <div class="bar"><div class="nm" style="font-weight:700;color:rgba(255,255,255,.75)">Global average</div><div class="tr"><div class="fl" style="width:50%;background:rgba(255,255,255,.18)">31%</div></div></div>
+    </div>
+    <div style="display:flex;gap:18px;margin-top:40px">
+      <div style="flex:1;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.2);border-radius:24px;padding:22px 26px;font-size:26px;line-height:1.3"><b class="bb" style="font-size:58px;display:block">71%</b>of Indian employers plan to add staff</div>
+      <div style="flex:1;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.2);border-radius:24px;padding:22px 26px;font-size:26px;line-height:1.3"><b class="bb" style="font-size:58px;display:block">+1 PT</b>UAE outlook vs. the same quarter last year</div>
+    </div>
+  </div>
+  <div class="url" style="color:rgba(255,255,255,.55)">Source: ManpowerGroup Employment Outlook Survey Q1 2027, via Khaleej Times (8 Dec) &amp; People Matters (9 Dec 2026)</div>
+</div>
+
+<!-- 3 INDIA SECTORS: split photo left, list right -->
+<div class="s" id="s3" style="background:#fff">
+  <div class="ph" style="left:0;top:0;bottom:0;width:430px;background-image:url(ph/factory.jpg);background-position:36% 0"></div>
+  <div style="position:absolute;left:0;top:0;bottom:0;width:430px;background:linear-gradient(90deg,rgba(3,31,88,.15),rgba(3,31,88,0) 60%)"></div>
+  <img class="seal" src="../logo-white.png"><div class="pg">03 / 07</div>
+  <div style="position:absolute;left:300px;bottom:120px;background:#042D7C;color:#fff;border-radius:26px;padding:24px 28px;width:280px;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)"><div class="bb" style="font-size:80px">+27</div><div style="font:900 19px/1.3 Lato;letter-spacing:.08em;margin-top:8px">POINTS: HOSPITALITY'S JUMP IN A YEAR, THE BIGGEST</div></div>
+  <div style="position:absolute;left:500px;right:64px;top:190px">
+    <div class="lbl">India · by sector</div>
+    <h2 style="font-size:70px;margin-top:14px">Where hiring plans are strongest</h2>
+    <div style="margin-top:26px">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;padding:15px 0;border-bottom:2px solid #E3E4E8"><span style="font:900 26px Lato;color:#042D7C">Finance &amp; insurance</span><span class="bb" style="font-size:54px;color:#053BA0">70%</span></div>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;padding:15px 0;border-bottom:2px solid #E3E4E8"><span style="font:900 26px Lato;color:#042D7C">Utilities &amp; resources</span><span class="bb" style="font-size:54px;color:#053BA0">70%</span></div>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;padding:15px 0;border-bottom:2px solid #E3E4E8"><span style="font:900 26px Lato;color:#042D7C">Manufacturing</span><span class="bb" style="font-size:54px;color:#053BA0">67%</span></div>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;padding:15px 0;border-bottom:2px solid #E3E4E8"><span style="font:900 26px Lato;color:#042D7C">Trade &amp; logistics</span><span class="bb" style="font-size:54px;color:#053BA0">61%</span></div>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;padding:15px 0;border-bottom:2px solid #E3E4E8"><span style="font:900 26px Lato;color:#042D7C">Hospitality</span><span class="bb" style="font-size:54px;color:#053BA0">61%</span></div>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;padding:15px 0;border-bottom:2px solid #E3E4E8"><span style="font:900 26px Lato;color:#042D7C">Health &amp; public sector</span><span class="bb" style="font-size:54px;color:#053BA0">60%</span></div>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;padding:15px 0"><span style="font:900 26px Lato;color:#042D7C">IT &amp; professional</span><span class="bb" style="font-size:54px;color:#053BA0">57%</span></div>
+    </div>
+  </div>
+  <div class="url" style="left:500px;max-width:520px">Net employment outlook. Source: ManpowerGroup Q1 2027, via People Matters</div>
+  <div class="sw" style="bottom:110px">SWIPE →</div>
+</div>
+
+<!-- 4 INSIGHT: UAE photo band + overlapping cards -->
+<div class="s" id="s4" style="background:#F8F9FA">
+  <div class="ph" style="inset:0 0 auto 0;height:520px;background-image:url(ph/uaeteam.jpg);background-position:50% 40%"></div>
+  <div style="position:absolute;inset:0 0 auto 0;height:520px;background:linear-gradient(180deg,rgba(3,31,88,.55) 0,rgba(3,31,88,0) 35%)"></div>
+  <img class="seal" src="../logo-white.png"><div class="pg" style="color:#fff">04 / 07</div>
+  <div style="position:absolute;left:72px;right:72px;top:430px;background:#fff;border-radius:34px;padding:40px 44px;box-shadow:0 40px 90px -50px rgba(4,45,124,.6)">
+    <div class="lbl">The UAE picture</div>
+    <h2 style="font-size:66px;margin-top:12px">Hiring is back, and it wants proof.</h2>
+    <div style="display:flex;gap:18px;margin-top:28px">
+      <div style="flex:1;background:#042D7C;color:#fff;border-radius:24px;padding:22px 24px;font-size:24px;line-height:1.3"><b class="bb" style="font-size:72px;display:block">+16%</b>UAE hiring, April to Sept 2026 (Naukrigulf)</div>
+      <div style="flex:1.25;background:#EEF3FF;color:#042D7C;border-radius:24px;padding:22px 24px;font-size:24px;line-height:1.35"><b style="font:900 19px Lato;letter-spacing:.14em;display:block;color:#053BA0;margin-bottom:8px">RECOVERY LED BY</b>Manufacturing · healthcare · real estate · construction</div>
+    </div>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;top:1000px">
+    <div style="font:900 21px Lato;letter-spacing:.16em;color:#053BA0">SKILLS IN DEMAND</div>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:14px">
+      <span class="chip" style="background:#fff;border:2px solid #C9D6F5;color:#042D7C;font-size:23px;padding:10px 20px">AI &amp; machine learning</span><span class="chip" style="background:#fff;border:2px solid #C9D6F5;color:#042D7C;font-size:23px;padding:10px 20px">Cloud</span><span class="chip" style="background:#fff;border:2px solid #C9D6F5;color:#042D7C;font-size:23px;padding:10px 20px">Engineering</span><span class="chip" style="background:#fff;border:2px solid #C9D6F5;color:#042D7C;font-size:23px;padding:10px 20px">Financial services</span>
+    </div>
+    <p style="font-size:25px;margin-top:20px;color:#5B6B7F">Employers increasingly prefer experienced hires, so lead your CV with results.</p>
+  </div>
+  <div class="url">Source: Khaleej Times, 8 Dec 2026</div>
+  <div class="sw">SWIPE →</div>
+</div>
+
+<!-- 5 TIPS: big numbers grid with circle photo -->
+<div class="s" id="s5" style="background:#fff">
+  <img class="seal" src="../logo-blue.png"><div class="pg">05 / 07</div>
+  <div class="ph" style="right:-70px;top:170px;width:400px;height:400px;border-radius:50%;background-image:url(ph/meeting.jpg);background-position:50% 25%;border:14px solid #EEF3FF"></div>
+  <div style="position:absolute;left:72px;top:220px;width:560px">
+    <div class="lbl">Your January move</div>
+    <h2 style="font-size:84px;margin-top:14px">Aim your CV at a hiring sector</h2>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;top:600px;display:grid;grid-template-columns:1fr 1fr;gap:20px">
+    <div style="background:#F8F9FA;border-radius:26px;padding:26px 28px"><div class="bb" style="font-size:70px;color:#053BA0">01</div><div style="font:900 28px/1.25 Lato;color:#042D7C;margin-top:8px">Pick 1–2 sectors</div><div style="font-size:24px;line-height:1.35;margin-top:8px">that match the experience you already have.</div></div>
+    <div style="background:#F8F9FA;border-radius:26px;padding:26px 28px"><div class="bb" style="font-size:70px;color:#053BA0">02</div><div style="font:900 28px/1.25 Lato;color:#042D7C;margin-top:8px">Save 10 job posts</div><div style="font-size:24px;line-height:1.35;margin-top:8px">and circle the skills that keep repeating.</div></div>
+    <div style="background:#042D7C;color:#fff;border-radius:26px;padding:26px 28px"><div class="bb" style="font-size:70px;color:#9FB6EE">03</div><div style="font:900 28px/1.25 Lato;margin-top:8px">Use their exact words</div><div style="font-size:24px;line-height:1.35;margin-top:8px;color:rgba(255,255,255,.85)">in your headline, summary and skills.</div></div>
+    <div style="background:#F8F9FA;border-radius:26px;padding:26px 28px"><div class="bb" style="font-size:70px;color:#053BA0">04</div><div style="font:900 28px/1.25 Lato;color:#042D7C;margin-top:8px">Add 3 numbers</div><div style="font-size:24px;line-height:1.35;margin-top:8px">money, time, people or % change.</div></div>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;top:1150px;font-size:24px;color:#8A96A8">Hiring plans are intentions, not guaranteed vacancies. Apply early and track every application.</div>
+  <div class="sw">SWIPE →</div>
+</div>
+
+<!-- 6 COMMENT KEYWORD: royal blue, tilted mockup left -->
+<div class="s" id="s6" style="background:#053BA0;color:#fff">
+  <div style="position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.04) 0 2px,transparent 2px 46px)"></div>
+  <img class="seal" src="../logo-white.png"><div class="pg" style="color:rgba(255,255,255,.75)">06 / 07</div>
+  <div style="position:absolute;left:-30px;top:230px;width:400px;transform:rotate(-7deg);border-radius:22px;overflow:hidden;box-shadow:0 60px 120px -40px rgba(0,0,0,.8)"><img src="../../../resources/img/Skilleaze-Q1-2027-Hiring-Hotlist.webp" style="width:100%;display:block"></div>
+  <div style="position:absolute;left:450px;right:72px;top:240px">
+    <div class="lbl" style="color:#C9D6F5">Free download</div>
+    <h2 style="font-size:86px;color:#fff;margin-top:16px">Q1 2027 Hiring Hotlist</h2>
+    <p style="font-size:28px;color:rgba(255,255,255,.88);margin-top:22px">Every sector's outlook, job titles to search, what to show on your CV, and a January plan.</p>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;bottom:90px;text-align:center">
+    <div style="font:900 40px Lato">Comment</div>
+    <div style="display:inline-block;margin:22px 0;background:#fff;color:#042D7C;font:900 140px/1 Lato;letter-spacing:.05em;padding:34px 70px;border-radius:40px;box-shadow:0 50px 90px -40px rgba(0,0,0,.6)">HOTLIST</div>
+    <div style="font-size:34px;color:rgba(255,255,255,.9)">and we'll send it to your DMs 📩</div>
+  </div>
+</div>
+
+<!-- 7 OFFER: photo right half, price left on navy -->
+<div class="s" id="s7" style="background:#042D7C;color:#fff">
+  <div class="ph" style="right:0;top:0;bottom:0;width:480px;background-image:url(ph/docs.jpg);background-position:40% 30%"></div>
+  <div style="position:absolute;right:0;top:0;bottom:0;width:480px;background:linear-gradient(90deg,#042D7C 0,rgba(4,45,124,0) 22%)"></div>
+  <img class="seal" src="../logo-white.png"><div class="pg" style="color:#fff">07 / 07</div>
+  <div style="position:absolute;left:72px;top:260px;width:560px">
+    <div class="lbl" style="color:#9FB6EE">Switching sectors in 2027?</div>
+    <h2 style="font-size:76px;color:#fff;margin-top:16px">Get a CV written for the job you want next.</h2>
+    <div style="margin-top:44px;background:#fff;color:#042D7C;border-radius:30px;padding:26px 34px;display:inline-block"><div style="font:900 20px Lato;letter-spacing:.16em;color:#053BA0">ATS-FRIENDLY CV · 50% OFF</div><div class="bb" style="font-size:80px;margin-top:10px;white-space:nowrap">AED 20 · ₹490 · $6</div><div style="font-size:26px;color:#8A96A8;text-decoration:line-through;margin-top:6px">AED 40 · ₹980 · $12</div></div>
+    <p style="font-size:29px;margin-top:30px;color:rgba(255,255,255,.85)">Written by our team · ready in 24 hours · limited time</p>
+    <div class="chip" style="background:#1E8F6A;color:#fff;margin-top:24px">WhatsApp +971 56 705 3289</div>
+  </div>
+  <div class="url" style="color:rgba(255,255,255,.55)">skilleaze.com</div>
+</div>
+
+</body></html>
