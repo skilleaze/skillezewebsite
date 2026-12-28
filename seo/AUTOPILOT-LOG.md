@@ -75,6 +75,9 @@ Newest entries at the top. Each run adds three lines. Never write passwords, key
 
 ## Runs
 
+- 2026-12-28 Mon 05:10 Dubai (scheduled run, checks): home, robots.txt (9 sitemaps, all 200), /about/, /llms.txt, guides, /ats-cv/, IndexNow key all 200 in under 0.5s; Googlebot, Bingbot, GPTBot, ClaudeBot, PerplexityBot user agents get 200; seo/, _seo/, tools/ not served (404); last Vercel deploy (58965f7f39) success.
+- 2026-12-28 Mon (growth test): not due. Last group went live 26 Dec, so the first test is Mon 11 Jan 2027. No new pages opened; Search Console index data still not read (needs browser).
+- 2026-12-28 Mon (result): no change needed. No live pages changed, so no IndexNow send. Needs Muneez items unchanged (founder spelling, listings yes, social plan yes, two setup questions).
 - 2026-12-27 Sun 05:10 Dubai (scheduled run, checks): home, robots.txt (9 sitemaps listed), sitemap index, llms.txt, /about/, guides, service pages, IndexNow key all 200; seo/ not served (404); last Vercel deploy success.
 - 2026-12-27 Sun (social plan): 5 posts for 28 Dec to 3 Jan written in seo/SOCIAL-WEEK.md (2 teach, 1 product, 1 guide with link, 1 question), each linked to a live page. Not scheduled: waiting for Muneez's yes (under Needs Muneez).
 - 2026-12-27 Sun (summary): weekly summary added above. No live pages changed, so no IndexNow send and no deploy needed today.
