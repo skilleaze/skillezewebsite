@@ -106,5 +106,23 @@
   "description": "A one-page fresher CV order, a formula to turn projects and internships into strong bullet points, 8 ways to build proof this month and the fresher mistakes to fix.",
   "file": "Skilleaze-Fresher-CV-Proof-of-Work-Guide.pdf",
   "date": "2026-12-28"
+ },
+ {
+  "slug": "job-scam-check",
+  "keyword": "VERIFY",
+  "title": "Job Offer Scam Checker",
+  "subtitle": "Is this job offer real? Check it in 10 minutes",
+  "description": "8 red flags of fake UAE job offers, 5 quick checks (company, contact, licence, recruiter, MoHRE offer letter) and what to do if you already paid or shared documents.",
+  "file": "Skilleaze-Job-Offer-Scam-Checker.pdf",
+  "date": "2026-12-29"
+ },
+ {
+  "slug": "offer-letter-check",
+  "keyword": "OFFER",
+  "title": "UAE Job Offer Checklist",
+  "subtitle": "Check these lines before you sign your UAE job offer",
+  "description": "Basic salary vs allowances, probation, notice, leave, non-compete and the fine print to check in a UAE offer letter, plus copy-and-paste questions to ask HR.",
+  "file": "Skilleaze-UAE-Job-Offer-Checklist.pdf",
+  "date": "2026-12-29"
  }
 ]

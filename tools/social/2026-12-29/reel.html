@@ -1,0 +1,220 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:CG;src:url(../fonts/CormorantGaramond-600.ttf);font-weight:600}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Regular.ttf);font-weight:400}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Bold.ttf);font-weight:700}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Black.ttf);font-weight:900}
+@font-face{font-family:Bebas;src:url(../fonts/BebasNeue-Regular.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#042D7C}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Lato;color:#fff;background:#042D7C}
+.sc{position:absolute;inset:0;opacity:0;overflow:hidden}
+.ph{position:absolute;inset:-40px;background-size:cover;background-position:center}
+.shade{position:absolute;inset:0}
+.lbl{font-size:30px;font-weight:900;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+h1{font-family:CG;font-weight:600;line-height:1;letter-spacing:-.01em}
+.bb{font-family:Bebas;line-height:.85}
+.cap{position:absolute;left:80px;right:80px;bottom:170px;text-align:center;z-index:20}
+.cap span{display:inline;font:900 44px/1.5 Lato;color:#fff;background:rgba(4,30,85,.88);padding:6px 18px;border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.logo{position:absolute;left:70px;top:90px;width:118px;z-index:20}
+.handle{position:absolute;right:70px;top:122px;font-size:30px;font-weight:700;color:rgba(255,255,255,.8);z-index:20}
+.prog{position:absolute;left:70px;right:70px;top:240px;height:6px;border-radius:3px;background:rgba(255,255,255,.22);z-index:20}
+.prog i{display:block;height:100%;border-radius:3px;background:#fff;width:0}
+.ltr{display:inline-block}
+.num{display:inline-block;background:#fff;color:#042D7C;font:110px/1 Bebas;padding:14px 30px 2px;border-radius:24px}
+.row{display:flex;justify-content:space-between;align-items:center;padding:20px 26px;border-radius:16px;font:700 36px Lato;color:#2C3E50;position:relative}
+.row b{font-weight:900;color:#042D7C}
+.mk{position:absolute;left:0;top:0;bottom:0;border-radius:16px;background:#FFE08A;width:0;z-index:0}
+.row>*:not(.mk){position:relative;z-index:1}
+.chip{display:inline-block;border-radius:999px;padding:20px 36px;font:900 46px Lato;margin:10px 6px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.mo{display:flex;align-items:center;justify-content:center;border-radius:20px;font:900 34px Lato;height:118px;background:#fff;color:#8A96A8;border:3px solid #E3E4E8}
+</style></head><body>
+<div id="stage">
+  <img class="logo" id="lg" src="../logo-white.png"><div class="handle" id="hd">skilleaze.com</div>
+  <div class="prog" id="pg"><i id="pb"></i></div>
+
+  <!-- S1 HOOK: man reading offer, words slam, pen line -->
+  <div class="sc" id="s1">
+    <div class="ph" style="background-image:url(ph/paper.jpg);background-position:40% 20%"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(3,31,88,.35) 0,rgba(3,31,88,.05) 28%,rgba(3,31,88,.82) 52%,#031F58 78%)"></div>
+    <div style="position:absolute;left:70px;right:70px;top:930px">
+      <div id="q1" style="font:900 78px/1.15 Lato">Got a <span style="background:#fff;color:#042D7C;padding:0 14px;border-radius:12px">UAE</span> job offer?</div>
+      <div class="bb" id="w1" style="font-size:270px;color:#fff;margin-top:40px;white-space:nowrap"></div>
+      <div class="bb" id="w2" style="font-size:200px;color:#FFD66B;margin-top:-6px">YET.</div>
+      <div style="position:relative;margin-top:50px;height:90px">
+        <div style="position:absolute;left:0;right:220px;bottom:10px;height:4px;background:rgba(255,255,255,.5)"></div>
+        <div style="position:absolute;left:0;bottom:24px;font:700 28px Lato;color:rgba(255,255,255,.6)">✍︎ Signature</div>
+        <div id="xx" style="position:absolute;right:0;bottom:-10px;width:120px;height:120px;border-radius:50%;background:#FF5A52;color:#fff;font:900 80px/120px Lato;text-align:center">✕</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- S2 OFFER LETTER: total highlighted, then the other lines -->
+  <div class="sc" id="s2" style="background:linear-gradient(160deg,#EEF3FF 0,#DCE6FB 100%)">
+    <div style="position:absolute;left:80px;right:80px;top:330px;color:#042D7C">
+      <div class="lbl" id="l2" style="color:#053BA0">Everyone checks</div>
+      <h1 id="t2" style="font-size:112px;margin-top:12px">the total salary.</h1>
+    </div>
+    <div id="ol" style="position:absolute;left:110px;right:110px;top:690px;background:#fff;border-radius:30px;padding:44px 40px 36px;box-shadow:0 60px 120px -50px rgba(4,45,124,.6)">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;padding:0 26px"><span style="font:900 26px Lato;letter-spacing:.18em;color:#053BA0">OFFER LETTER</span><span style="font:700 22px Lato;color:#8A96A8">example</span></div>
+      <div class="row" id="tot" style="background:#042D7C;color:#fff"><span style="font-weight:900">Total monthly salary</span><span class="bb" id="totn" style="font-size:84px">AED 0</span></div>
+      <div class="row"><i class="mk"></i><span>Basic salary</span><b>?</b></div>
+      <div class="row"><i class="mk"></i><span>Probation</span><b>?</b></div>
+      <div class="row"><i class="mk"></i><span>Notice period</span><b>?</b></div>
+      <div class="row"><i class="mk"></i><span>Fees you pay</span><b>?</b></div>
+    </div>
+    <div id="inst" style="position:absolute;left:80px;right:80px;top:1500px;text-align:center"><span style="display:inline-block;background:#042D7C;color:#fff;font:900 50px Lato;padding:22px 40px;border-radius:999px">Check these lines instead 👆</span></div>
+  </div>
+
+  <!-- S3 BASIC: photo band + salary split bar -->
+  <div class="sc" id="s3" style="background:#042D7C">
+    <div class="ph" style="background-image:url(ph/contract.jpg);background-position:50% 25%;inset:-40px -40px auto -40px;height:860px"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(3,31,88,.4) 0,rgba(3,31,88,0) 22%,rgba(4,45,124,.55) 34%,#042D7C 44%)"></div>
+    <div style="position:absolute;left:80px;right:80px;top:640px">
+      <div style="display:flex;align-items:center;gap:30px"><span class="num" id="n3">01</span><span class="bb" id="t3" style="font-size:150px">BASIC SALARY</span></div>
+      <div id="g3" style="font:900 52px/1.2 Lato;margin-top:46px">Gratuity is calculated on<br><span style="background:#FFD66B;color:#042D7C;padding:0 14px;border-radius:12px">basic pay only</span></div>
+      <div style="position:relative;margin-top:120px">
+        <div id="brk" style="position:absolute;left:0;width:50%;top:-80px;height:60px;border:5px solid #FFD66B;border-bottom:0;border-radius:16px 16px 0 0;text-align:center;font:900 30px/50px Lato;color:#FFD66B;letter-spacing:.1em">GRATUITY</div>
+        <div style="display:flex;height:150px;border-radius:22px;overflow:hidden">
+          <div id="b1" style="width:50%;background:#fff;color:#042D7C;display:flex;align-items:center;justify-content:center;font:900 38px Lato">Basic</div>
+          <div id="b2" style="width:30%;background:#5B86E5;display:flex;align-items:center;justify-content:center;font:900 32px Lato">Housing</div>
+          <div id="b3" style="width:20%;background:#3A66C8;display:flex;align-items:center;justify-content:center;font:900 30px Lato">Other</div>
+        </div>
+        <div id="na" style="position:absolute;left:50%;right:0;top:170px;text-align:center;font:900 40px Lato;color:#FF8A84">✕ allowances don't count</div>
+      </div>
+      <div style="font:700 24px Lato;color:rgba(255,255,255,.5);margin-top:120px">Split for illustration · Source: Gulf News, UAE employment contract clauses (Jul 2026)</div>
+    </div>
+  </div>
+
+  <!-- S4 PROBATION: 12-month calendar fills to 6 -->
+  <div class="sc" id="s4" style="background:#F8F9FA">
+    <div style="position:absolute;left:80px;right:80px;top:340px;color:#042D7C">
+      <div style="display:flex;align-items:center;gap:30px"><span class="num" id="n4" style="background:#042D7C;color:#fff">02</span><span class="bb" id="t4" style="font-size:150px">PROBATION</span></div>
+      <div id="s4t" style="font:900 46px/1.25 Lato;margin-top:34px;color:#2C3E50">Under UAE labour law, it can't be longer than…</div>
+    </div>
+    <div id="cal" style="position:absolute;left:80px;right:80px;top:850px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px"></div>
+    <div id="mx" style="position:absolute;left:170px;top:1330px;border:10px solid #D7332B;color:#D7332B;border-radius:24px;padding:12px 28px 0;font:130px/1 Bebas;transform:rotate(-10deg);background:rgba(248,249,250,.9)">6 MONTHS MAX</div>
+  </div>
+
+  <!-- S5 NOTICE: photo + range slider -->
+  <div class="sc" id="s5" style="background:#031F58">
+    <div class="ph" style="background-image:url(ph/phonedesk.jpg);background-position:60% 20%;inset:-40px -40px auto -40px;height:1000px"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(3,31,88,.4) 0,rgba(3,31,88,0) 20%,rgba(3,31,88,.6) 40%,#031F58 52%)"></div>
+    <div style="position:absolute;left:80px;right:80px;top:760px">
+      <div style="display:flex;align-items:center;gap:30px"><span class="num" id="n5">03</span><span class="bb" id="t5" style="font-size:150px">NOTICE PERIOD</span></div>
+      <div style="margin-top:60px;display:flex;align-items:flex-end;gap:20px"><span class="bb" id="rg" style="font-size:230px;color:#fff">30</span><span class="bb" style="font-size:110px;color:#9FB6EE;padding-bottom:16px">DAYS</span></div>
+      <div style="position:relative;margin-top:50px;height:40px;border-radius:20px;background:rgba(255,255,255,.15)">
+        <div id="fill" style="position:absolute;left:0;top:0;bottom:0;border-radius:20px;background:linear-gradient(90deg,#9FB6EE,#fff);width:0"></div>
+      </div>
+      <div style="display:flex;justify-content:space-between;font:900 32px Lato;color:rgba(255,255,255,.7);margin-top:14px"><span>30 days</span><span>legal range</span><span>90 days</span></div>
+      <div id="ky" style="margin-top:56px;text-align:center"><span style="display:inline-block;background:#FFD66B;color:#042D7C;font:900 58px Lato;padding:20px 44px;border-radius:999px;transform:rotate(-2deg)">Know yours 👀</span></div>
+    </div>
+  </div>
+
+  <!-- S6 YOU PAY NOTHING -->
+  <div class="sc" id="s6" style="background:#053BA0">
+    <div style="position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.04) 0 2px,transparent 2px 50px)"></div>
+    <div style="position:absolute;left:80px;right:80px;top:440px">
+      <div style="display:flex;align-items:center;gap:30px"><span class="num" id="n6">04</span><span class="lbl" id="t6" style="color:#C9D6F5;font-size:40px">You pay</span></div>
+      <div class="bb" id="z" style="font-size:440px;margin-top:30px;white-space:nowrap">AED 0</div>
+      <div style="margin-top:40px;text-align:center">
+        <span class="chip cc" style="background:rgba(255,255,255,.12);border:3px solid rgba(255,255,255,.35);text-decoration:line-through">Visa</span>
+        <span class="chip cc" style="background:rgba(255,255,255,.12);border:3px solid rgba(255,255,255,.35);text-decoration:line-through">Recruitment</span><br>
+        <span class="chip cc" style="background:#fff;color:#042D7C">→ the employer's cost</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- S7 CHECKLIST: laptop photo + PDF flies in -->
+  <div class="sc" id="s7">
+    <div class="ph" style="background-image:url(ph/laptop.jpg);background-position:30% 30%"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(3,31,88,.55),rgba(3,31,88,.75) 50%,#031F58)"></div>
+    <div id="pv" style="position:absolute;left:230px;top:360px;width:620px;border-radius:24px;overflow:hidden;box-shadow:0 60px 120px -40px rgba(0,0,0,.8)"><img src="../../../resources/img/Skilleaze-UAE-Job-Offer-Checklist.webp" style="width:100%;display:block"></div>
+    <div style="position:absolute;left:80px;right:80px;top:1300px;text-align:center">
+      <h1 id="t7" style="font-size:96px">The full offer checklist</h1>
+      <div id="hr" style="margin-top:30px"><span class="chip" style="background:#FFD66B;color:#042D7C">+ questions to ask HR</span></div>
+    </div>
+  </div>
+
+  <!-- S8 CTA -->
+  <div class="sc" id="s8" style="background:#042D7C">
+    <div style="position:absolute;inset:0;background:radial-gradient(90% 60% at 50% 40%,#0A4BC2 0,#042D7C 60%,#031F58 100%)"></div>
+    <div style="position:absolute;left:80px;right:80px;top:560px;text-align:center">
+      <div class="lbl" style="color:#C9D6F5">Free UAE job offer checklist</div>
+      <h1 style="font-size:120px;margin-top:20px">Comment</h1>
+      <div id="kw" style="display:inline-block;margin:36px 0;background:#fff;color:#042D7C;font:900 170px/1 Lato;letter-spacing:.05em;padding:40px 70px;border-radius:44px;box-shadow:0 50px 90px -40px rgba(0,0,0,.6)">OFFER</div>
+      <div style="font-size:46px;color:rgba(255,255,255,.9)">and we'll send it to you 📩</div>
+      <div id="off" style="margin-top:70px;font:900 36px Lato;color:#fff;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.3);display:inline-block;padding:22px 38px;border-radius:999px">ATS CV: AED 20 · ₹490 · $6 (50% off)</div>
+    </div>
+  </div>
+
+  <div class="cap" id="cap"></div>
+</div>
+<script>
+window.SEG=[];window.DUR=38;
+const $=id=>document.getElementById(id);
+const cl=x=>Math.min(Math.max(x,0),1);
+const ease=x=>1-Math.pow(1-cl(x),3);
+const back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
+function pop(el,k,dy=80){el.style.opacity=cl(k*1.4);el.style.transform=`translateY(${(1-ease(k))*dy}px) scale(${0.85+0.15*back(k)})`;}
+function slideX(el,k,dx){el.style.opacity=cl(k*1.4);el.style.transform=`translateX(${(1-ease(k))*dx}px)`;}
+function slam(el,k,from=2.2,extra=''){el.style.opacity=cl(k*8);el.style.transform=`${extra} scale(${from-(from-1)*back(k)})`;}
+$('w1').innerHTML=[..."DON'T SIGN"].map(c=>`<span class="ltr">${c===' '?'&nbsp;':c}</span>`).join('');
+const cal=$('cal'); for(let i=1;i<=12;i++){const d=document.createElement('div');d.className='mo';d.textContent='Month '+i;cal.appendChild(d);}
+function render(t){
+  $('pb').style.width=(100*cl(t/DUR))+'%';
+  const last=SEG.length?SEG[SEG.length-1].id:'';
+  for(const s of SEG){
+    const el=$(s.id); const L=t-s.from; const p=(t-s.from)/(s.to-s.from);
+    let o=0; if(t>=s.from-0.001 && (t<s.to || s.id===last)){o=(s.id==='s1')?1:cl(L/0.12); if(s.id!==last) o=Math.min(o,cl((s.to-t)/0.1));}
+    el.style.opacity=o;
+    el.style.transform=(s.id==='s1')?'none':`translateY(${(1-ease(L/0.28))*60}px) scale(${1.05-0.05*ease(L/0.3)})`;
+    const ph=el.querySelector('.ph'); if(ph) ph.style.transform=`scale(${1.04+0.14*cl(p)}) translateY(${-30*cl(p)}px)`;
+    if(o<=0) continue;
+    if(s.id==='s1'){
+      const q=$('q1'); q.style.opacity=1; q.style.transform=`scale(${1.25-0.25*back(L/0.25)})`; q.style.transformOrigin='left center';
+      document.querySelectorAll('#w1 .ltr').forEach((c,i)=>{const kk=(L-1.85-i*0.04)/0.18; c.style.opacity=cl(kk*3); c.style.transform=`translateY(${(1-ease(kk))*-160}px) rotate(${(1-ease(kk))*-18}deg)`;});
+      slam($('w2'),(L-2.55)/0.22,2.4); $('w2').style.transformOrigin='left center';
+      slam($('xx'),(L-2.75)/0.2,2.6,'rotate(0deg)');
+      el.style.transform=`translate(${L>2.55&&L<2.75?Math.sin(L*140)*9:0}px,0)`; }
+    if(s.id==='s2'){ pop($('l2'),L/0.2,30); pop($('t2'),(L-0.15)/0.3,50);
+      const ol=$('ol'); ol.style.opacity=cl((L-0.1)/0.15); ol.style.transform=`translateY(${(1-ease((L-0.1)/0.45))*500}px)`;
+      $('totn').textContent='AED '+Math.round(12000*ease((L-0.5)/1.0)).toLocaleString('en-US');
+      $('tot').style.transform=`scale(${1+0.05*Math.sin(cl((L-0.9)/0.6)*Math.PI)})`;
+      document.querySelectorAll('#s2 .mk').forEach((m,i)=>{m.style.width=(100*ease((L-2.35-i*0.28)/0.3))+'%';});
+      $('tot').style.opacity=1-0.45*ease((L-2.3)/0.4);
+      pop($('inst'),(L-2.2)/0.3,60); }
+    if(s.id==='s3'){ slam($('n3'),L/0.2,2); $('n3').style.transformOrigin='left center'; slideX($('t3'),(L-0.25)/0.3,500);
+      pop($('g3'),(L-2.2)/0.35,50);
+      ['b1','b2','b3'].forEach((b,i)=>{const e=$(b);e.style.transformOrigin='left center';e.style.transform=`scaleX(${ease((L-0.6-i*0.15)/0.4)})`;});
+      const kb=back((L-3.9)/0.35); $('brk').style.opacity=cl((L-3.9)/0.1); $('brk').style.transform=`translateY(${(1-kb)*-60}px)`;
+      const kn=ease((L-5.4)/0.35); $('b2').style.opacity=$('b3').style.opacity=1-0.6*kn; pop($('na'),(L-5.4)/0.3,30); }
+    if(s.id==='s4'){ slam($('n4'),L/0.2,2); $('n4').style.transformOrigin='left center'; slideX($('t4'),(L-0.25)/0.3,-500); pop($('s4t'),(L-1.9)/0.3,30);
+      document.querySelectorAll('.mo').forEach((m,i)=>{const kk=back((L-0.5-i*0.05)/0.25); m.style.transform=`scale(${kk})`;
+        const on=i<6 && L>2.2+i*0.38; m.style.background=on?'#042D7C':'#fff'; m.style.color=on?'#fff':'#8A96A8'; m.style.borderColor=on?'#042D7C':'#E3E4E8'; if(i>=6) m.style.opacity=1-0.5*ease((L-4.7)/0.3);});
+      slam($('mx'),(L-4.65)/0.25,2.4,'rotate(-10deg)');
+      el.style.transform+=` translate(${L>4.75&&L<4.95?Math.sin(L*140)*9:0}px,0)`; }
+    if(s.id==='s5'){ slam($('n5'),L/0.2,2); $('n5').style.transformOrigin='left center'; slideX($('t5'),(L-0.25)/0.3,500);
+      const k=ease((L-3.2)/1.0); $('rg').textContent=L<3.2?'30':(L<4.2?String(30+Math.round(60*k)):'30–90');
+      $('fill').style.width=(33+67*k)*cl((L-0.8)/0.3)+'%';
+      pop($('ky'),(L-5.0)/0.3,60); }
+    if(s.id==='s6'){ slam($('n6'),L/0.2,2); $('n6').style.transformOrigin='left center'; pop($('t6'),(L-0.2)/0.3,20);
+      slam($('z'),(L-1.1)/0.28,2.6); $('z').style.transformOrigin='left center';
+      const at=[2.5,3.0,4.1]; document.querySelectorAll('.cc').forEach((c,i)=>{const kk=back((L-at[i])/0.25); c.style.opacity=cl((L-at[i])/0.06); c.style.transform=`scale(${kk}) rotate(${(1-ease((L-at[i])/0.3))*(i%2?10:-10)}deg)`;});
+      el.style.transform+=` translate(${L>1.2&&L<1.4?Math.sin(L*140)*9:0}px,0)`; }
+    if(s.id==='s7'){ const pv=$('pv'); const kp=back(L/0.45); pv.style.opacity=cl(L/0.12); pv.style.transform=`translateY(${(1-kp)*900}px) rotate(${(1-kp)*12+3*Math.sin(L*1.6)}deg)`;
+      pop($('t7'),(L-0.4)/0.3,50); pop($('hr'),(L-1.5)/0.3,40); }
+    if(s.id==='s8'){ const k=back((L-0.2)/0.4); $('kw').style.transform=`scale(${(0.5+0.5*k)*(1+0.03*Math.sin(L*6))})`; $('kw').style.opacity=cl((L-0.2)/0.1);
+      $('off').style.opacity=ease((L-1.2)/0.4); }
+  }
+  let cur=null; for(const s of SEG){ if(t>=s.from && t<s.to) cur=s.id; } if(!cur && SEG.length) cur=last;
+  const light=['s2','s4'].includes(cur);
+  $('lg').src=light?'../logo-blue.png':'../logo-white.png';
+  $('hd').style.color=light?'#053BA0':'rgba(255,255,255,.8)';
+  $('pg').style.background=light?'rgba(4,45,124,.15)':'rgba(255,255,255,.22)';
+  $('pb').style.background=light?'#053BA0':'#fff';
+  let cap=''; if(['s4','s6'].includes(cur)) for(const c of (window.CAPS||[])){ if(t>=c.from && t<c.to+0.1) cap=c.text; }
+  $('cap').innerHTML=cap?'<span>'+cap+'</span>':'';
+}
+</script>
+</body></html>
