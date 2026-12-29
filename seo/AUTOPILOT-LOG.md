@@ -75,6 +75,9 @@ Newest entries at the top. Each run adds three lines. Never write passwords, key
 
 ## Runs
 
+- 2026-12-29 Tue 05:09 Dubai (scheduled run, checks): home, robots.txt (9 sitemaps, all 200), /about/, guides, /ats-cv/, IndexNow key all 200 in under 0.5s; Googlebot, Bingbot, GPTBot, ClaudeBot, PerplexityBot get 200; seo/, _seo/, tools/ not served (404); last Vercel deploy success. /llms.txt gave one 403 then 200 on three retries (also 200 for GPTBot): watch, no fix needed yet.
+- 2026-12-29 Tue (improve 3 pages): no Search Console data yet (needs browser), so instead of "views but few clicks" picked the 3 highest-volume service pages without a direct answer: /cover-letter/, /europass-cv/, /linkedin/. Each now opens with a 53-56 word direct answer in the server HTML and as the first line of Service details, using only facts already on the page. Titles left as they are (already clear and unique); no new questions added. Checked on phone and desktop size.
+- 2026-12-29 Tue (result): deployed (142f565a3, Vercel success), all 3 live with the new answer; IndexNow sent for the 3 URLs (200). Service pages still without a direct answer: interview-prep, portfolio-website, job-portals and the portal pages. Needs Muneez items unchanged.
 - 2026-12-28 Mon 05:10 Dubai (scheduled run, checks): home, robots.txt (9 sitemaps, all 200), /about/, /llms.txt, guides, /ats-cv/, IndexNow key all 200 in under 0.5s; Googlebot, Bingbot, GPTBot, ClaudeBot, PerplexityBot user agents get 200; seo/, _seo/, tools/ not served (404); last Vercel deploy (58965f7f39) success.
 - 2026-12-28 Mon (growth test): not due. Last group went live 26 Dec, so the first test is Mon 11 Jan 2027. No new pages opened; Search Console index data still not read (needs browser).
 - 2026-12-28 Mon (result): no change needed. No live pages changed, so no IndexNow send. Needs Muneez items unchanged (founder spelling, listings yes, social plan yes, two setup questions).
