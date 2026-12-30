@@ -1,0 +1,221 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:CG;src:url(../fonts/CormorantGaramond-600.ttf);font-weight:600}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Regular.ttf);font-weight:400}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Bold.ttf);font-weight:700}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Black.ttf);font-weight:900}
+@font-face{font-family:Bebas;src:url(../fonts/BebasNeue-Regular.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#042D7C}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Lato;color:#fff;background:#042D7C}
+.sc{position:absolute;inset:0;opacity:0;overflow:hidden}
+.ph{position:absolute;inset:-40px;background-size:cover;background-position:center}
+.shade{position:absolute;inset:0}
+.lbl{font-size:30px;font-weight:900;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+h1{font-family:CG;font-weight:600;line-height:1;letter-spacing:-.01em}
+.bb{font-family:Bebas;line-height:.85}
+.cap{position:absolute;left:80px;right:80px;bottom:170px;text-align:center;z-index:20}
+.cap span{display:inline;font:900 44px/1.5 Lato;color:#fff;background:rgba(4,30,85,.88);padding:6px 18px;border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.logo{position:absolute;left:70px;top:90px;width:118px;z-index:20}
+.handle{position:absolute;right:70px;top:122px;font-size:30px;font-weight:700;color:rgba(255,255,255,.8);z-index:20}
+.prog{position:absolute;left:70px;right:70px;top:240px;height:6px;border-radius:3px;background:rgba(255,255,255,.22);z-index:20}
+.prog i{display:block;height:100%;border-radius:3px;background:#fff;width:0}
+.ltr{display:inline-block}
+.tile{background:#fff;border-radius:28px;padding:28px 30px;color:#042D7C;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.tile .bb{font-size:120px;color:#053BA0}
+.tile div:last-child{font:900 30px/1.2 Lato;letter-spacing:.12em;margin-top:8px}
+.blk{border-radius:26px;padding:30px 34px;font:900 52px/1.15 Lato;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.res{display:inline-block;background:#fff;color:#042D7C;border-radius:999px;padding:18px 34px;font:900 44px Lato;margin:10px 8px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.res i{font-style:normal;color:#1E8F6A;margin-right:10px}
+.mem{font:700 50px/1.2 Lato;color:#fff;margin:18px 0;display:flex;gap:20px;align-items:center}
+.mem b{display:inline-flex;width:58px;height:58px;border-radius:14px;background:#FFD66B;color:#042D7C;align-items:center;justify-content:center;font-size:40px;flex:none}
+</style></head><body>
+<div id="stage">
+  <img class="logo" id="lg" src="../logo-white.png"><div class="handle" id="hd">skilleaze.com</div>
+  <div class="prog" id="pg"><i id="pb"></i></div>
+
+  <!-- S1 HOOK: giant 2026 counting down, slam text -->
+  <div class="sc" id="s1" style="background:radial-gradient(120% 70% at 50% 30%,#0A4BC2 0,#042D7C 55%,#031F58 100%)">
+    <div style="position:absolute;left:70px;right:70px;top:360px">
+      <div id="h1a" style="font:900 74px/1.15 Lato">Before <span style="background:#FFD66B;color:#042D7C;padding:0 16px;border-radius:12px">2026</span> ends…</div>
+    </div>
+    <div class="bb" id="big" style="position:absolute;left:0;right:0;top:560px;text-align:center;font-size:560px;color:#fff;letter-spacing:-.01em">2026</div>
+    <div id="bar" style="position:absolute;left:120px;right:120px;top:1030px;height:24px;border-radius:12px;background:rgba(255,255,255,.18)"><i id="barf" style="display:block;height:100%;border-radius:12px;background:#FFD66B;width:0"></i></div>
+    <div id="bart" style="position:absolute;left:120px;right:120px;top:1070px;font:900 30px Lato;letter-spacing:.16em;color:rgba(255,255,255,.75);text-align:right">99% DONE</div>
+    <div style="position:absolute;left:70px;right:70px;top:1240px">
+      <div class="bb" id="w1" style="font-size:210px;color:#fff;white-space:nowrap"></div>
+      <div class="bb" id="w2" style="font-size:210px;color:#FFD66B;margin-top:-10px">ONE THING.</div>
+    </div>
+  </div>
+
+  <!-- S2 WRITE DOWN YOUR WINS: photo, list that fades like memory -->
+  <div class="sc" id="s2">
+    <div class="ph" style="background-image:url(ph/notes.jpg);background-position:50% 30%"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(3,31,88,.2) 0,rgba(3,31,88,.1) 25%,rgba(3,31,88,.85) 50%,#031F58 80%)"></div>
+    <div style="position:absolute;left:70px;right:70px;top:960px">
+      <h1 id="t2" style="font-size:132px;color:#fff">Write down your wins.</h1>
+      <div id="m2" style="margin-top:40px">
+        <div class="mem"><b>✓</b><span>Led the year-end audit</span></div>
+        <div class="mem"><b>✓</b><span>Trained 3 new joiners</span></div>
+        <div class="mem"><b>✓</b><span>Fixed the invoice backlog</span></div>
+      </div>
+      <div id="gone" style="font:900 40px Lato;color:#FFD66B;margin-top:26px;letter-spacing:.04em">In 6 months? Gone. 💨</div>
+    </div>
+  </div>
+
+  <!-- S3 CALENDAR + SEARCH -->
+  <div class="sc" id="s3" style="background:linear-gradient(170deg,#EEF3FF 0,#DCE6FB 100%)">
+    <div style="position:absolute;left:70px;right:70px;top:380px;color:#042D7C">
+      <div class="lbl" id="l3" style="color:#053BA0">Step 1 · dig it up</div>
+      <h1 id="t3" style="font-size:112px;margin-top:20px">Open your calendar &amp; sent emails</h1>
+    </div>
+    <div id="srch" style="position:absolute;left:70px;right:70px;top:820px;background:#fff;border-radius:999px;padding:30px 44px;font:700 46px Lato;color:#2C3E50;box-shadow:0 40px 80px -40px rgba(4,45,124,.6);display:flex;gap:24px;align-items:center"><span style="font-size:44px">🔍</span><span id="typ"></span><span id="cur" style="display:inline-block;width:4px;height:52px;background:#053BA0"></span></div>
+    <div id="grid" style="position:absolute;left:70px;right:70px;top:1010px;display:grid;grid-template-columns:repeat(7,1fr);gap:12px"></div>
+    <div id="rs" style="position:absolute;left:50px;right:50px;top:1150px;text-align:center">
+      <span class="res"><i>●</i>Launches</span><span class="res"><i>●</i>Fixes</span><span class="res"><i>●</i>Thank-yous</span>
+    </div>
+  </div>
+
+  <!-- S4 NUMBERS: photo top, 4 tiles -->
+  <div class="sc" id="s4" style="background:#031F58">
+    <div class="ph" style="inset:-40px -40px auto -40px;height:820px;background-image:url(ph/cafe.jpg);background-position:45% 35%"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(3,31,88,.25) 0,rgba(3,31,88,.1) 25%,rgba(3,31,88,.9) 42%,#031F58 50%)"></div>
+    <div style="position:absolute;left:70px;right:70px;top:740px">
+      <div class="lbl" id="l4" style="color:#9FB6EE">Step 2</div>
+      <h1 id="t4" style="font-size:118px;color:#fff;margin-top:14px">Put a number on it</h1>
+    </div>
+    <div style="position:absolute;left:70px;right:70px;top:1060px;display:grid;grid-template-columns:1fr 1fr;gap:26px">
+      <div class="tile" id="k1"><div class="bb">−6 H</div><div>TIME SAVED</div></div>
+      <div class="tile" id="k2"><div class="bb">+18%</div><div>SALES</div></div>
+      <div class="tile" id="k3"><div class="bb">40/DAY</div><div>CUSTOMERS</div></div>
+      <div class="tile" id="k4"><div class="bb">TEAM 5</div><div>TEAM SIZE</div></div>
+    </div>
+    <div id="ex4" style="position:absolute;left:70px;right:70px;top:1560px;font:700 28px Lato;color:rgba(255,255,255,.6)">Examples only · use your real numbers</div>
+  </div>
+
+  <!-- S5 FORMULA -->
+  <div class="sc" id="s5" style="background:#053BA0">
+    <div style="position:absolute;left:70px;right:70px;top:380px">
+      <div class="lbl" id="l5">Step 3 · the CV line formula</div>
+      <h1 id="t5" style="font-size:118px;color:#fff;margin-top:18px">Turn it into a CV line</h1>
+    </div>
+    <div style="position:absolute;left:70px;right:70px;top:860px;display:flex;flex-direction:column;gap:22px">
+      <div class="blk" id="f1" style="background:#fff;color:#042D7C"><span class="bb" style="font-size:70px;color:#053BA0;margin-right:18px">1</span>Action verb</div>
+      <div class="bb" id="p1" style="font-size:90px;text-align:center;color:#FFD66B">+</div>
+      <div class="blk" id="f2" style="background:#fff;color:#042D7C"><span class="bb" style="font-size:70px;color:#053BA0;margin-right:18px">2</span>What you did</div>
+      <div class="bb" id="p2" style="font-size:90px;text-align:center;color:#FFD66B">+</div>
+      <div class="blk" id="f3" style="background:#FFD66B;color:#042D7C"><span class="bb" style="font-size:70px;color:#042D7C;margin-right:18px">3</span>The result (a number)</div>
+    </div>
+  </div>
+
+  <!-- S6 BEFORE / AFTER -->
+  <div class="sc" id="s6" style="background:#F8F9FA">
+    <div style="position:absolute;left:70px;right:70px;top:380px;color:#042D7C">
+      <div class="lbl" style="color:#053BA0">Before → after</div>
+    </div>
+    <div id="bf" style="position:absolute;left:70px;right:70px;top:500px;background:#fff;border-radius:30px;padding:44px;box-shadow:0 40px 80px -50px rgba(4,45,124,.6)">
+      <div style="font:900 28px Lato;letter-spacing:.16em;color:#D7332B">BEFORE</div>
+      <div style="position:relative;display:inline-block;margin-top:14px;font:700 76px/1.15 Lato;color:#5B6B7F">“Handled payments”<i id="st" style="position:absolute;left:-6px;top:52%;height:8px;background:#D7332B;border-radius:4px;width:0"></i></div>
+    </div>
+    <div id="arr" class="bb" style="position:absolute;left:0;right:0;top:830px;text-align:center;font-size:150px;color:#053BA0">↓</div>
+    <div id="af" style="position:absolute;left:70px;right:70px;top:1010px;background:#042D7C;border-radius:30px;padding:44px;color:#fff;box-shadow:0 50px 90px -40px rgba(4,45,124,.8)">
+      <div style="font:900 28px Lato;letter-spacing:.16em;color:#7EE0B5">AFTER</div>
+      <div style="margin-top:14px;font:900 64px/1.2 Lato">“Cut payment time from <span class="bb" id="d1" style="font-size:110px;color:#FFD66B">10</span> days to <span class="bb" id="d2" style="font-size:110px;color:#FFD66B">4</span>”</div>
+    </div>
+    <div style="position:absolute;left:70px;right:70px;top:1500px;font:700 28px Lato;color:#8A96A8">Example from our free tracker</div>
+  </div>
+
+  <!-- S7 USE IT: photo + chips -->
+  <div class="sc" id="s7">
+    <div class="ph" style="background-image:url(ph/man.jpg);background-position:35% 30%"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(3,31,88,.25) 0,rgba(3,31,88,.05) 30%,rgba(3,31,88,.85) 55%,#031F58 80%)"></div>
+    <div style="position:absolute;left:70px;right:70px;top:1000px">
+      <h1 id="t7" style="font-size:118px;color:#fff">Then use it everywhere</h1>
+      <div style="margin-top:40px">
+        <div class="res" id="c1" style="font-size:52px">💼 LinkedIn</div><div class="res" id="c2" style="font-size:52px">📈 Appraisal</div><div class="res" id="c3" style="font-size:52px">🎤 Interviews</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- S8 END CARD -->
+  <div class="sc" id="s8" style="background:radial-gradient(120% 70% at 50% 20%,#0A4BC2 0,#042D7C 55%,#031F58 100%)">
+    <img id="pv" src="../../../resources/img/Skilleaze-2026-Wins-Tracker.webp" style="position:absolute;left:290px;top:320px;width:500px;border-radius:18px;box-shadow:0 60px 120px -40px rgba(0,0,0,.8)">
+    <div style="position:absolute;left:70px;right:70px;top:1130px;text-align:center">
+      <div id="t8" style="font:900 44px Lato;color:rgba(255,255,255,.85)">Free 20-minute Wins Tracker</div>
+      <div style="font:900 56px Lato;margin-top:26px" id="kwl">Comment</div>
+      <div class="bb" id="kw" style="font-size:300px;color:#FFD66B;margin-top:-6px">WINS</div>
+      <div style="font:700 36px Lato;color:rgba(255,255,255,.8)" id="kws">and we'll send it to you</div>
+      <div id="off" style="margin-top:40px;font:700 30px/1.4 Lato;color:rgba(255,255,255,.75)">ATS-friendly CV · <b style="color:#fff">AED 20 · ₹490 · $6</b> (50% off)<br>WhatsApp +971 56 705 3289</div>
+    </div>
+  </div>
+
+  <div class="cap" id="cap"></div>
+</div>
+<script>
+window.SEG=[];window.DUR=41.6;
+const $=id=>document.getElementById(id);
+const cl=x=>Math.min(Math.max(x,0),1);
+const ease=x=>1-Math.pow(1-cl(x),3);
+const back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
+function pop(el,k,dy=80){el.style.opacity=cl(k*1.4);el.style.transform=`translateY(${(1-ease(k))*dy}px) scale(${0.85+0.15*back(k)})`;}
+function slideX(el,k,dx){el.style.opacity=cl(k*1.4);el.style.transform=`translateX(${(1-ease(k))*dx}px)`;}
+function slam(el,k,from=2.2,extra=''){el.style.opacity=cl(k*8);el.style.transform=`${extra} scale(${from-(from-1)*back(k)})`;}
+$('w1').innerHTML=[..."DO THIS"].map(c=>`<span class="ltr">${c===' '?'&nbsp;':c}</span>`).join('');
+const g=$('grid'); for(let i=0;i<14;i++){const d=document.createElement('div');d.style.cssText='height:58px;border-radius:12px;background:#fff;border:2px solid #E3E4E8';g.appendChild(d);}
+const typed='thank you';
+function render(t){
+  $('pb').style.width=(100*cl(t/DUR))+'%';
+  const last=SEG.length?SEG[SEG.length-1].id:'';
+  for(const s of SEG){
+    const el=$(s.id); const L=t-s.from; const p=(t-s.from)/(s.to-s.from);
+    let o=0; if(t>=s.from-0.001 && (t<s.to || s.id===last)){o=(s.id==='s1')?1:cl(L/0.12); if(s.id!==last) o=Math.min(o,cl((s.to-t)/0.1));}
+    el.style.opacity=o;
+    el.style.transform=(s.id==='s1')?'none':`translateY(${(1-ease(L/0.28))*60}px) scale(${1.05-0.05*ease(L/0.3)})`;
+    const ph=el.querySelector('.ph'); if(ph) ph.style.transform=`scale(${1.04+0.14*cl(p)}) translateY(${-30*cl(p)}px)`;
+    if(o<=0) continue;
+    if(s.id==='s1'){
+      const a=$('h1a'); a.style.transform=`scale(${1.2-0.2*back(L/0.25)})`; a.style.transformOrigin='left center';
+      const b=$('big'); b.style.transform=`scale(${1+0.06*Math.sin(L*3)}) translateY(${-20*ease(L/3)}px)`;
+      $('barf').style.width=(99*ease(L/1.6))+'%'; $('bart').textContent=Math.round(99*ease(L/1.6))+'% DONE';
+      document.querySelectorAll('#w1 .ltr').forEach((c,i)=>{const kk=(L-2.1-i*0.05)/0.18; c.style.opacity=cl(kk*3); c.style.transform=`translateY(${(1-ease(kk))*-160}px) rotate(${(1-ease(kk))*-18}deg)`;});
+      slam($('w2'),(L-2.75)/0.22,2.4); $('w2').style.transformOrigin='left center';
+      el.style.transform=`translate(${L>2.8&&L<3.0?Math.sin(L*140)*9:0}px,0)`; }
+    if(s.id==='s2'){ slam($('t2'),L/0.22,1.8); $('t2').style.transformOrigin='left center';
+      document.querySelectorAll('#m2 .mem').forEach((m,i)=>{const kk=(L-0.55-i*0.22)/0.25; const f=ease((L-2.6-i*0.15)/0.7);
+        m.style.opacity=cl(kk*2)*(1-0.85*f); m.style.filter=`blur(${f*10}px)`; m.style.transform=`translateX(${(1-ease(kk))*-300+f*60}px)`;});
+      pop($("gone"),(L-2.3)/0.3,40); }
+    if(s.id==='s3'){ pop($('l3'),L/0.2,30); pop($('t3'),(L-0.1)/0.3,50);
+      const n=Math.max(0,Math.min(typed.length,Math.floor((L-1.0)/0.09))); $('typ').textContent=typed.slice(0,n); $('cur').style.opacity=(Math.floor(L*3)%2)?1:0.2;
+      pop($('srch'),(L-0.4)/0.3,60);
+      [...$('grid').children].forEach((d,i)=>{const kk=back((L-0.6-i*0.03)/0.25); d.style.transform=`scale(${kk})`; const on=[2,5,9,12].includes(i)&&L>2.2; d.style.background=on?'#053BA0':'#fff'; d.style.borderColor=on?'#053BA0':'#E3E4E8';});
+      const at=[3.24,4.2,4.95]; document.querySelectorAll('#rs .res').forEach((c,i)=>{const kk=back((L-at[i])/0.25); c.style.opacity=cl((L-at[i])/0.06); c.style.transform=`scale(${kk}) rotate(${(1-ease((L-at[i])/0.3))*(i%2?10:-10)}deg)`;}); }
+    if(s.id==='s4'){ pop($('l4'),L/0.2,30); slam($('t4'),(L-0.1)/0.22,1.7); $('t4').style.transformOrigin='left center';
+      const at=[2.14,3.26,4.38,5.06]; ['k1','k2','k3','k4'].forEach((k,i)=>{const e=$(k); const kk=back((L-at[i])/0.28); e.style.opacity=cl((L-at[i])/0.06); e.style.transform=`scale(${kk}) rotate(${(1-ease((L-at[i])/0.3))*(i%2?8:-8)}deg)`;});
+      $('ex4').style.opacity=ease((L-2.3)/0.4); }
+    if(s.id==='s5'){ pop($('l5'),L/0.2,30); pop($('t5'),(L-0.1)/0.3,50);
+      const at=[2.76,3.72,4.72]; ['f1','f2','f3'].forEach((k,i)=>{const e=$(k); slideX(e,(L-at[i])/0.3,i%2?700:-700);});
+      ['p1','p2'].forEach((k,i)=>{slam($(k),(L-at[i]-0.45)/0.2,2.5);});
+      const f3=$('f3'); f3.style.transform+=` scale(${1+0.04*Math.sin(cl((L-5.1)/0.5)*Math.PI)})`; }
+    if(s.id==='s6'){ pop($('bf'),L/0.3,60); $('st').style.width=(ease((L-1.1)/0.35)*104)+'%';
+      $('bf').style.opacity=1-0.45*ease((L-1.6)/0.4);
+      pop($('arr'),(L-1.4)/0.25,-60); pop($('af'),(L-2.2)/0.35,80);
+      $('d2').textContent=L<4.5?'10':String(Math.round(10-6*ease((L-4.5)/0.5)));
+      slam($('d1'),(L-3.6)/0.2,1.8); }
+    if(s.id==='s7'){ slam($('t7'),L/0.22,1.7); $('t7').style.transformOrigin='left center';
+      const at=[0.7,1.74,3.0]; ['c1','c2','c3'].forEach((k,i)=>{const e=$(k); const kk=back((L-at[i])/0.25); e.style.opacity=cl((L-at[i])/0.06); e.style.transform=`scale(${kk}) rotate(${(1-ease((L-at[i])/0.3))*(i%2?10:-10)}deg)`;}); }
+    if(s.id==='s8'){ const pv=$('pv'); const kp=back(L/0.45); pv.style.opacity=cl(L/0.12); pv.style.transform=`translateY(${(1-kp)*900}px) rotate(${(1-kp)*12-3+2*Math.sin(L*1.6)}deg)`;
+      pop($('t8'),(L-0.3)/0.3,40); pop($('kwl'),(L-2.0)/0.25,30);
+      const k=back((L-2.6)/0.4); $('kw').style.transform=`scale(${(0.5+0.5*k)*(1+0.03*Math.sin(L*6))})`; $('kw').style.opacity=cl((L-2.6)/0.1);
+      pop($('kws'),(L-3.0)/0.3,30); $('off').style.opacity=ease((L-3.6)/0.4); }
+  }
+  let cur=null; for(const s of SEG){ if(t>=s.from && t<s.to) cur=s.id; } if(!cur && SEG.length) cur=last;
+  const light=['s3','s6'].includes(cur);
+  $('lg').src=light?'../logo-blue.png':'../logo-white.png';
+  $('hd').style.color=light?'#053BA0':'rgba(255,255,255,.8)';
+  $('pg').style.background=light?'rgba(4,45,124,.15)':'rgba(255,255,255,.22)';
+  $('pb').style.background=light?'#053BA0':'#fff';
+  let cap=''; if(['s3','s5'].includes(cur)) for(const c of (window.CAPS||[])){ if(t>=c.from && t<c.to+0.1) cap=c.text; }
+  $('cap').innerHTML=cap?'<span>'+cap+'</span>':'';
+}
+</script>
+</body></html>
