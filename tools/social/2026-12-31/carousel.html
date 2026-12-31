@@ -1,0 +1,149 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:CG;src:url(../fonts/CormorantGaramond-600.ttf);font-weight:600}
+@font-face{font-family:CG;src:url(../fonts/CormorantGaramond-700.ttf);font-weight:700}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Regular.ttf);font-weight:400}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Bold.ttf);font-weight:700}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Black.ttf);font-weight:900}
+@font-face{font-family:Bebas;src:url(../fonts/BebasNeue-Regular.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#ccc;font-family:Lato;color:#2C3E50}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F8F9FA}
+.ph{position:absolute;background-size:cover;background-position:center}
+.seal{position:absolute;left:72px;top:64px;width:92px;z-index:5}
+.pg{position:absolute;right:72px;top:96px;font:900 22px Lato;letter-spacing:.16em;color:#8A96A8;z-index:5}
+.lbl{font-size:24px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:#053BA0}
+h1,h2{font-family:CG;font-weight:600;color:#042D7C;line-height:1;letter-spacing:-.01em;font-variant-numeric:lining-nums}
+p{font-size:33px;line-height:1.42}
+.bb{font-family:Bebas;line-height:.82}
+.sw{position:absolute;right:72px;bottom:64px;font:900 24px Lato;letter-spacing:.14em;color:#053BA0;z-index:5}
+.url{position:absolute;left:72px;bottom:64px;font-size:21px;color:#8A96A8;z-index:5;max-width:800px}
+.red{color:#D7332B}
+.bub{background:#fff;border-radius:28px 28px 28px 6px;padding:26px 30px;box-shadow:0 40px 90px -30px rgba(0,0,0,.55);font-size:28px;line-height:1.35;color:#2C3E50}
+.stamp{position:absolute;border:7px solid #D7332B;color:#D7332B;font:96px/1 Bebas;letter-spacing:.06em;padding:10px 26px 2px;border-radius:14px;transform:rotate(-12deg);background:rgba(255,255,255,.88)}
+.flag{background:#fff;border-radius:22px;padding:22px 24px;box-shadow:0 24px 50px -30px rgba(4,45,124,.45);border-left:8px solid #D7332B;font-size:25px;line-height:1.3}
+.flag b{display:block;color:#042D7C;font:900 26px/1.2 Lato;margin-bottom:6px}
+.tg{width:96px;height:54px;border-radius:30px;position:relative;flex:none}
+.tg i{position:absolute;top:6px;width:42px;height:42px;border-radius:50%;background:#fff;box-shadow:0 4px 10px rgba(0,0,0,.25)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:30px 0;border-bottom:2px solid #E3E4E8}
+.row b{display:block;font:900 30px/1.2 Lato;color:#042D7C}.row span{font-size:24px;color:#5B6B7F;line-height:1.35;display:block;margin-top:6px}
+.dd{display:flex;gap:18px;align-items:flex-start;padding:16px 0;border-bottom:2px solid rgba(4,45,124,.1);font-size:26px;line-height:1.32}
+.dd em{font:900 26px/1 Lato;font-style:normal;flex:none;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff}
+
+.k{font-family:Bebas;line-height:.85;letter-spacing:.01em}
+.src{position:absolute;left:72px;bottom:64px;font-size:20px;color:#8A96A8;z-index:5;max-width:760px;line-height:1.35}
+.chip{display:inline-block;background:#fff;color:#042D7C;font:900 22px Lato;letter-spacing:.14em;padding:12px 20px;border-radius:40px}
+.ck{display:flex;gap:26px;align-items:flex-start;padding:22px 0;border-top:2px solid rgba(255,255,255,.22)}
+.ck .n{font:64px/0.8 Bebas;color:#fff;width:56px;flex:none;opacity:.9}
+.ck b{display:block;font:900 33px/1.2 Lato;color:#fff}.ck span{display:block;font-size:26px;line-height:1.35;color:rgba(255,255,255,.85);margin-top:4px}
+.card{position:absolute;background:#fff;border-radius:36px;padding:56px 56px;box-shadow:0 50px 100px -40px rgba(4,45,124,.55)}
+</style></head><body>
+
+<!-- 1 COVER: navy left column, full-height photo right, giant date -->
+<div class="s" id="s1" style="background:#042D7C">
+  <div class="ph" style="right:0;top:0;bottom:0;width:600px;background-image:url(ph/cover.jpg);background-position:35% 20%"></div>
+  <div style="position:absolute;right:0;top:0;bottom:0;width:600px;background:linear-gradient(90deg,#042D7C 0%,rgba(4,45,124,.35) 22%,rgba(4,45,124,0) 45%)"></div>
+  <img class="seal" src="../logo-white.png">
+  <div class="k" style="position:absolute;left:62px;top:230px;font-size:330px;color:transparent;-webkit-text-stroke:3px rgba(255,255,255,.85)">01.01</div>
+  <div class="k" style="position:absolute;left:68px;top:520px;font-size:150px;color:#fff">2027</div>
+  <div style="position:absolute;left:72px;top:720px;width:640px">
+    <span class="chip">UAE LABOUR LAW</span>
+    <h1 style="font-size:116px;color:#fff;margin-top:30px">New year.<br>New rules.</h1>
+    <p style="color:rgba(255,255,255,.88);margin-top:26px;font-size:32px">4 labour-law changes UAE workers should know before you join or leave a job.</p>
+  </div>
+  <div class="sw" style="color:#fff">SWIPE →</div>
+</div>
+
+<!-- 2 DATA: giant fine number across the top, explainer card -->
+<div class="s" id="s2" style="background:#F8F9FA">
+  <img class="seal" src="../logo-blue.png"><div class="pg">02 / 07</div>
+  <div class="lbl" style="position:absolute;left:72px;top:250px">Change 1 · Fake companies</div>
+  <div class="k" style="position:absolute;left:60px;top:320px;font-size:212px;color:#042D7C">DH1,000,000</div>
+  <p style="position:absolute;left:72px;top:540px;width:900px;font-size:38px;color:#2C3E50"><b style="color:#042D7C">Top fine</b> for anyone who sets up, manages or uses a fake company. Fines start at Dh200,000, and the company pays the same.</p>
+  <div class="card" style="left:72px;right:72px;top:800px;padding:48px 52px;border-left:14px solid #053BA0">
+    <div style="font:900 22px Lato;letter-spacing:.16em;color:#8A96A8">WHAT COUNTS AS “FAKE”</div>
+    <div style="font-family:CG;font-weight:600;font-size:60px;color:#042D7C;line-height:1.05;margin-top:14px">Licensed on paper.<br>No real business.</div>
+    <p style="font-size:28px;margin-top:16px;color:#5B6B7F">Often set up just to get visas: the source of many “visa jobs” that don't exist.</p>
+  </div>
+  <div class="src">Source: Federal Decree-Law No. 23 of 2026, via Gulf Today (28 Dec 2026) and Khaleej Times (17 Dec 2026)</div>
+</div>
+
+<!-- 3 DATA: half photo left, royal panel right with 1 YEAR -->
+<div class="s" id="s3" style="background:#053BA0">
+  <div class="ph" style="left:0;top:0;bottom:0;width:470px;background-image:url(ph/worried.jpg);background-position:47% 40%;background-size:auto 100%"></div>
+  <img class="seal" src="../logo-white.png" style="filter:drop-shadow(0 4px 14px rgba(0,0,0,.4))"><div class="pg" style="color:rgba(255,255,255,.7)">03 / 07</div>
+  <div style="position:absolute;left:530px;right:64px;top:240px;color:#fff">
+    <div class="lbl" style="color:#BFD0F5">Change 2 · Stopping work</div>
+    <div class="k" style="font-size:250px;margin-top:20px">1 YEAR</div>
+    <p style="font-size:31px;margin-top:10px;line-height:1.38">with <b>no new work permit</b> for another employer, if a foreign worker stops work unlawfully before the contract ends.</p>
+    <div style="margin-top:34px;font:900 20px Lato;letter-spacing:.16em;color:#BFD0F5">EXCEPTIONS</div>
+    <div style="font-size:26px;line-height:1.38;margin-top:10px">✓ Going back to the same employer, with its consent<br>✓ A transfer under the set procedures<br>✓ Cases set by ministerial decision</div>
+  </div>
+  <div class="src" style="left:530px;color:rgba(255,255,255,.7);max-width:480px">Source: Gulf Today, 28 Dec 2026</div>
+</div>
+
+<!-- 4 INSIGHT: two overlapping cards on silver -->
+<div class="s" id="s4" style="background:#E3E4E8">
+  <img class="seal" src="../logo-blue.png"><div class="pg">04 / 07</div>
+  <div class="card" style="left:72px;top:230px;width:800px;background:#042D7C;color:#fff;transform:rotate(-2deg)">
+    <div style="font:900 22px Lato;letter-spacing:.16em;color:#BFD0F5">CHANGE 3 · EXPLOITATION</div>
+    <h2 style="color:#fff;font-size:82px;margin-top:18px">Exploited? It's not “absconding”.</h2>
+    <p style="font-size:30px;margin-top:20px;color:rgba(255,255,255,.88)">If you stopped working because of forced labour or exploitation, it is <b style="color:#fff">not unauthorised absence</b>. You keep your wages, rights and dues for that time.</p>
+  </div>
+  <div class="card" style="right:72px;top:760px;width:760px;transform:rotate(1.5deg)">
+    <div style="font:900 22px Lato;letter-spacing:.16em;color:#8A96A8">CHANGE 4 · MATERNITY LEAVE</div>
+    <div style="display:flex;align-items:flex-end;gap:24px;margin-top:14px"><span class="k" style="font-size:170px;color:#042D7C">60</span><span style="font:900 40px/1.1 Lato;color:#042D7C;padding-bottom:20px">days</span></div>
+    <p style="font-size:28px;color:#5B6B7F">45 at full pay + 15 at half pay. The Cabinet can now <b style="color:#042D7C">extend it</b> by resolution.</p>
+  </div>
+  <div class="src">Sources: Gulf Today (28 Dec 2026), The National (17 Dec 2026)</div>
+</div>
+
+<!-- 5 TIPS: full-bleed photo with dark gradient, checklist -->
+<div class="s" id="s5" style="background:#021a4a">
+  <div class="ph" style="left:0;right:0;top:0;height:760px;background-image:url(ph/sign.jpg);background-position:50% 28%"></div>
+  <div style="position:absolute;left:0;right:0;top:340px;height:440px;background:linear-gradient(180deg,rgba(2,26,74,0),#021a4a 92%)"></div>
+  <img class="seal" src="../logo-white.png" style="filter:drop-shadow(0 4px 14px rgba(0,0,0,.4))"><div class="pg" style="color:#fff">05 / 07</div>
+  <div style="position:absolute;left:72px;right:72px;top:560px">
+    <h2 style="color:#fff;font-size:84px">4 checks before you join a UAE employer</h2>
+    <div style="margin-top:28px">
+      <div class="ck" style="padding:16px 0"><span class="n">1</span><div><b>Is the company real?</b><span>Check its trade licence and look for a working office.</span></div></div>
+      <div class="ck" style="padding:16px 0"><span class="n">2</span><div><b>Official MOHRE offer letter</b><span>Title and salary must match what you were told.</span></div></div>
+      <div class="ck" style="padding:16px 0"><span class="n">3</span><div><b>Never pay for your visa</b><span>Recruitment and permit costs are the employer's.</span></div></div>
+      <div class="ck" style="padding:16px 0"><span class="n">4</span><div><b>Leaving? Don't just stop going</b><span>Resign in writing, or talk to MOHRE first.</span></div></div>
+    </div>
+  </div>
+  <div class="src" style="color:rgba(255,255,255,.6)">General information, not legal advice · mohre.gov.ae · 600 590000</div>
+</div>
+
+<!-- 6 COMMENT: resource preview tilted, big keyword -->
+<div class="s" id="s6" style="background:#F8F9FA">
+  <img class="seal" src="../logo-blue.png"><div class="pg">06 / 07</div>
+  <div style="position:absolute;left:0;right:0;top:0;height:640px;background:#053BA0"></div>
+  <img src="../../../resources/img/Skilleaze-UAE-Labour-Law-2027-Changes.webp" style="position:absolute;left:300px;top:190px;width:480px;border-radius:18px;transform:rotate(-4deg);box-shadow:0 60px 110px -40px rgba(0,0,0,.6)">
+  <div style="position:absolute;left:72px;right:72px;top:930px;text-align:center">
+    <div class="lbl">Free one-page guide · PDF</div>
+    <h2 style="font-size:96px;margin-top:14px">Comment <span style="background:#042D7C;color:#fff;padding:0 26px;border-radius:20px;font-family:Lato;font-weight:900;font-size:78px;letter-spacing:.04em">RULES</span></h2>
+    <p style="font-size:30px;margin-top:22px;color:#5B6B7F">and we'll DM you the 2027 changes in plain English + the checks to make before you join an employer.</p>
+  </div>
+</div>
+
+<!-- 7 OFFER: split photo top-right, price stack -->
+<div class="s" id="s7" style="background:#042D7C;color:#fff">
+  <div class="ph" style="right:0;top:0;width:620px;height:720px;background-image:url(ph/r3.jpg);background-position:60% 30%;border-bottom-left-radius:60px"></div>
+  <img class="seal" src="../logo-white.png" style="filter:drop-shadow(0 4px 14px rgba(0,0,0,.4))">
+  <div style="position:absolute;left:72px;top:250px;width:370px">
+    <div class="lbl" style="color:#BFD0F5">Job hunting in 2027?</div>
+    <h2 style="color:#fff;font-size:74px;margin-top:16px">Start with a CV that gets read.</h2>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;top:800px">
+    <p style="font-size:32px;color:rgba(255,255,255,.88)">ATS-friendly CV, written for UAE, GCC and India recruiters. Ready in 24 hours.</p>
+    <div style="display:flex;gap:22px;margin-top:34px">
+      <div style="flex:1;background:#fff;color:#042D7C;border-radius:26px;padding:26px 24px;text-align:center"><div class="k" style="font-size:96px">AED 20</div><s style="font-size:24px;color:#8A96A8">AED 40</s></div>
+      <div style="flex:1;background:#fff;color:#042D7C;border-radius:26px;padding:26px 24px;text-align:center"><div class="k" style="font-size:96px">₹490</div><s style="font-size:24px;color:#8A96A8">₹980</s></div>
+      <div style="flex:1;background:#fff;color:#042D7C;border-radius:26px;padding:26px 24px;text-align:center"><div class="k" style="font-size:96px">$6</div><s style="font-size:24px;color:#8A96A8">$12</s></div>
+    </div>
+    <p style="font:900 30px Lato;margin-top:34px">50% off · limited time · WhatsApp +971 56 705 3289</p>
+  </div>
+  <div class="url" style="color:rgba(255,255,255,.65)">skilleaze.com</div>
+</div>
+</body></html>
