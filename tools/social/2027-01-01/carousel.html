@@ -1,0 +1,157 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:CG;src:url(../fonts/CormorantGaramond-600.ttf);font-weight:600}
+@font-face{font-family:CG;src:url(../fonts/CormorantGaramond-700.ttf);font-weight:700}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Regular.ttf);font-weight:400}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Bold.ttf);font-weight:700}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Black.ttf);font-weight:900}
+@font-face{font-family:Bebas;src:url(../fonts/BebasNeue-Regular.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#ccc;font-family:Lato;color:#2C3E50}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F8F9FA}
+.ph{position:absolute;background-size:cover;background-position:center}
+.seal{position:absolute;left:72px;top:64px;width:92px;z-index:5}
+.pg{position:absolute;right:72px;top:96px;font:900 22px Lato;letter-spacing:.16em;color:#8A96A8;z-index:5}
+.lbl{font-size:24px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:#053BA0}
+h1,h2{font-family:CG;font-weight:600;color:#042D7C;line-height:1;letter-spacing:-.01em;font-variant-numeric:lining-nums}
+p{font-size:33px;line-height:1.42}
+.k{font-family:Bebas;line-height:.85;letter-spacing:.01em}
+.src{position:absolute;left:72px;bottom:64px;font-size:20px;color:#8A96A8;z-index:5;max-width:820px;line-height:1.35}
+.sw{position:absolute;right:72px;bottom:64px;font:900 24px Lato;letter-spacing:.14em;color:#053BA0;z-index:5}
+.url{position:absolute;left:72px;bottom:64px;font-size:21px;color:#8A96A8;z-index:5}
+.card{position:absolute;background:#fff;border-radius:36px;padding:56px;box-shadow:0 50px 100px -40px rgba(4,45,124,.55)}
+.tag{display:inline-block;background:#042D7C;color:#fff;font:900 22px Lato;letter-spacing:.14em;padding:12px 22px;border-radius:40px}
+.ln{display:flex;justify-content:space-between;align-items:baseline;padding:18px 0;border-bottom:2px dashed #E3E4E8;font-size:30px}
+.ln b{font-weight:900;color:#042D7C}
+.ln span{font:900 22px Lato;letter-spacing:.12em;color:#fff;background:#053BA0;padding:6px 14px;border-radius:20px}
+.ln span.g{background:#E3E4E8;color:#8A96A8}
+.q{display:flex;gap:24px;align-items:flex-start;padding:20px 0;border-top:2px solid #E3E4E8}
+.q .n{font:70px/.8 Bebas;color:#053BA0;width:56px;flex:none}
+.q b{display:block;font:900 32px/1.2 Lato;color:#042D7C}.q i{display:block;font-style:normal;font-size:26px;line-height:1.35;color:#5B6B7F;margin-top:4px}
+</style></head><body>
+
+<!-- 1 COVER: full-bleed photo, giant outlined % over it, headline in a white tab at bottom -->
+<div class="s" id="s1" style="background:#042D7C">
+  <div class="ph" style="left:0;right:0;top:0;height:1350px;background-image:url(ph/cover.jpg);background-size:auto 1350px;background-position:62% 0"></div>
+  <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,45,124,.0) 30%,rgba(4,45,124,.55) 55%,#042D7C 80%)"></div>
+  <img class="seal" src="../logo-white.png" style="filter:drop-shadow(0 4px 14px rgba(0,0,0,.35))">
+  <div style="position:absolute;right:66px;top:70px;background:#fff;color:#042D7C;font:900 22px Lato;letter-spacing:.14em;padding:12px 22px;border-radius:40px">UAE PAY 2027</div>
+  <div style="position:absolute;left:72px;top:640px;width:940px">
+    <div style="font:900 34px Lato;color:#BFD0F5">Switching jobs in 2027?</div>
+    <h1 style="font-size:124px;color:#fff;margin-top:18px">Don't negotiate<br>only the salary.</h1>
+    <p style="color:rgba(255,255,255,.9);margin-top:28px;font-size:34px;width:860px">Pay rises are small this year. Here's what else to ask for before you say yes.</p>
+  </div>
+  <div class="sw" style="color:#fff">SWIPE →</div>
+</div>
+
+<!-- 2 DATA: number duel, two colour blocks split diagonally -->
+<div class="s" id="s2" style="background:#F8F9FA">
+  <div style="position:absolute;left:0;top:0;right:0;height:700px;background:#042D7C;clip-path:polygon(0 0,100% 0,100% 82%,0 100%)"></div>
+  <img class="seal" src="../logo-white.png"><div class="pg" style="color:rgba(255,255,255,.7)">02 / 07</div>
+  <div style="position:absolute;left:72px;top:220px;color:#fff">
+    <div class="lbl" style="color:#BFD0F5">UAE professionals</div>
+    <div class="k" style="font-size:330px;margin-top:10px">68%</div>
+    <p style="font-size:36px;margin-top:-6px;width:780px">are looking to <b>change roles</b> in 2027.</p>
+  </div>
+  <div style="position:absolute;right:72px;top:760px;text-align:right">
+    <div class="lbl">UAE businesses</div>
+    <div class="k" style="font-size:330px;color:#053BA0;margin-top:10px">43%</div>
+    <p style="font-size:36px;margin-top:-6px;width:760px;margin-left:auto">plan to give <b style="color:#042D7C">pay rises</b> in 2027.</p>
+  </div>
+  <div style="position:absolute;left:72px;top:805px;font:64px/1 Bebas;color:#D7332B;transform:rotate(-8deg)">VS</div>
+  <div class="src">Source: Robert Walters Middle East Salary Survey 2027, via Khaleej Times (25 Nov 2026)</div>
+</div>
+
+<!-- 3 DATA: photo bottom half, big 2.8% on top with small bars -->
+<div class="s" id="s3" style="background:#E3E4E8">
+  <div class="ph" style="left:0;right:0;bottom:0;height:560px;background-image:url(ph/nego.jpg);background-position:40% 35%"></div>
+  <div style="position:absolute;left:0;right:0;bottom:430px;height:140px;background:linear-gradient(180deg,#E3E4E8,rgba(227,228,232,0))"></div>
+  <img class="seal" src="../logo-blue.png"><div class="pg">03 / 07</div>
+  <div style="position:absolute;left:72px;top:230px;width:936px">
+    <div class="lbl">Average pay rise UAE employers expect</div>
+    <div style="display:flex;align-items:flex-end;gap:36px;margin-top:10px">
+      <div class="k" style="font-size:300px;color:#042D7C">2.8%</div>
+      <p style="font-size:32px;padding-bottom:36px;width:420px">in 2027. And <b style="color:#042D7C">77%</b> of employers plan to hold salary ranges or give 1–5%.</p>
+    </div>
+  </div>
+  <div class="card" style="left:72px;top:660px;width:560px;padding:30px 36px;border-radius:26px">
+    <div style="font:900 20px Lato;letter-spacing:.16em;color:#8A96A8">WHAT THIS MEANS</div>
+    <div style="font-family:CG;font-weight:600;font-size:46px;color:#042D7C;line-height:1.05;margin-top:10px">The basic may not move much. The package can.</div>
+  </div>
+  <div class="src" style="color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.6)">Source: Cooper Fitch UAE Salary Guide 2027, via Khaleej Times (25 Nov 2026)</div>
+</div>
+
+<!-- 4 INSIGHT: an illustrative "offer" card tilted, with 64% stamp -->
+<div class="s" id="s4" style="background:#053BA0">
+  <img class="seal" src="../logo-white.png"><div class="pg" style="color:rgba(255,255,255,.7)">04 / 07</div>
+  <div style="position:absolute;left:72px;top:210px;width:920px;color:#fff">
+    <h2 style="color:#fff;font-size:86px">Salary is one line.<br>The offer is the whole page.</h2>
+  </div>
+  <div class="card" style="left:90px;top:470px;width:720px;padding:44px 48px;transform:rotate(-2.5deg)">
+    <div style="font:900 20px Lato;letter-spacing:.16em;color:#8A96A8">EXAMPLE · WHAT AN OFFER CAN INCLUDE</div>
+    <div class="ln"><b>Basic salary</b><span>ASK</span></div>
+    <div class="ln"><b>Housing allowance</b><span>ASK</span></div>
+    <div class="ln"><b>Annual flight ticket</b><span>ASK</span></div>
+    <div class="ln"><b>Family medical cover</b><span>ASK</span></div>
+    <div class="ln" style="border:0"><b>Training budget</b><span>ASK</span></div>
+  </div>
+  <div style="position:absolute;right:56px;top:1000px;width:330px;height:330px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 40px 90px -30px rgba(0,0,0,.5);transform:rotate(6deg)">
+    <div class="k" style="font-size:130px;color:#042D7C">64%</div>
+    <div style="font-size:22px;line-height:1.3;color:#2C3E50;width:240px;margin-top:6px">would trade a 10% pay rise for <b>AI and digital skills</b></div>
+  </div>
+  <div class="src" style="color:rgba(255,255,255,.7);max-width:560px;bottom:64px">Source: Marsh Global Talent Trends 2026, via Khaleej Times (28 Sep 2026)</div>
+</div>
+
+<!-- 5 TIPS: photo left strip, 5 asks -->
+<div class="s" id="s5" style="background:#F8F9FA">
+  <div class="ph" style="left:0;top:0;bottom:0;width:330px;background-image:url(ph/shake.jpg);background-size:auto 1350px;background-position:47% 0"></div>
+  <img class="seal" src="../logo-white.png" style="filter:drop-shadow(0 4px 14px rgba(0,0,0,.45))"><div class="pg">05 / 07</div>
+  <div style="position:absolute;left:390px;right:64px;top:200px">
+    <div class="lbl">Before you say yes</div>
+    <h2 style="font-size:70px;margin-top:12px">5 things to ask besides salary</h2>
+    <div style="margin-top:26px">
+      <div class="q"><span class="n">1</span><div><b>The basic vs allowances split</b><i>UAE gratuity is usually based on basic pay.</i></div></div>
+      <div class="q"><span class="n">2</span><div><b>Is the bonus guaranteed?</b><i>And how exactly is it measured?</i></div></div>
+      <div class="q"><span class="n">3</span><div><b>Flights and family medical</b><i>Who's covered, and to which city?</i></div></div>
+      <div class="q"><span class="n">4</span><div><b>A salary review date</b><i>After probation, written in the offer.</i></div></div>
+      <div class="q"><span class="n">5</span><div><b>A training budget</b><i>AI, data or a certification you need.</i></div></div>
+    </div>
+  </div>
+  <div class="src" style="left:390px;max-width:600px">Get everything agreed in the offer letter and MOHRE contract.</div>
+</div>
+
+<!-- 6 COMMENT: centred keyword, resource preview floating right -->
+<div class="s" id="s6" style="background:#042D7C">
+  <img class="seal" src="../logo-white.png"><div class="pg" style="color:rgba(255,255,255,.7)">06 / 07</div>
+  <img src="../../../resources/img/Skilleaze-Offer-Package-Checklist.webp" style="position:absolute;right:-70px;top:190px;width:540px;border-radius:18px;transform:rotate(7deg);box-shadow:0 60px 110px -40px rgba(0,0,0,.7)">
+  <div style="position:absolute;left:72px;top:250px;width:470px;color:#fff">
+    <div class="lbl" style="color:#BFD0F5">Free checklist · PDF</div>
+    <h2 style="color:#fff;font-size:84px;margin-top:16px">Want the full list?</h2>
+    <p style="font-size:30px;margin-top:22px;color:rgba(255,255,255,.88)">20+ things to check in an offer, 4 lines to say, and the 2027 pay data.</p>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;top:900px">
+    <div style="font:900 40px Lato;color:#BFD0F5">Comment</div>
+    <div class="k" style="font-size:250px;color:#fff;margin-top:6px">PACKAGE</div>
+    <div style="font:900 32px Lato;color:#fff;margin-top:6px">and we'll DM it to you 📩</div>
+  </div>
+</div>
+
+<!-- 7 OFFER: photo top full width, white price cards overlapping -->
+<div class="s" id="s7" style="background:#F8F9FA">
+  <div class="ph" style="left:0;right:0;top:0;height:640px;background-image:url(ph/hope.jpg);background-position:45% 30%"></div>
+  <div style="position:absolute;left:0;right:0;top:420px;height:220px;background:linear-gradient(180deg,rgba(248,249,250,0),#F8F9FA)"></div>
+  <img class="seal" src="../logo-blue.png">
+  <div style="position:absolute;left:72px;right:72px;top:600px">
+    <div class="lbl">Applying in 2027?</div>
+    <h2 style="font-size:80px;margin-top:14px">First, a CV that gets read. Then negotiate.</h2>
+    <p style="font-size:31px;margin-top:20px">ATS-friendly CV, written for UAE, GCC and India recruiters. Ready in 24 hours.</p>
+    <div style="display:flex;gap:22px;margin-top:30px">
+      <div style="flex:1;background:#042D7C;color:#fff;border-radius:26px;padding:24px;text-align:center"><div class="k" style="font-size:96px">AED 20</div><s style="font-size:24px;color:#BFD0F5">AED 40</s></div>
+      <div style="flex:1;background:#042D7C;color:#fff;border-radius:26px;padding:24px;text-align:center"><div class="k" style="font-size:96px">₹490</div><s style="font-size:24px;color:#BFD0F5">₹980</s></div>
+      <div style="flex:1;background:#042D7C;color:#fff;border-radius:26px;padding:24px;text-align:center"><div class="k" style="font-size:96px">$6</div><s style="font-size:24px;color:#BFD0F5">$12</s></div>
+    </div>
+    <p style="font:900 28px Lato;margin-top:26px;color:#042D7C">50% off · limited time · WhatsApp +971 56 705 3289</p>
+  </div>
+  <div class="url">skilleaze.com</div>
+</div>
+</body></html>

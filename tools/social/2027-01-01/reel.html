@@ -1,0 +1,198 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:CG;src:url(../fonts/CormorantGaramond-600.ttf);font-weight:600}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Regular.ttf);font-weight:400}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Bold.ttf);font-weight:700}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Black.ttf);font-weight:900}
+@font-face{font-family:Bebas;src:url(../fonts/BebasNeue-Regular.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#042D7C}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Lato;color:#fff;background:#042D7C}
+.sc{position:absolute;inset:0;opacity:0;overflow:hidden}
+.ph{position:absolute;inset:-40px;background-size:cover;background-position:center}
+.shade{position:absolute;inset:0}
+.lbl{font-size:30px;font-weight:900;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+h1{font-family:CG;font-weight:600;line-height:1;letter-spacing:-.01em}
+.bb{font-family:Bebas;line-height:.85}
+.cap{position:absolute;left:80px;right:80px;bottom:170px;text-align:center;z-index:20}
+.cap span{display:inline;font:900 44px/1.5 Lato;color:#fff;background:rgba(4,30,85,.88);padding:6px 18px;border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.logo{position:absolute;left:70px;top:90px;width:118px;z-index:20}
+.handle{position:absolute;right:70px;top:122px;font-size:30px;font-weight:700;color:rgba(255,255,255,.85);z-index:20}
+.prog{position:absolute;left:70px;right:70px;top:240px;height:6px;border-radius:3px;background:rgba(255,255,255,.22);z-index:20}
+.prog i{display:block;height:100%;border-radius:3px;background:#fff;width:0}
+.tile{position:absolute;left:90px;right:90px;height:330px;border-radius:34px;display:flex;align-items:center;gap:40px;padding:0 60px;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.tile .bb{font-size:280px}
+.tile span{font:900 64px/1 Lato;letter-spacing:.06em}
+.opt{position:absolute;left:80px;right:80px;background:#fff;color:#042D7C;border-radius:34px;padding:44px 50px;box-shadow:0 50px 90px -40px rgba(0,0,0,.6)}
+.opt .row{display:flex;align-items:center;gap:26px;font:900 50px/1.15 Lato;margin-top:22px}
+.opt .row b{flex:none;width:72px;height:72px;border-radius:20px;background:#1E8F6A;color:#fff;display:flex;align-items:center;justify-content:center;font-size:46px}
+.step{display:flex;align-items:center;gap:28px;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.25);border-radius:26px;padding:30px 36px;margin-top:26px;font:900 48px Lato}
+.step b{flex:none;width:68px;height:68px;border-radius:50%;background:#fff;color:#042D7C;display:flex;align-items:center;justify-content:center;font-size:40px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:14px;margin-top:40px}
+.cal i{display:block;aspect-ratio:1;border-radius:16px;background:rgba(255,255,255,.16)}
+</style></head><body>
+<div id="stage">
+  <img class="logo" id="lg" src="../logo-white.png"><div class="handle" id="hd">skilleaze.com</div>
+  <div class="prog" id="pg"><i id="pb"></i></div>
+
+  <!-- S1 hook: Dubai photo, kinetic words -->
+  <div class="sc" id="s1">
+    <div class="ph" style="background-image:url(ph/dubai.jpg);background-position:50% 40%"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(4,45,124,.1) 45%,rgba(4,45,124,.75) 68%,#042D7C 90%)"></div>
+    <div style="position:absolute;left:80px;right:80px;top:1180px">
+      <div id="a1" class="bb" style="font-size:190px">JOB HUNT</div>
+      <div id="a2" class="bb" style="font-size:190px;color:#BFD0F5">IN DUBAI</div>
+      <div id="a3" style="margin-top:26px;display:inline-block;position:relative;font:900 86px Lato;background:#fff;color:#042D7C;padding:12px 34px;border-radius:22px">without a sponsor?</div>
+    </div>
+  </div>
+
+  <!-- S2 title on airport photo -->
+  <div class="sc" id="s2">
+    <div class="ph" style="background-image:url(ph/airport.jpg);background-position:30% 50%"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(4,45,124,0) 35%,rgba(4,45,124,.85) 70%,#042D7C 95%)"></div>
+    <div style="position:absolute;left:80px;right:80px;top:1130px">
+      <div class="lbl" id="l2">It exists, and it's official</div>
+      <h1 id="t2" style="font-size:150px;margin-top:16px">The UAE<br>job seeker visa</h1>
+    </div>
+  </div>
+
+  <!-- S3 60/90/120 tiles -->
+  <div class="sc" id="s3" style="background:#F8F9FA">
+    <div style="position:absolute;left:90px;top:340px;color:#042D7C"><div class="lbl" style="color:#053BA0" id="l3">Come just to look for work</div></div>
+    <div class="tile" id="d1" style="top:430px;background:#042D7C"><div class="bb">60</div><span>DAYS</span></div>
+    <div class="tile" id="d2" style="top:800px;background:#053BA0"><div class="bb">90</div><span>DAYS</span></div>
+    <div class="tile" id="d3" style="top:1170px;background:#fff;color:#042D7C;border:6px solid #042D7C"><div class="bb">120</div><span>DAYS</span></div>
+    <div id="l3b" style="position:absolute;left:90px;right:90px;top:1560px;font:900 44px Lato;color:#5B6B7F;text-align:center">single entry · choose one</div>
+  </div>
+
+  <!-- S4 no sponsor -->
+  <div class="sc" id="s4">
+    <div class="ph" style="background-image:url(ph/gate.jpg);background-position:42% 50%"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(4,45,124,.2),rgba(4,45,124,.55) 50%,rgba(4,45,124,.92))"></div>
+    <div style="position:absolute;left:80px;right:80px;top:1050px;text-align:center">
+      <div id="n4a" class="bb" style="font-size:220px;display:inline-block;position:relative">SPONSOR<i id="n4s" style="position:absolute;left:-20px;top:46%;height:22px;width:0;background:#D7332B;border-radius:11px;transform:rotate(-4deg)"></i></div>
+      <div id="n4b" style="font:900 74px Lato;margin-top:20px">Not needed.</div>
+      <div id="n4c" style="font:700 40px Lato;margin-top:14px;color:rgba(255,255,255,.85)">No local employer, no host.</div>
+    </div>
+  </div>
+
+  <!-- S5 eligibility A -->
+  <div class="sc" id="s5" style="background:radial-gradient(110% 70% at 100% 0,#0A4BC2 0,#042D7C 60%)">
+    <div style="position:absolute;left:80px;top:360px"><div class="lbl" id="l5">Who can apply · option A</div>
+      <h1 id="t5" style="font-size:120px;margin-top:16px">You'll need</h1></div>
+    <div class="opt" id="o5" style="top:720px">
+      <div class="row" id="r1"><b>✓</b>A bachelor's degree</div>
+      <div style="font:900 40px Lato;color:#8A96A8;margin:22px 0 0 98px" id="r1p">+</div>
+      <div class="row" id="r2"><b>✓</b>A target job in MOHRE skill level</div>
+      <div id="lv" style="display:flex;gap:22px;margin:30px 0 0 98px"><span class="bb" style="font-size:130px;color:#053BA0">1</span><span class="bb" style="font-size:130px;color:#053BA0">2</span><span class="bb" style="font-size:130px;color:#053BA0">3</span></div>
+    </div>
+  </div>
+
+  <!-- S6 eligibility B -->
+  <div class="sc" id="s6" style="background:#053BA0">
+    <div id="or6" class="bb" style="position:absolute;left:0;right:0;top:360px;text-align:center;font-size:260px;color:#BFD0F5">OR</div>
+    <div class="opt" id="o6" style="top:720px">
+      <div style="font:900 30px Lato;letter-spacing:.18em;color:#8A96A8">OPTION B · RECENT GRADUATE</div>
+      <div style="display:flex;align-items:flex-end;gap:24px;margin-top:20px"><span class="bb" id="top6" style="font-size:240px">TOP 500</span></div>
+      <div style="font:900 52px/1.2 Lato;margin-top:10px">university in the world</div>
+      <div id="yr6" style="display:inline-block;margin-top:30px;background:#042D7C;color:#fff;font:900 46px Lato;padding:16px 28px;border-radius:18px">graduated in the last 2 years</div>
+    </div>
+    <div id="f6" style="position:absolute;left:80px;right:80px;top:1480px;font:700 36px/1.35 Lato;color:rgba(255,255,255,.85);text-align:center">Proof of funds may be asked for.</div>
+  </div>
+
+  <!-- S7 apply online -->
+  <div class="sc" id="s7" style="background:#042D7C">
+    <div style="position:absolute;left:80px;right:80px;top:360px">
+      <div class="lbl" id="l7">How to apply</div>
+      <h1 id="t7" style="font-size:130px;margin-top:16px">Online.</h1>
+      <div style="display:flex;gap:24px;margin-top:40px">
+        <div id="p1" style="flex:1;background:#fff;color:#042D7C;border-radius:28px;padding:34px;text-align:center"><div class="bb" style="font-size:150px">ICP</div><div style="font:700 30px Lato;color:#5B6B7F">icp.gov.ae</div></div>
+        <div id="p2" style="flex:1;background:#fff;color:#042D7C;border-radius:28px;padding:34px;text-align:center"><div class="bb" style="font-size:150px">GDRFA</div><div style="font:700 30px Lato;color:#5B6B7F">Dubai</div></div>
+      </div>
+      <div class="step" id="q1"><b>1</b>Choose 60, 90 or 120 days</div>
+      <div class="step" id="q2"><b>2</b>Upload passport, photo, degree</div>
+      <div class="step" id="q3"><b>3</b>Pay online · e-visa</div>
+    </div>
+  </div>
+
+  <!-- S8 plan every day -->
+  <div class="sc" id="s8">
+    <div class="ph" style="background-image:url(ph/board.jpg);background-position:62% 50%"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(4,45,124,.05) 25%,rgba(4,45,124,.8) 52%,#042D7C 75%)"></div>
+    <div style="position:absolute;left:80px;right:80px;top:1000px">
+      <h1 id="t8" style="font-size:120px">Plan every day<br>before you land.</h1>
+      <div class="cal" id="cal"></div>
+    </div>
+  </div>
+
+  <!-- S9 end card -->
+  <div class="sc" id="s9" style="background:radial-gradient(110% 70% at 0 0,#0A4BC2 0,#042D7C 60%)">
+    <img id="pv" src="../../../resources/img/Skilleaze-UAE-Job-Seeker-Visa-Checklist.webp" style="position:absolute;left:250px;top:330px;width:580px;border-radius:20px;box-shadow:0 60px 120px -40px rgba(0,0,0,.75)">
+    <div style="position:absolute;left:60px;right:60px;top:1150px;text-align:center">
+      <div id="kwl" style="font:900 48px Lato;color:#BFD0F5">Free checklist · comment</div>
+      <div id="kw" class="bb" style="font-size:300px;margin-top:10px">VISA</div>
+      <div id="kws" style="font:900 44px Lato;margin-top:6px">and we'll send it to you 📩</div>
+      <div id="off" style="font:700 34px/1.4 Lato;margin-top:46px;color:rgba(255,255,255,.85)">ATS-friendly CV AED 20 · ₹490 · $6 (50% off)<br>WhatsApp +971 56 705 3289</div>
+    </div>
+  </div>
+
+  <div class="cap" id="cap"></div>
+</div>
+<script>
+window.SEG=[];window.DUR=36.4;
+const $=id=>document.getElementById(id);
+const cl=x=>Math.min(Math.max(x,0),1);
+const ease=x=>1-Math.pow(1-cl(x),3);
+const back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
+function pop(el,k,dy=80){el.style.opacity=cl(k*1.4);el.style.transform=`translateY(${(1-ease(k))*dy}px) scale(${0.85+0.15*back(k)})`;}
+function slideX(el,k,dx){el.style.opacity=cl(k*1.4);el.style.transform=`translateX(${(1-ease(k))*dx}px)`;}
+function slam(el,k,from=2.2){el.style.opacity=cl(k*8);el.style.transform=`scale(${from-(from-1)*back(k)})`;}
+$('cal').innerHTML=Array.from({length:28},()=>'<i></i>').join('');
+function render(t){
+  $('pb').style.width=(100*cl(t/DUR))+'%';
+  const last=SEG.length?SEG[SEG.length-1].id:'';
+  for(const s of SEG){
+    const el=$(s.id); const L=t-s.from; const p=(t-s.from)/(s.to-s.from);
+    let o=0; if(t>=s.from-0.001 && (t<s.to || s.id===last)){o=(s.id==='s1')?1:cl(L/0.1); if(s.id!==last) o=Math.min(o,cl((s.to-t)/0.08));}
+    el.style.opacity=o;
+    el.style.transform=(s.id==='s1')?'none':`translateY(${(1-ease(L/0.25))*70}px) scale(${1.06-0.06*ease(L/0.3)})`;
+    const ph=el.querySelector('.ph'); if(ph) ph.style.transform=`scale(${1.05+0.16*cl(p)}) translate(${-20*cl(p)}px,${-30*cl(p)}px)`;
+    if(o<=0) continue;
+    if(s.id==='s1'){ slam($('a1'),(L-0.02)/0.22,2.0); $('a1').style.transformOrigin='left center';
+      slam($('a2'),(L-0.9)/0.22,2.0); $('a2').style.transformOrigin='left center';
+      pop($('a3'),(L-1.5)/0.3,120); 
+      el.style.transform=`translate(${L>2.2&&L<2.4?Math.sin(L*140)*10:0}px,0)`; }
+    if(s.id==='s2'){ pop($('l2'),L/0.25,30); slam($('t2'),(L-0.25)/0.25,1.5); $('t2').style.transformOrigin='left center'; }
+    if(s.id==='s3'){ pop($('l3'),L/0.2,30);
+      [[ 'd1',6.08],['d2',6.72],['d3',7.56]].forEach(([k,at],i)=>{const e=$(k); const kk=(t-at+0.1)/0.3; e.style.opacity=cl(kk*4); e.style.transform=`translateX(${(1-ease(kk))*(i%2?1100:-1100)}px) rotate(${(1-ease(kk))*(i%2?5:-5)}deg)`;});
+      pop($('l3b'),(t-8.9)/0.3,30); }
+    if(s.id==='s4'){ slam($('n4a'),L/0.22,2.2); $('n4s').style.width=(ease((L-0.35)/0.25)*112)+'%';
+      pop($('n4b'),(t-11.5)/0.25,40); pop($('n4c'),(t-11.8)/0.3,30); }
+    if(s.id==='s5'){ pop($('l5'),L/0.2,30); slam($('t5'),(L-0.05)/0.22,1.6); $('t5').style.transformOrigin='left center';
+      pop($('o5'),(L-0.3)/0.35,300);
+      pop($('r1'),(t-13.1)/0.25,30); pop($('r1p'),(t-14.0)/0.2,20); pop($('r2'),(t-14.3)/0.25,30);
+      document.querySelectorAll('#lv span').forEach((c,i)=>{const at=[16.9,17.2,17.55][i]; c.style.display='inline-block'; c.style.opacity=cl((t-at)/0.06); c.style.transform=`scale(${back((t-at)/0.25)})`;}); }
+    if(s.id==='s6'){ slam($('or6'),L/0.22,2.6); pop($('o6'),(L-0.3)/0.35,300);
+      slam($('top6'),(t-19.44)/0.25,1.8); $('top6').style.transformOrigin='left bottom';
+      pop($('yr6'),(t-21.2)/0.3,40); pop($('f6'),(t-21.7)/0.3,30); }
+    if(s.id==='s7'){ pop($('l7'),L/0.2,30); slam($('t7'),(L-0.05)/0.22,1.8); $('t7').style.transformOrigin='left center';
+      pop($('p1'),(t-24.0)/0.3,120); pop($('p2'),(t-25.1)/0.3,120);
+      slideX($('q1'),(t-25.6)/0.3,-1000); slideX($('q2'),(t-25.9)/0.3,1000); slideX($('q3'),(t-26.2)/0.3,-1000); }
+    if(s.id==='s8'){ pop($('t8'),L/0.35,60);
+      document.querySelectorAll('#cal i').forEach((c,i)=>{const at=0.9+i*0.07; c.style.background=L>at?(i%7===6?'#FFD66B':'#fff'):'rgba(255,255,255,.16)'; c.style.transform=`scale(${L>at?back((L-at)/0.2):0.9})`;}); }
+    if(s.id==='s9'){ const pv=$('pv'); const kp=back(L/0.45); pv.style.opacity=cl(L/0.12); pv.style.transform=`translateY(${(1-kp)*900}px) rotate(${(1-kp)*12-3+2*Math.sin(L*1.6)}deg)`;
+      pop($('kwl'),(L-0.2)/0.25,30);
+      const k=back((t-33.4)/0.4); $('kw').style.transform=`scale(${(0.5+0.5*k)*(1+0.03*Math.sin(L*6))})`; $('kw').style.opacity=cl((t-33.4)/0.1);
+      pop($('kws'),(t-34.0)/0.3,30); $('off').style.opacity=ease((t-34.8)/0.4); }
+  }
+  let cur=null; for(const s of SEG){ if(t>=s.from && t<s.to) cur=s.id; } if(!cur && SEG.length) cur=last;
+  const light=['s3'].includes(cur);
+  $('lg').src=light?'../logo-blue.png':'../logo-white.png';
+  $('hd').style.color=light?'#053BA0':'rgba(255,255,255,.85)';
+  $('pg').style.background=light?'rgba(4,45,124,.15)':'rgba(255,255,255,.22)';
+  $('pb').style.background=light?'#053BA0':'#fff';
+  let cap=''; if(['s2','s4'].includes(cur)) for(const c of (window.CAPS||[])){ if(t>=c.from && t<c.to+0.1) cap=c.text; }
+  $('cap').innerHTML=cap?'<span>'+cap+'</span>':'';
+}
+</script>
+</body></html>
