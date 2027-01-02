@@ -1,0 +1,161 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:CG;src:url(../fonts/CormorantGaramond-600.ttf);font-weight:600}
+@font-face{font-family:CG;src:url(../fonts/CormorantGaramond-700.ttf);font-weight:700}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Regular.ttf);font-weight:400}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Bold.ttf);font-weight:700}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Black.ttf);font-weight:900}
+@font-face{font-family:Bebas;src:url(../fonts/BebasNeue-Regular.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#ccc;font-family:Lato;color:#2C3E50}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F8F9FA}
+.ph{position:absolute;background-size:cover;background-position:center}
+.seal{position:absolute;left:72px;top:64px;width:92px;z-index:5}
+.pg{position:absolute;right:72px;top:96px;font:900 22px Lato;letter-spacing:.16em;color:#8A96A8;z-index:5}
+.lbl{font-size:24px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:#053BA0}
+h1,h2{font-family:CG;font-weight:600;color:#042D7C;line-height:1;letter-spacing:-.01em;font-variant-numeric:lining-nums}
+p{font-size:33px;line-height:1.42}
+.k{font-family:Bebas;line-height:.85;letter-spacing:.01em}
+.src{position:absolute;left:72px;bottom:64px;font-size:20px;color:#8A96A8;z-index:5;max-width:820px;line-height:1.35}
+.sw{position:absolute;right:72px;bottom:64px;font:900 24px Lato;letter-spacing:.14em;color:#053BA0;z-index:5}
+.url{position:absolute;left:72px;bottom:64px;font-size:21px;color:#8A96A8;z-index:5}
+.card{position:absolute;background:#fff;border-radius:36px;padding:56px;box-shadow:0 50px 100px -40px rgba(4,45,124,.55)}
+.tag{display:inline-block;background:#042D7C;color:#fff;font:900 22px Lato;letter-spacing:.14em;padding:12px 22px;border-radius:40px}
+.ln{display:flex;justify-content:space-between;align-items:baseline;padding:18px 0;border-bottom:2px dashed #E3E4E8;font-size:30px}
+.ln b{font-weight:900;color:#042D7C}
+.ln span{font:900 22px Lato;letter-spacing:.12em;color:#fff;background:#053BA0;padding:6px 14px;border-radius:20px}
+.ln span.g{background:#E3E4E8;color:#8A96A8}
+.q{display:flex;gap:24px;align-items:flex-start;padding:20px 0;border-top:2px solid #E3E4E8}
+.q .n{font:70px/.8 Bebas;color:#053BA0;width:56px;flex:none}
+.q b{display:block;font:900 32px/1.2 Lato;color:#042D7C}.q i{display:block;font-style:normal;font-size:26px;line-height:1.35;color:#5B6B7F;margin-top:4px}
+.day{flex:1;text-align:center;font:900 22px Lato;letter-spacing:.1em;color:#8A96A8}
+.cell{flex:1;height:50px;border-radius:10px;background:#E3E4E8}
+.cell.on{background:#053BA0}
+.bub{position:absolute;background:#fff;border-radius:34px 34px 34px 8px;padding:28px 34px;font-size:28px;line-height:1.38;box-shadow:0 40px 90px -35px rgba(0,0,0,.55)}
+.tl{position:relative;padding:40px 0 40px 70px;border-left:4px solid #E3E4E8;margin-left:22px}
+.tl:before{content:'';position:absolute;left:-19px;top:46px;width:34px;height:34px;border-radius:50%;background:#fff;border:4px solid #053BA0}
+.tl.now:before{background:#053BA0;box-shadow:0 0 0 10px rgba(5,59,160,.18)}
+.tl b{display:block;font:900 24px Lato;letter-spacing:.14em;color:#053BA0}
+.tl span{display:block;font-family:CG;font-weight:600;font-size:58px;color:#042D7C;line-height:1.05;margin-top:6px}
+</style></head><body>
+
+<!-- 1 COVER: photo right 60%, navy left column, overlapping "sticky note" with the window -->
+<div class="s" id="s1" style="background:#042D7C">
+  <div class="ph" style="left:400px;right:0;top:0;bottom:0;background-image:url(ph/cover.jpg);background-size:auto 1350px;background-position:58% 0"></div>
+  <div style="position:absolute;left:400px;top:0;bottom:0;width:260px;background:linear-gradient(90deg,#042D7C,rgba(4,45,124,0))"></div>
+  <img class="seal" src="../logo-white.png">
+  <div style="position:absolute;left:72px;top:250px;width:560px;color:#fff">
+    <div class="lbl" style="color:#BFD0F5">UAE jobs · January 2027</div>
+    <h1 style="font-size:118px;color:#fff;margin-top:22px">When you hit “Apply” matters.</h1>
+  </div>
+  <div style="position:absolute;left:72px;top:880px;width:620px;background:#fff;border-radius:30px;padding:34px 40px;box-shadow:0 50px 100px -40px rgba(0,0,0,.7);transform:rotate(-3deg)">
+    <div style="font:900 22px Lato;letter-spacing:.16em;color:#8A96A8">RECRUITERS SAY: APPLY</div>
+    <div class="k" style="font-size:132px;color:#042D7C;margin-top:10px">8AM – 2PM</div>
+    <div style="font:900 34px Lato;color:#053BA0;margin-top:4px">Monday to Thursday</div>
+  </div>
+  <div class="sw" style="color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.5)">SWIPE →</div>
+</div>
+
+<!-- 2 DATA: big ~70% with Dec vs Jan bars -->
+<div class="s" id="s2" style="background:#F8F9FA">
+  <img class="seal" src="../logo-blue.png"><div class="pg">02 / 07</div>
+  <div style="position:absolute;left:72px;top:230px;width:940px">
+    <div class="lbl">Job postings, December → January</div>
+    <div class="k" style="font-size:380px;color:#042D7C;margin-top:14px">+70%</div>
+    <p style="width:860px;margin-top:-10px">That's how much postings rose from December to January in the last hiring cycle, says recruiter <b style="color:#042D7C">Professional Pyramid</b>.</p>
+  </div>
+  <div style="position:absolute;left:72px;right:72px;bottom:150px;height:330px;display:flex;align-items:flex-end;gap:40px">
+    <div style="flex:1;text-align:center"><div style="height:176px;background:#C9D3E6;border-radius:20px 20px 0 0"></div><div style="font:900 26px Lato;letter-spacing:.14em;color:#8A96A8;margin-top:14px">DECEMBER</div></div>
+    <div style="flex:1;text-align:center"><div style="height:300px;background:#053BA0;border-radius:20px 20px 0 0;position:relative"><span class="k" style="position:absolute;top:24px;left:0;right:0;color:#fff;font-size:70px">~1.7×</span></div><div style="font:900 26px Lato;letter-spacing:.14em;color:#042D7C;margin-top:14px">JANUARY</div></div>
+  </div>
+  <div class="src">Source: Zachary Beckett, Professional Pyramid, in Khaleej Times (29 Dec 2026). “Nearly 70%”.</div>
+</div>
+
+<!-- 3 CALENDAR: photo top strip, vertical timeline -->
+<div class="s" id="s3" style="background:#fff">
+  <div class="ph" style="left:0;right:0;top:0;height:470px;background-image:url(ph/phone-woman.jpg);background-position:50% 30%"></div>
+  <div style="position:absolute;left:0;right:0;top:0;height:470px;background:linear-gradient(180deg,rgba(4,45,124,.45),rgba(4,45,124,0) 45%)"></div>
+  <img class="seal" src="../logo-white.png"><div class="pg" style="color:#fff">03 / 07</div>
+  <div style="position:absolute;left:72px;right:72px;top:520px">
+    <div class="lbl">The UAE hiring calendar</div>
+    <div style="margin-top:20px">
+      <div class="tl"><b>OCT – NOV</b><span>Budgets and headcount are set</span></div>
+      <div class="tl now"><b>EARLY – MID JAN · YOU ARE HERE</b><span>Jobs go live, shortlisting starts</span></div>
+      <div class="tl" style="border-color:transparent"><b>LATE JAN – MARCH</b><span>Interviews speed up, offers go out</span></div>
+    </div>
+  </div>
+  <div class="src">Source: John Fitzpatrick, EmiraTalent, in Khaleej Times (29 Dec 2026)</div>
+</div>
+
+<!-- 4 INSIGHT: weekly grid highlighting the window -->
+<div class="s" id="s4" style="background:#053BA0">
+  <img class="seal" src="../logo-white.png"><div class="pg" style="color:rgba(255,255,255,.7)">04 / 07</div>
+  <div style="position:absolute;left:72px;top:220px;width:936px;color:#fff">
+    <h2 style="color:#fff;font-size:92px">Send it when someone's at the desk.</h2>
+    <p style="margin-top:22px;color:rgba(255,255,255,.88);font-size:31px">Recruiters advise applying while HR teams are working, not late at night or at the weekend.</p>
+  </div>
+  <div class="card" style="left:72px;right:72px;top:700px;padding:40px 44px">
+    <div style="display:flex;gap:10px;margin-bottom:14px;padding-left:96px"><div class="day">MON</div><div class="day">TUE</div><div class="day">WED</div><div class="day">THU</div><div class="day">FRI</div><div class="day">SAT</div><div class="day">SUN</div></div>
+    <div id="grid"></div>
+    <div style="display:flex;gap:16px;align-items:center;margin-top:22px;font:900 24px Lato;color:#042D7C"><i style="width:34px;height:22px;border-radius:6px;background:#053BA0;display:inline-block"></i>Recommended window: 8am–2pm, Mon–Thu</div>
+  </div>
+  <div class="src" style="color:rgba(255,255,255,.7)">Advice from Zachary Beckett, Professional Pyramid, in Khaleej Times (29 Dec 2026)</div>
+</div>
+
+<!-- 5 FOLLOW-UP: photo left half, chat bubbles, rhythm -->
+<div class="s" id="s5" style="background:#F8F9FA">
+  <div class="ph" style="left:0;top:0;width:1080px;height:560px;background-image:url(ph/texting.jpg);background-position:40% 25%"></div>
+  <div style="position:absolute;left:0;right:0;top:360px;height:200px;background:linear-gradient(180deg,rgba(248,249,250,0),#F8F9FA)"></div>
+  <img class="seal" src="../logo-white.png" style="filter:drop-shadow(0 4px 14px rgba(0,0,0,.45))"><div class="pg" style="color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.5)">05 / 07</div>
+  <div class="bub" style="right:60px;top:250px;width:560px;font-size:25px">Hi Sara, I've just applied for the Finance Analyst role. I cut month-end close from 8 to 5 days and would love to do the same at your team. Happy to share more!</div>
+  <div style="position:absolute;left:72px;right:72px;top:590px">
+    <div class="lbl">Then follow up like this</div>
+    <div style="margin-top:14px">
+      <div class="q"><span class="n">1</span><div><b>Within 24 hours</b><i>A short note to the hiring manager and HR.</i></div></div>
+      <div class="q"><span class="n">2</span><div><b>About a week later</b><i>One polite nudge if you've heard nothing.</i></div></div>
+      <div class="q"><span class="n">3</span><div><b>Keep your CV ready now</b><i>Recruiters won't wait days for an update.</i></div></div>
+      <div class="q"><span class="n">4</span><div><b>Give it around 3 months</b><i>A slow week is normal. Keep going.</i></div></div>
+    </div>
+  </div>
+  <div class="src">Example message. Advice: Beckett and Nicki Wilson (Genie Recruitment), Khaleej Times, 29 Dec 2026</div>
+</div>
+
+<!-- 6 COMMENT -->
+<div class="s" id="s6" style="background:#042D7C">
+  <img class="seal" src="../logo-white.png"><div class="pg" style="color:rgba(255,255,255,.7)">06 / 07</div>
+  <div style="position:absolute;left:72px;right:72px;top:220px;color:#fff;text-align:center">
+    <div class="lbl" style="color:#BFD0F5">Free kit · PDF</div>
+    <h2 style="color:#fff;font-size:80px;margin-top:16px">4 follow-up messages you can copy</h2>
+    <p style="font-size:29px;margin-top:16px;color:rgba(255,255,255,.88)">Plus the hiring calendar and an application tracker.</p>
+  </div>
+  <img src="../../../resources/img/Skilleaze-January-Apply-Follow-Up-Kit.webp" style="position:absolute;left:300px;top:560px;width:480px;border-radius:16px;transform:rotate(-4deg);box-shadow:0 60px 110px -40px rgba(0,0,0,.8)">
+  <div style="position:absolute;left:60px;right:60px;top:1010px;background:#fff;border-radius:30px;padding:26px 34px;display:flex;align-items:center;gap:24px;box-shadow:0 40px 90px -30px rgba(0,0,0,.6)">
+    <div style="width:74px;height:74px;border-radius:50%;background:#E3E4E8;flex:none"></div>
+    <div style="flex:1"><div style="font:900 24px Lato;color:#8A96A8">Comment</div><div class="k" style="font-size:120px;color:#042D7C">FOLLOWUP</div></div>
+    <div style="font:900 28px Lato;color:#053BA0;text-align:right">we'll DM<br>it to you 📩</div>
+  </div>
+</div>
+
+<!-- 7 OFFER: photo right, price column left -->
+<div class="s" id="s7" style="background:#F8F9FA">
+  <div class="ph" style="left:560px;right:0;top:0;bottom:0;background-image:url(ph/offer.jpg);background-size:auto 1350px;background-position:74% 0"></div>
+  <div style="position:absolute;left:560px;top:0;bottom:0;width:160px;background:linear-gradient(90deg,#F8F9FA,rgba(248,249,250,0))"></div>
+  <img class="seal" src="../logo-blue.png">
+  <div style="position:absolute;left:72px;top:230px;width:500px">
+    <div class="lbl">Applying this month?</div>
+    <h2 style="font-size:68px;margin-top:14px;width:470px">Send a CV that's ready to be read.</h2>
+    <p style="font-size:28px;margin-top:18px;width:450px">ATS-friendly CV, written for UAE, GCC and India recruiters.</p>
+    <div style="margin-top:28px;display:flex;flex-direction:column;gap:14px;width:420px">
+      <div style="background:#042D7C;color:#fff;border-radius:22px;padding:16px 26px;display:flex;justify-content:space-between;align-items:center"><span class="k" style="font-size:84px">AED 20</span><s style="font-size:26px;color:#BFD0F5">AED 40</s></div>
+      <div style="background:#042D7C;color:#fff;border-radius:22px;padding:16px 26px;display:flex;justify-content:space-between;align-items:center"><span class="k" style="font-size:84px">₹490</span><s style="font-size:26px;color:#BFD0F5">₹980</s></div>
+      <div style="background:#042D7C;color:#fff;border-radius:22px;padding:16px 26px;display:flex;justify-content:space-between;align-items:center"><span class="k" style="font-size:84px">$6</span><s style="font-size:26px;color:#BFD0F5">$12</s></div>
+    </div>
+    <p style="font:900 26px/1.4 Lato;margin-top:24px;color:#042D7C">50% off · limited time<br>WhatsApp +971 56 705 3289</p>
+  </div>
+  <div class="url">skilleaze.com</div>
+</div>
+<script>
+const g=document.getElementById('grid');
+['8AM','10AM','12PM','2PM','6PM','10PM'].forEach((h,r)=>{const row=document.createElement('div');row.style.cssText='display:flex;gap:10px;align-items:center;margin-top:10px';row.innerHTML='<div style="width:86px;font:900 20px Lato;color:#8A96A8">'+h+'</div>'+[0,1,2,3,4,5,6].map(d=>'<div class="cell'+((d<4&&r<3)?' on':'')+'"></div>').join('');g.appendChild(row)});
+</script>
+</body></html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:CG;src:url(../fonts/CormorantGaramond-600.ttf);font-weight:600}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Regular.ttf);font-weight:400}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Bold.ttf);font-weight:700}
+@font-face{font-family:Lato;src:url(../fonts/Lato-Black.ttf);font-weight:900}
+@font-face{font-family:Bebas;src:url(../fonts/BebasNeue-Regular.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#042D7C}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Lato;color:#fff;background:#042D7C}
+.sc{position:absolute;inset:0;opacity:0;overflow:hidden}
+.ph{position:absolute;inset:-40px;background-size:cover;background-position:center}
+.shade{position:absolute;inset:0}
+.lbl{font-size:30px;font-weight:900;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+h1{font-family:CG;font-weight:600;line-height:1;letter-spacing:-.01em}
+.bb{font-family:Bebas;line-height:.85}
+.cap{position:absolute;left:80px;right:80px;bottom:170px;text-align:center;z-index:20}
+.cap span{display:inline;font:900 44px/1.5 Lato;color:#fff;background:rgba(4,30,85,.88);padding:6px 18px;border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.logo{position:absolute;left:70px;top:90px;width:118px;z-index:20}
+.handle{position:absolute;right:70px;top:122px;font-size:30px;font-weight:700;color:rgba(255,255,255,.85);z-index:20}
+.prog{position:absolute;left:70px;right:70px;top:240px;height:6px;border-radius:3px;background:rgba(255,255,255,.22);z-index:20}
+.prog i{display:block;height:100%;border-radius:3px;background:#fff;width:0}
+.tile{position:absolute;left:90px;right:90px;height:330px;border-radius:34px;display:flex;align-items:center;gap:40px;padding:0 60px;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.tile .bb{font-size:280px}
+.tile span{font:900 64px/1 Lato;letter-spacing:.06em}
+.opt{position:absolute;left:80px;right:80px;background:#fff;color:#042D7C;border-radius:34px;padding:44px 50px;box-shadow:0 50px 90px -40px rgba(0,0,0,.6)}
+.opt .row{display:flex;align-items:center;gap:26px;font:900 50px/1.15 Lato;margin-top:22px}
+.opt .row b{flex:none;width:72px;height:72px;border-radius:20px;background:#1E8F6A;color:#fff;display:flex;align-items:center;justify-content:center;font-size:46px}
+.step{display:flex;align-items:center;gap:28px;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.25);border-radius:26px;padding:30px 36px;margin-top:26px;font:900 48px Lato}
+.step b{flex:none;width:68px;height:68px;border-radius:50%;background:#fff;color:#042D7C;display:flex;align-items:center;justify-content:center;font-size:40px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:14px;margin-top:40px}
+.cal i{display:block;aspect-ratio:1;border-radius:16px;background:rgba(255,255,255,.16)}
+.bar{position:absolute;left:0;bottom:0;border-radius:24px 24px 0 0}
+.lb{display:flex;align-items:center;gap:26px;background:rgba(255,255,255,.08);border-radius:24px;padding:22px 34px;margin-top:20px;font:900 50px Lato}
+.lb .bb{font-size:96px;margin-left:auto}
+.up{color:#4BE0A6}.dn{color:#FF7A73}
+.hbar{height:120px;border-radius:0 30px 30px 0;display:flex;align-items:center;padding-left:34px;font:900 46px Lato;color:#fff;width:0;overflow:hidden;white-space:nowrap}
+</style></head><body>
+<div id="stage">
+  <img class="logo" id="lg" src="../logo-white.png"><div class="handle" id="hd">skilleaze.com</div>
+  <div class="prog" id="pg"><i id="pb"></i></div>
+
+  <!-- S1 hook: pensive job seeker, +2% slam -->
+  <div class="sc" id="s1">
+    <div class="ph" style="background-image:url(ph/r-hook.jpg);background-position:38% 40%"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(4,45,124,.15) 30%,rgba(4,45,124,.8) 60%,#042D7C 85%)"></div>
+    <div style="position:absolute;left:80px;right:80px;top:960px">
+      <div id="a0" class="lbl">India · white-collar hiring</div>
+      <div id="a1" class="bb" style="font-size:420px;margin-top:10px">+2%</div>
+      <div id="a3" style="display:inline-block;font:900 64px Lato;background:#fff;color:#042D7C;padding:10px 30px;border-radius:20px;margin-top:6px">That's it?</div>
+    </div>
+  </div>
+
+  <!-- S2 the real story: the 2% shatters into sectors -->
+  <div class="sc" id="s2" style="background:#042D7C">
+    <div id="b2" class="bb" style="position:absolute;left:0;right:0;top:560px;text-align:center;font-size:560px;color:rgba(255,255,255,.12)">2%</div>
+    <div style="position:absolute;left:80px;right:80px;top:820px;text-align:center">
+      <div id="t2a" style="font:900 60px Lato;color:#BFD0F5">that number hides</div>
+      <h1 id="t2b" style="font-size:190px;margin-top:10px">the real story</h1>
+      <div id="t2c" class="bb" style="font-size:160px;margin-top:30px">↓</div>
+    </div>
+  </div>
+
+  <!-- S3 consumer durables +31% counter + rising bar -->
+  <div class="sc" id="s3" style="background:#F8F9FA">
+    <div style="position:absolute;left:80px;top:360px;color:#042D7C">
+      <div class="lbl" style="color:#053BA0" id="l3">No. 1 growing sector</div>
+      <h1 id="t3" style="font-size:130px;margin-top:14px;color:#042D7C">Consumer<br>durables</h1>
+    </div>
+    <div id="c3" class="bb" style="position:absolute;left:80px;top:820px;font-size:400px;color:#1E8F6A">+0%</div>
+    <div style="position:absolute;left:80px;right:80px;bottom:240px;height:460px">
+      <div class="bar" id="bar3a" style="left:0;width:260px;height:0;background:#C9D3E6"></div>
+      <div class="bar" id="bar3b" style="left:320px;width:260px;height:0;background:#1E8F6A"></div>
+      <div style="position:absolute;left:0;width:260px;bottom:-60px;text-align:center;font:900 30px Lato;color:#8A96A8">2025</div>
+      <div style="position:absolute;left:320px;width:260px;bottom:-60px;text-align:center;font:900 30px Lato;color:#1E8F6A">2026</div>
+    </div>
+    <div id="pic3" style="position:absolute;right:80px;bottom:240px;width:300px;font:700 30px/1.35 Lato;color:#5B6B7F">Oct–Nov 2026 vs a year earlier</div>
+  </div>
+
+  <!-- S4 AI/ML on photo -->
+  <div class="sc" id="s4">
+    <div class="ph" style="background-image:url(ph/r-ai.jpg);background-position:50% 30%"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(4,45,124,.05) 35%,rgba(4,45,124,.85) 62%,#042D7C 85%)"></div>
+    <div style="position:absolute;left:80px;right:80px;top:1060px">
+      <div id="t4" style="display:inline-block;font:900 64px Lato;background:#fff;color:#042D7C;padding:10px 30px;border-radius:20px">AI &amp; machine learning</div>
+      <div id="c4" class="bb up" style="font-size:330px;margin-top:20px">+20%</div>
+    </div>
+  </div>
+
+  <!-- S5 horizontal bar race: core eng, auto -->
+  <div class="sc" id="s5" style="background:radial-gradient(110% 70% at 100% 0,#0A4BC2 0,#042D7C 60%)">
+    <div style="position:absolute;left:80px;top:360px"><div class="lbl" id="l5">Also growing</div><h1 id="t5" style="font-size:120px;margin-top:14px">Make it. Build it.</h1></div>
+    <div style="position:absolute;left:0;right:80px;top:760px">
+      <div class="hbar" id="h1" style="background:#1E8F6A">Consumer durables · 31</div>
+      <div class="hbar" id="h2" style="background:#0A4BC2;margin-top:30px;border:3px solid rgba(255,255,255,.35)">AI/ML · 20</div>
+      <div class="hbar" id="h3" style="background:#fff;color:#042D7C;margin-top:30px">Core engineering · +19%</div>
+      <div class="hbar" id="h4" style="background:#fff;color:#042D7C;margin-top:30px">Auto · +16%</div>
+    </div>
+    <div id="f5" style="position:absolute;left:80px;right:80px;top:1500px;font:700 36px Lato;color:rgba(255,255,255,.8)">Year-on-year growth in job postings</div>
+  </div>
+
+  <!-- S6 electrical engineers +49% on photo -->
+  <div class="sc" id="s6">
+    <div class="ph" style="background-image:url(ph/r-eng.jpg);background-position:58% 40%"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(4,45,124,.05) 35%,rgba(4,45,124,.85) 62%,#042D7C 85%)"></div>
+    <div style="position:absolute;left:80px;right:80px;top:1000px">
+      <div id="t6" class="lbl" style="font-size:40px;color:#fff">Electrical engineers</div>
+      <div id="c6" class="bb" style="font-size:470px;color:#FFD66B;margin-top:6px">+49%</div>
+    </div>
+  </div>
+
+  <!-- S7 going down: red bars drop -->
+  <div class="sc" id="s7" style="background:#1B2433">
+    <div style="position:absolute;left:80px;top:360px"><div class="lbl" id="l7" style="color:#FF7A73">Meanwhile</div><h1 id="t7" style="font-size:130px;margin-top:14px">Going down</h1></div>
+    <div id="d1" class="lb" style="position:absolute;left:80px;right:80px;top:760px;font-size:56px">IT services<span class="bb dn" id="v1">−5%</span></div>
+    <div id="d2" class="lb" style="position:absolute;left:80px;right:80px;top:980px;font-size:56px">Marketing<span class="bb dn" id="v2">−11%</span></div>
+    <div id="d3" style="position:absolute;left:80px;right:80px;top:1240px;font:700 40px/1.4 Lato;color:rgba(255,255,255,.8)">In a shrinking field? Lead with skills that transfer.</div>
+  </div>
+
+  <!-- S8 city leaderboard -->
+  <div class="sc" id="s8" style="background:#053BA0">
+    <div style="position:absolute;left:80px;right:80px;top:360px">
+      <div class="lbl" id="l8">Big cities</div>
+      <h1 id="t8" style="font-size:130px;margin-top:14px">Hyderabad leads</h1>
+      <div id="cities"></div>
+    </div>
+  </div>
+
+  <!-- S9 aim your CV: photo with target -->
+  <div class="sc" id="s9">
+    <div class="ph" style="background-image:url(ph/r-end.jpg);background-position:62% 35%"></div>
+    <div class="shade" style="background:linear-gradient(180deg,rgba(4,45,124,.1) 35%,rgba(4,45,124,.8) 60%,#042D7C 82%)"></div>
+    <svg id="tg" width="360" height="360" viewBox="0 0 360 360" style="position:absolute;left:660px;top:300px"><circle cx="180" cy="180" r="160" fill="none" stroke="#fff" stroke-width="8"/><circle cx="180" cy="180" r="100" fill="none" stroke="#fff" stroke-width="8" opacity=".7"/><circle cx="180" cy="180" r="36" fill="#FFD66B"/></svg>
+    <div style="position:absolute;left:80px;right:80px;top:1090px">
+      <h1 id="t9" style="font-size:140px">Aim your CV<br>where the<br>demand is.</h1>
+    </div>
+  </div>
+
+  <!-- S10 end card -->
+  <div class="sc" id="s10" style="background:radial-gradient(110% 70% at 0 0,#0A4BC2 0,#042D7C 60%)">
+    <img id="pv" src="../../../resources/img/Skilleaze-India-Hiring-Map-2027.webp" style="position:absolute;left:250px;top:330px;width:580px;border-radius:20px;box-shadow:0 60px 120px -40px rgba(0,0,0,.75)">
+    <div style="position:absolute;left:60px;right:60px;top:1150px;text-align:center">
+      <div id="kwl" style="font:900 48px Lato;color:#BFD0F5">Free India hiring map · comment</div>
+      <div id="kw" class="bb" style="font-size:290px;margin-top:10px">SECTORS</div>
+      <div id="kws" style="font:900 44px Lato;margin-top:6px">and we'll send it to you 📩</div>
+      <div id="off" style="font:700 34px/1.4 Lato;margin-top:46px;color:rgba(255,255,255,.85)">ATS-friendly CV AED 20 · ₹490 · $6 (50% off)<br>WhatsApp +971 56 705 3289</div>
+      <div id="srcx" style="font:700 24px Lato;margin-top:26px;color:rgba(255,255,255,.55)">Source: Naukri JobSpeak, Oct–Nov 2026, year on year</div>
+    </div>
+  </div>
+
+  <div class="cap" id="cap"></div>
+</div>
+<script>
+window.SEG=[];window.DUR=40;
+const $=id=>document.getElementById(id);
+const cl=x=>Math.min(Math.max(x,0),1);
+const ease=x=>1-Math.pow(1-cl(x),3);
+const back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
+function pop(el,k,dy=80){el.style.opacity=cl(k*1.4);el.style.transform=`translateY(${(1-ease(k))*dy}px) scale(${0.85+0.15*back(k)})`;}
+function slideX(el,k,dx){el.style.opacity=cl(k*1.4);el.style.transform=`translateX(${(1-ease(k))*dx}px)`;}
+function slam(el,k,from=2.2){el.style.opacity=cl(k*8);el.style.transform=`scale(${from-(from-1)*back(k)})`;}
+const C=[['Hyderabad','+6%','up'],['Bengaluru','+2%','up'],['Chennai','0%',''],['Mumbai','−3%','dn'],['Delhi NCR','−3%','dn']];
+$('cities').innerHTML=C.map((c,i)=>`<div class="lb" id="ct${i}" style="${i==0?'background:#fff;color:#042D7C':''}"><span style="font-family:Bebas;font-size:70px;width:60px;opacity:.6">${i+1}</span>${c[0]}<span class="bb ${i==0?'':c[2]}" style="${i==0?'color:#1E8F6A':''}">${c[1]}</span></div>`).join('');
+function render(t){
+  $('pb').style.width=(100*cl(t/DUR))+'%';
+  const last=SEG.length?SEG[SEG.length-1].id:'';
+  for(const s of SEG){
+    const el=$(s.id); const L=t-s.from; const p=(t-s.from)/(s.to-s.from);
+    let o=0; if(t>=s.from-0.001 && (t<s.to || s.id===last)){o=(s.id==='s1')?1:cl(L/0.1); if(s.id!==last) o=Math.min(o,cl((s.to-t)/0.08));}
+    el.style.opacity=o;
+    el.style.transform=(s.id==='s1')?'none':`translateY(${(1-ease(L/0.25))*70}px) scale(${1.06-0.06*ease(L/0.3)})`;
+    const ph=el.querySelector('.ph'); if(ph) ph.style.transform=`scale(${1.05+0.16*cl(p)}) translate(${-20*cl(p)}px,${-30*cl(p)}px)`;
+    if(o<=0) continue;
+    if(s.id==='s1'){ pop($('a0'),L/0.2,30); slam($('a1'),(L-0.05)/0.22,2.4); $('a1').style.transformOrigin='left center';
+      pop($('a3'),(L-2.6)/0.3,100); el.style.transform=`translate(${L>0.27&&L<0.45?Math.sin(L*140)*12:0}px,0)`; }
+    if(s.id==='s2'){ const k=ease(L/2.2); $('b2').style.transform=`scale(${1+0.5*k}) rotate(${k*-6}deg)`; $('b2').style.letterSpacing=(k*80)+'px';
+      pop($('t2a'),(t-5.0)/0.25,30); slam($('t2b'),(t-6.2)/0.25,1.7); pop($('t2c'),(t-6.9)/0.25,-60); $('t2c').style.transform+=` translateY(${Math.sin(L*8)*10}px)`; }
+    if(s.id==='s3'){ pop($('l3'),L/0.2,30); slam($('t3'),(L-0.05)/0.22,1.5); $('t3').style.transformOrigin='left center';
+      const k=ease((t-9.7)/0.9); $('c3').textContent='+'+Math.round(31*k)+'%'; $('c3').style.opacity=cl((t-9.5)/0.15);
+      $('bar3a').style.height=(ease((t-8.2)/0.5)*300)+'px'; $('bar3b').style.height=(300+ease((t-9.7)/0.9)*93)*ease((t-8.5)/0.5)+'px';
+      pop($('pic3'),(t-10.4)/0.3,30); }
+    if(s.id==='s4'){ slideX($('t4'),L/0.3,-900); const k=ease((t-13.6)/0.6); $('c4').textContent='+'+Math.round(20*k)+'%'; $('c4').style.opacity=cl((t-13.55)/0.1); $('c4').style.transform=`scale(${0.7+0.3*back((t-13.6)/0.35)})`; $('c4').style.transformOrigin='left center'; }
+    if(s.id==='s5'){ pop($('l5'),L/0.2,30); pop($('t5'),L/0.3,40);
+      const W=[31,20,19,16], at=[14.9,15.1,15.4,17.5];
+      ['h1','h2','h3','h4'].forEach((h,i)=>{$(h).style.width=(ease((t-at[i])/0.6)*W[i]*30)+'px'; $(h).style.opacity=(i<2?0.55:1);});
+      pop($('f5'),(t-16.0)/0.3,30); }
+    if(s.id==='s6'){ pop($('t6'),L/0.25,40); slam($('c6'),(t-20.8)/0.25,2.6); $('c6').style.transformOrigin='left center';
+      el.style.transform=`translate(${(t>21.0&&t<21.2)?Math.sin(t*150)*14:0}px,0)`; }
+    if(s.id==='s7'){ pop($('l7'),L/0.2,30); slam($('t7'),(L-0.05)/0.22,1.6); $('t7').style.transformOrigin='left center';
+      slideX($('d1'),(t-24.0)/0.3,1000); slideX($('d2'),(t-26.8)/0.3,-1000);
+      $('v1').style.transform=`translateY(${(1-back((t-25.6)/0.35))*-120}px)`; $('v1').style.opacity=cl((t-25.5)/0.1);
+      $('v2').style.transform=`translateY(${(1-back((t-27.6)/0.35))*-120}px)`; $('v2').style.opacity=cl((t-27.5)/0.1);
+      pop($('d3'),(t-28.0)/0.3,30); }
+    if(s.id==='s8'){ pop($('l8'),L/0.2,30); slam($('t8'),(L-0.05)/0.22,1.6); $('t8').style.transformOrigin='left center';
+      C.forEach((c,i)=>slideX($('ct'+i),(L-0.35-i*0.13)/0.3,i%2?1000:-1000)); }
+    if(s.id==='s9'){ const k=back(L/0.5); $('tg').style.opacity=cl(L/0.15); $('tg').style.transform=`scale(${2.4-1.4*k}) rotate(${(1-ease(L/0.6))*90}deg)`;
+      pop($('t9'),(L-0.2)/0.35,60); }
+    if(s.id==='s10'){ const pv=$('pv'); const kp=back(L/0.45); pv.style.opacity=cl(L/0.12); pv.style.transform=`translateY(${(1-kp)*900}px) rotate(${(1-kp)*12-3+2*Math.sin(L*1.6)}deg)`;
+      pop($('kwl'),(L-0.2)/0.25,30);
+      const k=back((t-36.6)/0.4); $('kw').style.transform=`scale(${(0.5+0.5*k)*(1+0.03*Math.sin(L*6))})`; $('kw').style.opacity=cl((t-36.6)/0.1);
+      pop($('kws'),(t-37.4)/0.3,30); $('off').style.opacity=ease((t-38.2)/0.4); $('srcx').style.opacity=ease((t-38.4)/0.4); }
+  }
+  let cur=null; for(const s of SEG){ if(t>=s.from && t<s.to) cur=s.id; } if(!cur && SEG.length) cur=last;
+  const light=['s3'].includes(cur);
+  $('lg').src=light?'../logo-blue.png':'../logo-white.png';
+  $('hd').style.color=light?'#053BA0':'rgba(255,255,255,.85)';
+  $('pg').style.background=light?'rgba(4,45,124,.15)':'rgba(255,255,255,.22)';
+  $('pb').style.background=light?'#053BA0':'#fff';
+  let cap=''; if(['s1','s4','s6','s9'].includes(cur)) for(const c of (window.CAPS||[])){ if(t>=c.from && t<c.to+0.1) cap=c.text; }
+  $('cap').innerHTML=cap?'<span>'+cap+'</span>':'';
+}
+</script>
+</body></html>
