@@ -5,7 +5,7 @@ Newest entries at the top. Each run adds three lines. Never write passwords, key
 ## Needs Muneez
 
 - Answer the two setup questions (below).
-- Founder name: the live site shows "Hashim Mohammed" (about page, city pages, llms.txt); the autopilot facts say "Mohammed Hashim". Which spelling is right? Page data now matches the visible text until you answer. (asked 26 Dec)
+- Founder name: the About page was changed to "Mohammed Hashim" on 29 Dec (commit "correct spelling of Mohammed Hashim"), so that spelling is now taken as right; llms.txt now matches (2 Jan). But 46,267 city pages still show "Hashim Mohammed" in the founder card. Fixing them is one template-wide change, over the 10-pages-a-day limit: say yes to change them all at once (or no, if "Hashim Mohammed" is right and the About page should go back). (asked 26 Dec, updated 2 Jan)
 - Business listings: approve the list and text in "Listings" (one yes covers the list). Confirm whether Skilleaze meets customers in person at the Puttur office and the real street address, before any Google Business Profile.
 - Twin pages (merge question 1): in all 378 cities /city/cover-letter-writing-service/ is the same page as /city/cover-letter/ (same H1 and description), and /city/portfolio-website/ is the same as /city/personal-portfolio-website/. The cover-letter-writing-service and portfolio-website copies still have broken titles ("Cover Letter Writing Service · Cover Letter Writing Service"); fixing them alone would make 756 exact duplicate titles. Proposal: keep the section 7 addresses (cover-letter-writing-service, portfolio-website), point the twins' canonical to them (or redirect), then fix the titles. Say yes or no. (asked 29 Dec)
 - Social: next week's 5-post plan is in seo/SOCIAL-WEEK.md. Say yes to let the daily carousel + reel task use it (and to let Sunday runs plan each week by themselves). Nothing was scheduled by the SEO autopilot. (asked 27 Dec)
@@ -51,7 +51,7 @@ Newest entries at the top. Each run adds three lines. Never write passwords, key
 | Bing Places / Apple Business | – | only after Google profile is allowed | 2026-12-26 |
 | Crunchbase | – | not found (re-checked); prepared, waiting for yes | 2026-12-26 |
 | Trustpilot | – | not found; prepared, waiting for yes | 2026-12-26 |
-| Justdial | – | not found; check free + fit before use | 2026-12-26 |
+| Justdial | – | still not found (web search 2 Jan); check the free basic listing and fit at sign-up; waiting for yes | 2027-01-02 |
 | Sulekha | – | not found; check free + fit before use | 2026-12-26 |
 | IndiaMART | – | not found; mostly B2B, check fit before use | 2026-12-26 |
 
@@ -75,6 +75,10 @@ Newest entries at the top. Each run adds three lines. Never write passwords, key
 5. No click or index numbers yet: Search Console data was not read this week.
 
 ## Runs
+
+- 2027-01-02 Sat 05:09 Dubai (scheduled run, checks): home, robots.txt (9 sitemaps, all 200), /about/, /llms.txt, a guide, /ats-cv/, a city page, /indeed/, IndexNow key all 200 in under 0.6s; Googlebot, Bingbot, GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot get 200; seo/, _seo/, tools/ not served (404); last Vercel deploy success.
+- 2027-01-02 Sat (AI search): /indeed/ now opens with a 60-word direct answer in the server HTML and as the first line of Service details (only facts already on the page). Facts check: email, definition and sameAs match on home, about and llms.txt; llms.txt founder name changed to "Mohammed Hashim" to match the About page (city pages: under Needs Muneez). Listing follow-up: Justdial still has no Skilleaze listing; stays waiting for yes. Checked phone and desktop on a local copy.
+- 2027-01-02 Sat (result): deployed dca848578 (Vercel success); /indeed/ and /llms.txt live with the changes; IndexNow sent for the 2 URLs (200). Service pages still without a direct answer: /foundit/, /shine/ (next Saturdays).
 
 - 2027-01-01 Fri 05:09 Dubai (scheduled run, checks): home, robots.txt (9 sitemaps, all 200), /about/, /llms.txt, a guide, /ats-cv/, a city page, IndexNow key all 200 in under 0.5s; Googlebot, Bingbot, GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot get 200; seo/, _seo/, tools/ not served (404); last Vercel deploy success.
 - 2027-01-01 Fri (something real on 3 main pages): picked the 3 service pages for the highest-volume section 7 keywords (no Search Console data yet). /ats-cv/: a before/after CV line with why it works, marked as an illustration, not a client. /europass-cv/: sourced facts (European Commission runs Europass free in 31 languages; you build a profile first; CEFR A1-C2 groups, Council of Europe) with source links, plus a CEFR language-line example. /portfolio-website/: a 5-part project example, marked as an illustration. Visible section and server HTML both; no prices or claims added. Checked phone and desktop on a local copy.
